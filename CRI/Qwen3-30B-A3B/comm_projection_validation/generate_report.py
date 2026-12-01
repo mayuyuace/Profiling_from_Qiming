@@ -29,33 +29,39 @@ def main():
     lines.append("")
     lines.append("## Scope")
     lines.append("")
-    lines.append("- BF16 all-reduce: `[M, 2048]`")
-    lines.append("- BF16 all-gather: `[M, vocab/tp] -> [M, 151936]`")
-    lines.append("- LMProj hardware preset: `CRIWS-128G` (`cri4`)")
-    lines.append("- Measured timing: XPU profiler `dev_min`, host wall `e2e_max`")
-    lines.append("- Percentage: `measured / LMProj * 100%`; 100% means equal to projection")
+    lines.append("- BF16 all_reduce `[M, 2048]`: per-layer attention / MoE output, M = step tokens "
+                 "(decode batch 52-74, full chunked-prefill step 4096).")
+    lines.append("- BF16 lm_head all_gather `[M, vocab/tp] -> [M, 151936]`: M = requests sampled in "
+                 "the step (decode batch, or a few to ~70 in mixed steps); vLLM never gathers "
+                 "4096 rows here.")
+    lines.append("- LMProj: `allreduce_latency_s` / `allgather_latency_s`, hardware preset "
+                 "`CRIWS-128G` (`cri4`). LMProj is a hardware-peak (roofline) value.")
+    lines.append("- Measured: XPU profiler device time per call, min over ranks (`dev_min`); "
+                 "host wall time per call, max over ranks (`e2e_max`).")
+    lines.append("- Gap: `Measured/LMProj` (100% = equal to the projection) and "
+                 "`LMProj/Measured` (share of the projection achieved).")
     lines.append("")
     lines.append("## Results")
+    for op in ("all_reduce", "all_gather"):
+        sub = sorted((r for r in rows if r["op"] == op), key=lambda r: (int(r["tp"]), int(r["m"])))
+        if not sub:
+            continue
+        lines.append("")
+        lines.append(f"### {op}")
+        lines.append("")
+        lines.append("| TP | M | Shape | Message (MB) | Measured dev_min (us) | Measured e2e max (us) "
+                     "| LMProj (us) | Measured/LMProj | LMProj/Measured | Impl |")
+        lines.append("|---:|---:|---|---:|---:|---:|---:|---:|---:|---|")
+        for row in sub:
+            shape = (f"{row['input_shape']} -> {row['output_shape']}" if op == "all_gather"
+                     else row["input_shape"])
+            lines.append(
+                f"| {row['tp']} | {row['m']} | {shape} | {float(row['message_mb']):.2f} | "
+                f"{float(row['measured_dev_min_us']):.2f} | {float(row['measured_e2e_max_us']):.2f} | "
+                f"{float(row['lmproj_us']):.2f} | {float(row['measured_to_lmproj_pct']):.1f}% | "
+                f"{float(row['lmproj_to_measured_pct']):.1f}% | {row.get('impl', '')} |"
+            )
     lines.append("")
-    lines.append("| TP | M | Operation | Shape | Measured dev_min (us) | Measured e2e max (us) | LMProj (us) | Measured/LMProj (%) | LMProj/Measured (%) |")
-    lines.append("|---:|---:|---|---|---:|---:|---:|---:|---:|")
-
-    for row in rows:
-        shape = f"{row['input_shape']} -> {row['output_shape']}" if row["op"] == "all_gather" else row["input_shape"]
-        lines.append(
-            f"| {row['tp']} | {row['m']} | {row['op']} | {shape} | "
-            f"{float(row['measured_dev_min_us']):.2f} | {float(row['measured_e2e_max_us']):.2f} | "
-            f"{float(row['lmproj_us']):.2f} | {float(row['measured_to_lmproj_pct']):.1f}% | "
-            f"{float(row['lmproj_to_measured_pct']):.1f}% |"
-        )
-
-    lines.append("")
-    lines.append("## Interpretation")
-    lines.append("")
-    lines.append("- `Measured/LMProj > 100%`: the hardware collective is slower than the LMProj estimate.")
-    lines.append("- `Measured/LMProj < 100%`: the hardware collective is faster than the LMProj estimate.")
-    lines.append("- `e2e` includes host wall time and is compared to `dev_min` separately.")
-    lines.append("- For per-layer analysis, the script uses one AllReduce and one lm_head AllGather call shape; LMProj full-forward totals are not used directly.")
 
     report.write_text("\n".join(lines) + "\n")
     print(report)

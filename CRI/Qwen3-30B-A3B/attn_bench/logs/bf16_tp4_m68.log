@@ -1,0 +1,188 @@
+W1201 06:40:45.699000 107471 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1201 06:40:45.700000 107471 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+W1201 06:40:45.700000 107471 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+quant=bf16 tp=4 heads/rank=8 kv_heads/rank=1 kv=bf16 m=68 steps=58
+  step  0 decodes= 68 prefills=0 max_seq= 3560 fmha_decode=  98.31 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.31 lmproj=  90.78 ( 92.3%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step  1 decodes= 68 prefills=0 max_seq= 3561 fmha_decode=  98.91 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.91 lmproj=  90.81 ( 91.8%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step  2 decodes= 68 prefills=0 max_seq= 3562 fmha_decode=  98.75 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.75 lmproj=  90.83 ( 92.0%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step  3 decodes= 68 prefills=0 max_seq= 3563 fmha_decode=  98.67 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.67 lmproj=  90.86 ( 92.1%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step  4 decodes= 68 prefills=0 max_seq= 3564 fmha_decode=  98.39 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.39 lmproj=  90.90 ( 92.4%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step  5 decodes= 68 prefills=0 max_seq= 3565 fmha_decode=  98.40 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.40 lmproj=  90.93 ( 92.4%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step  6 decodes= 68 prefills=0 max_seq= 3566 fmha_decode=  98.49 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.49 lmproj=  90.95 ( 92.3%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step  7 decodes= 68 prefills=0 max_seq= 3567 fmha_decode=  98.56 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.56 lmproj=  90.97 ( 92.3%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step  8 decodes= 68 prefills=0 max_seq= 3568 fmha_decode=  99.91 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.91 lmproj=  91.00 ( 91.1%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step  9 decodes= 68 prefills=0 max_seq= 3569 fmha_decode=  97.89 splitk= 0.00 fmha_prefill=   0.00 | attn=  97.89 lmproj=  91.02 ( 93.0%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 10 decodes= 68 prefills=0 max_seq= 3570 fmha_decode=  99.02 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.02 lmproj=  91.05 ( 91.9%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 11 decodes= 68 prefills=0 max_seq= 3571 fmha_decode=  98.84 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.84 lmproj=  91.09 ( 92.2%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 12 decodes= 68 prefills=0 max_seq= 3572 fmha_decode=  98.05 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.05 lmproj=  91.12 ( 92.9%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 13 decodes= 68 prefills=0 max_seq= 3573 fmha_decode=  99.26 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.26 lmproj=  91.14 ( 91.8%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 14 decodes= 68 prefills=0 max_seq= 3574 fmha_decode=  99.79 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.79 lmproj=  91.17 ( 91.4%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 15 decodes= 68 prefills=0 max_seq= 3575 fmha_decode=  98.65 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.65 lmproj=  91.19 ( 92.4%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 16 decodes= 68 prefills=0 max_seq= 3576 fmha_decode=  99.18 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.18 lmproj=  91.21 ( 92.0%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 17 decodes= 68 prefills=0 max_seq= 3577 fmha_decode=  98.35 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.35 lmproj=  91.26 ( 92.8%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 18 decodes= 68 prefills=0 max_seq= 3578 fmha_decode=  99.42 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.42 lmproj=  91.29 ( 91.8%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 19 decodes= 68 prefills=0 max_seq= 3579 fmha_decode=  99.86 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.86 lmproj=  91.31 ( 91.4%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 20 decodes= 68 prefills=0 max_seq= 3580 fmha_decode= 100.01 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.01 lmproj=  91.31 ( 91.3%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 21 decodes= 68 prefills=0 max_seq= 3581 fmha_decode=  99.21 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.21 lmproj=  91.31 ( 92.0%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 22 decodes= 68 prefills=0 max_seq= 3582 fmha_decode=  99.75 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.75 lmproj=  91.31 ( 91.5%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 23 decodes= 68 prefills=0 max_seq= 3583 fmha_decode=  99.81 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.81 lmproj=  91.31 ( 91.5%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 24 decodes= 68 prefills=0 max_seq= 3584 fmha_decode=  99.12 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.12 lmproj=  91.33 ( 92.1%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 25 decodes= 68 prefills=0 max_seq= 3585 fmha_decode=  99.83 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.83 lmproj=  91.33 ( 91.5%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 26 decodes= 68 prefills=0 max_seq= 3586 fmha_decode= 101.43 splitk= 0.00 fmha_prefill=   0.00 | attn= 101.43 lmproj=  91.36 ( 90.1%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 27 decodes= 68 prefills=0 max_seq= 3587 fmha_decode=  98.69 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.69 lmproj=  91.38 ( 92.6%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 28 decodes= 68 prefills=0 max_seq= 3588 fmha_decode=  99.74 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.74 lmproj=  91.41 ( 91.6%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 29 decodes= 68 prefills=0 max_seq= 3589 fmha_decode=  99.52 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.52 lmproj=  91.43 ( 91.9%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 30 decodes= 68 prefills=0 max_seq= 3590 fmha_decode=  98.65 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.65 lmproj=  91.45 ( 92.7%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 31 decodes= 68 prefills=0 max_seq= 3591 fmha_decode=  98.53 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.53 lmproj=  91.50 ( 92.9%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 32 decodes= 68 prefills=0 max_seq= 3592 fmha_decode= 100.00 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.00 lmproj=  91.52 ( 91.5%)
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:50 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 33 decodes= 68 prefills=0 max_seq= 3593 fmha_decode= 100.88 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.88 lmproj=  91.55 ( 90.7%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 34 decodes= 68 prefills=0 max_seq= 3594 fmha_decode=  99.40 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.40 lmproj=  91.57 ( 92.1%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 35 decodes= 68 prefills=0 max_seq= 3595 fmha_decode= 100.70 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.70 lmproj=  91.60 ( 91.0%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 36 decodes= 68 prefills=0 max_seq= 3596 fmha_decode=  99.23 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.23 lmproj=  91.62 ( 92.3%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 37 decodes= 68 prefills=0 max_seq= 3597 fmha_decode= 101.25 splitk= 0.00 fmha_prefill=   0.00 | attn= 101.25 lmproj=  91.67 ( 90.5%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 38 decodes= 68 prefills=0 max_seq= 3598 fmha_decode= 100.30 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.30 lmproj=  91.69 ( 91.4%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 39 decodes= 68 prefills=0 max_seq= 3599 fmha_decode= 101.67 splitk= 0.00 fmha_prefill=   0.00 | attn= 101.67 lmproj=  91.72 ( 90.2%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 40 decodes= 68 prefills=0 max_seq= 3600 fmha_decode= 101.18 splitk= 0.00 fmha_prefill=   0.00 | attn= 101.18 lmproj=  91.74 ( 90.7%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 41 decodes= 68 prefills=0 max_seq= 3601 fmha_decode=  99.79 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.79 lmproj=  91.76 ( 92.0%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 42 decodes= 68 prefills=0 max_seq= 3602 fmha_decode= 100.74 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.74 lmproj=  91.79 ( 91.1%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 43 decodes= 68 prefills=0 max_seq= 3603 fmha_decode=  98.91 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.91 lmproj=  91.84 ( 92.9%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 44 decodes= 68 prefills=0 max_seq= 3604 fmha_decode= 100.09 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.09 lmproj=  91.86 ( 91.8%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 45 decodes= 68 prefills=0 max_seq= 3605 fmha_decode= 101.02 splitk= 0.00 fmha_prefill=   0.00 | attn= 101.02 lmproj=  91.88 ( 91.0%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 46 decodes= 68 prefills=0 max_seq= 3606 fmha_decode= 100.04 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.04 lmproj=  91.91 ( 91.9%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 47 decodes= 68 prefills=0 max_seq= 3607 fmha_decode=  99.44 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.44 lmproj=  91.93 ( 92.5%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 48 decodes= 68 prefills=0 max_seq= 3608 fmha_decode=  99.82 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.82 lmproj=  91.95 ( 92.1%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 49 decodes= 68 prefills=0 max_seq= 3609 fmha_decode=  98.91 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.91 lmproj=  91.98 ( 93.0%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 50 decodes= 68 prefills=0 max_seq= 3610 fmha_decode= 100.09 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.09 lmproj=  92.03 ( 91.9%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 51 decodes= 68 prefills=0 max_seq= 3611 fmha_decode=  98.78 splitk= 0.00 fmha_prefill=   0.00 | attn=  98.78 lmproj=  92.05 ( 93.2%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 52 decodes= 68 prefills=0 max_seq= 3612 fmha_decode=  99.55 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.55 lmproj=  92.08 ( 92.5%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 53 decodes= 68 prefills=0 max_seq= 3613 fmha_decode= 100.28 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.28 lmproj=  92.10 ( 91.8%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 54 decodes= 68 prefills=0 max_seq= 3614 fmha_decode=  99.32 splitk= 0.00 fmha_prefill=   0.00 | attn=  99.32 lmproj=  92.12 ( 92.8%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 55 decodes= 68 prefills=0 max_seq= 3615 fmha_decode= 100.79 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.79 lmproj=  92.15 ( 91.4%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 56 decodes= 68 prefills=0 max_seq= 3616 fmha_decode= 102.02 splitk= 0.00 fmha_prefill=   0.00 | attn= 102.02 lmproj=  92.19 ( 90.4%)
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-01 06:40:51 107471:107471 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  step 57 decodes= 68 prefills=0 max_seq= 3617 fmha_decode= 100.23 splitk= 0.00 fmha_prefill=   0.00 | attn= 100.23 lmproj=  92.22 ( 92.0%)
+
+vs LMProj (58 steps, same requests; decode attention):
+                bench us/layer  LMProj us/layer  LMProj/bench
+attention                99.58            91.48         91.9%
+kv_write                  1.54    (not modeled)
+
+component       bench us/layer  model us/layer  bench/model
+kv_write                  1.54            1.85        83.3%
+fmha_decode              99.58          105.10        94.7%
+total                   101.12          106.95        94.5%

@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
 """Benchmark BF16 TP collectives and compare with LMProj communication projection.
 
+Shapes follow Qwen3-30B-A3B in vLLM:
+  * all_reduce  [M, 2048]: per-layer attention / MoE output, M = step tokens
+    (decode batch, or 4096 for a full chunked-prefill step).
+  * all_gather  [M, vocab/tp] -> [M, vocab]: lm_head logits, M = requests
+    sampled in the step (decode batch; a few to ~70 in mixed steps). It never
+    sees M = 4096, so that size is not measured.
+
 Run inside the qiming container, for example:
   mpirun --allow-run-as-root -n 2 python bench_collective_projection.py
   mpirun --allow-run-as-root -n 4 python bench_collective_projection.py
@@ -19,6 +26,11 @@ import torch.distributed as dist
 
 HIDDEN = 2048
 VOCAB = 151936
+SCRIPT_DIR = Path(__file__).resolve().parent
+
+# Decode batch sizes used by kernel_bench (bf16: 52/62/68, mxfp8: 72/74/72).
+DEFAULT_AR_M = "52,62,68,72,74,4096"
+DEFAULT_AG_M = "4,16,32,52,62,68,72,74"
 
 
 def env_int(*names, default=0):
@@ -107,7 +119,7 @@ def bench(fn, warmup, iters):
     }
 
 
-def lmproj_estimates(tp, lmproj_root):
+def lmproj_estimates(tp, lmproj_root, ar_ms, ag_ms):
     root = str(lmproj_root)
     if root not in sys.path:
         sys.path.insert(0, root)
@@ -115,14 +127,12 @@ def lmproj_estimates(tp, lmproj_root):
     from lmproj.projection.comm import allgather_latency_s, allreduce_latency_s
 
     hw = get_preset("cri4")
-    estimates = {}
-    for m in (68, 4096):
-        ar_bytes = m * HIDDEN * 2
+    estimates = {"all_reduce": {}, "all_gather": {}}
+    for m in ar_ms:
+        estimates["all_reduce"][m] = allreduce_latency_s(m * HIDDEN * 2, tp, hw) * 1e6
+    for m in ag_ms:
         ag_local_bytes = m * (VOCAB // tp) * 2
-        estimates[m] = {
-            "all_reduce_us": allreduce_latency_s(ar_bytes, tp, hw) * 1e6,
-            "all_gather_us": allgather_latency_s(ag_local_bytes, tp, hw) * 1e6,
-        }
+        estimates["all_gather"][m] = allgather_latency_s(ag_local_bytes, tp, hw) * 1e6
     return estimates, hw.name
 
 
@@ -134,8 +144,12 @@ def pct(measured, projected):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--lmproj-root", default="/home/gta/qiming/LMProj")
-    parser.add_argument("--output-dir", default="/home/gta/qiming/comm_projection_validation")
+    parser.add_argument("--lmproj-root", default="/mnt/disk1/qiming/LMProj")
+    parser.add_argument("--output-dir", default=str(SCRIPT_DIR))
+    parser.add_argument("--ar-m", default=DEFAULT_AR_M,
+                        help="comma-separated M (tokens) for all_reduce [M, 2048]")
+    parser.add_argument("--ag-m", default=DEFAULT_AG_M,
+                        help="comma-separated M (sampled rows) for lm_head all_gather")
     parser.add_argument("--backend", default="xccl")
     parser.add_argument("--iters", type=int, default=20)
     parser.add_argument("--warmup", type=int, default=10)
@@ -145,6 +159,8 @@ def main():
     if args.backend == "ccl":
         import oneccl_bindings_for_pytorch  # noqa: F401
 
+    ar_ms = [int(x) for x in args.ar_m.split(",") if x]
+    ag_ms = [int(x) for x in args.ag_m.split(",") if x]
     rank, world = init_dist(args.backend)
     dtype = torch.bfloat16
     elem_bytes = 2
@@ -152,21 +168,27 @@ def main():
     lmproj_rows = {}
     hw_name = "LMProj unavailable"
     if rank == 0:
-        lmproj_rows, hw_name = lmproj_estimates(world, args.lmproj_root)
+        lmproj_rows, hw_name = lmproj_estimates(world, args.lmproj_root, ar_ms, ag_ms)
 
     payload = [lmproj_rows, hw_name]
     dist.broadcast_object_list(payload, src=0)
     lmproj_rows, hw_name = payload
 
+    # Which all_reduce implementation was used; the clone fallback adds a
+    # device copy that is included in the measured time.
+    if args.deepsymm:
+        ar_path = "deep_symm.all_reduce_out_of_place"
+    elif hasattr(dist, "all_reduce_out"):
+        ar_path = "dist.all_reduce_out"
+    else:
+        ar_path = "clone + dist.all_reduce"
+
     def all_reduce_out(x):
         if args.deepsymm:
-            try:
-                from deep_symm.collectives import all_reduce_out_of_place
-                out = torch.empty_like(x)
-                all_reduce_out_of_place(x, out)
-                return out
-            except Exception:
-                pass
+            from deep_symm.collectives import all_reduce_out_of_place
+            out = torch.empty_like(x)
+            all_reduce_out_of_place(x, out)
+            return out
         if hasattr(dist, "all_reduce_out"):
             out = torch.empty_like(x)
             dist.all_reduce_out(out, x)
@@ -180,52 +202,40 @@ def main():
         dist.all_gather_into_tensor(out, x)
         return out.movedim(0, -2).reshape(x.shape[:-1] + (world * x.shape[-1],))
 
+    def make_row(op, m, stats, projected, in_shape, out_shape, msg_bytes, path):
+        return {
+            "tp": world,
+            "m": m,
+            "op": op,
+            "input_shape": in_shape,
+            "output_shape": out_shape,
+            "measured_dev_min_us": stats["dev_min_us"],
+            "measured_dev_max_us": stats["dev_max_us"],
+            "measured_e2e_max_us": stats["e2e_max_us"],
+            "lmproj_us": projected,
+            "measured_to_lmproj_pct": pct(stats["dev_min_us"], projected),
+            "lmproj_to_measured_pct": pct(projected, stats["dev_min_us"]),
+            "message_mb": msg_bytes / 1e6,
+            "lmproj_hardware": hw_name,
+            "impl": path,
+        }
+
     rows = []
-    for m in (68, 4096):
+    for m in ar_ms:
         ar = torch.randn(m, HIDDEN, dtype=dtype, device="xpu")
+        stats = bench(lambda: all_reduce_out(ar), args.warmup, args.iters)
+        if rank == 0:
+            rows.append(make_row(
+                "all_reduce", m, stats, lmproj_rows["all_reduce"][m],
+                f"[{m},{HIDDEN}]", f"[{m},{HIDDEN}]", m * HIDDEN * elem_bytes, ar_path))
+    for m in ag_ms:
         ag = torch.randn(m, VOCAB // world, dtype=dtype, device="xpu")
-
-        ar_stats = bench(lambda: all_reduce_out(ar), args.warmup, args.iters)
-        ag_stats = bench(lambda: all_gather(ag), args.warmup, args.iters)
-
-        if rank != 0:
-            continue
-
-        proj = lmproj_rows[m]
-        ar_projected = proj["all_reduce_us"]
-        ag_projected = proj["all_gather_us"]
-
-        ar_row = {
-            "tp": world,
-            "m": m,
-            "op": "all_reduce",
-            "input_shape": f"[{m},{HIDDEN}]",
-            "output_shape": f"[{m},{HIDDEN}]",
-            "measured_dev_min_us": ar_stats["dev_min_us"],
-            "measured_dev_max_us": ar_stats["dev_max_us"],
-            "measured_e2e_max_us": ar_stats["e2e_max_us"],
-            "lmproj_us": ar_projected,
-            "measured_to_lmproj_pct": pct(ar_stats["dev_min_us"], ar_projected),
-            "lmproj_to_measured_pct": pct(ar_projected, ar_stats["dev_min_us"]),
-            "message_mb": m * HIDDEN * elem_bytes / 1e6,
-            "lmproj_hardware": hw_name,
-        }
-        ag_row = {
-            "tp": world,
-            "m": m,
-            "op": "all_gather",
-            "input_shape": f"[{m},{VOCAB // world}]",
-            "output_shape": f"[{m},{VOCAB}]",
-            "measured_dev_min_us": ag_stats["dev_min_us"],
-            "measured_dev_max_us": ag_stats["dev_max_us"],
-            "measured_e2e_max_us": ag_stats["e2e_max_us"],
-            "lmproj_us": ag_projected,
-            "measured_to_lmproj_pct": pct(ag_stats["dev_min_us"], ag_projected),
-            "lmproj_to_measured_pct": pct(ag_projected, ag_stats["dev_min_us"]),
-            "message_mb": m * VOCAB * elem_bytes / 1e6,
-            "lmproj_hardware": hw_name,
-        }
-        rows.extend((ar_row, ag_row))
+        stats = bench(lambda: all_gather(ag), args.warmup, args.iters)
+        if rank == 0:
+            rows.append(make_row(
+                "all_gather", m, stats, lmproj_rows["all_gather"][m],
+                f"[{m},{VOCAB // world}]", f"[{m},{VOCAB}]", m * VOCAB * elem_bytes,
+                "dist.all_gather_into_tensor"))
 
     if rank == 0:
         output_dir = Path(args.output_dir)
