@@ -68,30 +68,89 @@ def classify(kernel: str) -> str:
     return "other"
 
 
-def load_steps(path: str, m: int, num_steps: int) -> list[list[tuple[int, int]]]:
-    """[(context_len, num_scheduled_tokens), ...] per step, decode rows first."""
+def _step_requests(r: dict) -> list[tuple[int, int, str]]:
+    """[(context_len, num_scheduled_tokens, request_id), ...] of one steps.csv row."""
+    ids = (r.get("request_ids") or "").split(";")
+    ctxs, lens = r["context_lens"].split(";"), r["num_scheduled_tokens"].split(";")
+    out = []
+    for i, (c, n) in enumerate(zip(ctxs, lens)):
+        if c.strip() and n.strip():
+            out.append((int(c), int(n), ids[i].strip() if i < len(ids) else f"#{i}"))
+    return out
+
+
+def load_steps(path: str, m: int, num_steps: int):
+    """Per step of this m: (step_id, [(context_len, num_scheduled, request_id), ...]),
+    decode rows first. Startup dummy runs (a batch header with no requests) are
+    skipped."""
     steps = []
     with open(path, newline="") as f:
         rows = sorted(
             (r for r in csv.DictReader(f) if int(r["m"]) == m), key=lambda r: int(r["step"])
         )
-    for r in rows[:num_steps]:
-        reqs = [
-            (int(c), int(n))
-            for c, n in zip(r["context_lens"].split(";"), r["num_scheduled_tokens"].split(";"))
-            if c.strip() and n.strip()
-        ]
-        if reqs:  # startup dummy runs log a batch header with no requests
-            steps.append(sorted(reqs, key=lambda x: x[1] > 1))
+    for r in rows:
+        reqs = _step_requests(r)
+        if reqs:
+            # vLLM's V2 runner orders the batch like sort_batch_req_ids: decodes
+            # first, then by scheduled tokens ascending (stable otherwise).
+            steps.append((int(r["step"]), sorted(reqs, key=lambda x: (x[1] != 1, x[1]))))
+        if len(steps) == num_steps:
+            break
     if not steps:
         raise SystemExit(f"no step with m={m} in {path}")
     return steps
 
 
+def replay_block_tables(path: str, want_steps: set[int]) -> dict[int, dict[str, list[int]]]:
+    """Rebuild vLLM's block ids by replaying its allocator over every logged step.
+
+    vLLM (block_pool.py) keeps a free queue ordered by block id (block 0 is the
+    null block). Each step a request is topped up to ceil((context + scheduled)
+    / block_size) blocks from the queue head. A finished request's blocks are
+    freed tail-first and prepended to the queue (LIFO reuse; no prefix
+    caching). A request is taken as finished after the last step it appears in.
+    Returns {step_id: {request_id: [block ids]}} for the wanted steps.
+    """
+    from collections import deque
+
+    with open(path, newline="") as f:
+        rows = sorted(csv.DictReader(f), key=lambda r: int(r["step"]))
+    steps = [(int(r["step"]), _step_requests(r)) for r in rows]
+    steps = [(sid, reqs) for sid, reqs in steps if reqs]
+    last_seen = {}
+    for sid, reqs in steps:
+        for _, _, rid in reqs:
+            last_seen[rid] = sid
+    freed: deque[int] = deque()
+    next_fresh = 1
+    owned: dict[str, list[int]] = {}
+    out = {}
+    for sid, reqs in steps:
+        for ctx, n, rid in reqs:
+            blocks = owned.setdefault(rid, [])
+            need = math.ceil((ctx + n) / BLOCK_SIZE)
+            while len(blocks) < need:
+                if freed:
+                    blocks.append(freed.popleft())
+                else:
+                    blocks.append(next_fresh)
+                    next_fresh += 1
+        if sid in want_steps:
+            out[sid] = {rid: list(owned[rid]) for _, _, rid in reqs}
+        for _, _, rid in reqs:
+            if last_seen[rid] == sid:
+                tail_first = list(reversed(owned.pop(rid)))
+                for b in reversed(tail_first):  # prepend_n keeps list order at the front
+                    freed.appendleft(b)
+    return out
+
+
 class StepInputs:
     """All tensors of one step's attention call on one rank."""
 
-    def __init__(self, reqs, heads, kv_heads, fp8_kv, gen, dev, min_kv_bytes):
+    def __init__(self, reqs, heads, kv_heads, fp8_kv, gen, dev, min_kv_bytes,
+                 kv_layout="LBNHC", block_alloc="sequential", pool_blocks=0, tables=None,
+                 max_model_len=8192):
         bf16 = torch.bfloat16
         self.heads, self.kv_heads, self.fp8_kv = heads, kv_heads, fp8_kv
         q_lens = [n for _, n in reqs]
@@ -100,10 +159,23 @@ class StepInputs:
         self.num_decodes = sum(1 for n in q_lens if n == 1)
 
         blocks_per_req = [math.ceil(s / BLOCK_SIZE) for s in seq_lens]
-        num_blocks = sum(blocks_per_req) + 1
-        perm = list(range(num_blocks))
-        random.Random(0).shuffle(perm)  # fragmented allocation, like a busy server
-        max_blocks = max(blocks_per_req)
+        # Block 0 is vLLM's null block. A freshly started server hands blocks
+        # out from its free queue in order, so each request's blocks are a
+        # mostly contiguous run ("sequential"); "random" scatters them over
+        # the whole pool like a long-running, fragmented server.
+        if tables is not None:  # replayed vLLM block ids ("trace")
+            perm = [b for t, nb in zip(tables, blocks_per_req) for b in t[:nb]]
+            num_blocks = max(pool_blocks, max(perm) + 1)
+        else:
+            num_blocks = max(pool_blocks, sum(blocks_per_req) + 1)
+            if block_alloc == "random":
+                perm = random.Random(0).sample(range(1, num_blocks), sum(blocks_per_req))
+            else:
+                perm = list(range(1, sum(blocks_per_req) + 1))
+        # The V2 runner hands the kernel rows of its persistent block table,
+        # [max_num_reqs, cdiv(max_model_len, block_size)], zero padded; keep
+        # the same row width (= row stride) here.
+        max_blocks = max(max(blocks_per_req), math.ceil(max_model_len / BLOCK_SIZE))
         table, slots, it = [], [], iter(perm)
         for (ctx, n), nb in zip(reqs, blocks_per_req):
             row = [next(it) for _ in range(nb)]
@@ -115,16 +187,28 @@ class StepInputs:
         # data the previous call left in cache: rotate through enough copies
         # that together exceed min_kv_bytes (the served model's KV pool spans
         # most of device memory, so this may exceed one copy per layer).
+        # The backend's logical shape is [blocks, kv_heads, block, 2*head]. The
+        # served model allocates it in the LBNHC layout (logged at startup:
+        # "Using LBNHC KV cache layout"), i.e. physically [blocks, block,
+        # kv_heads, 2*head]; LBHNC is the plain contiguous logical shape. They
+        # only differ when there is more than one KV head per rank.
         kv_dtype = torch.uint8 if fp8_kv else bf16
-        shape = (num_blocks, kv_heads, BLOCK_SIZE, 2 * HEAD_DIM)
-        one_bytes = math.prod(shape) * (1 if fp8_kv else 2)
+        if kv_layout == "LBNHC":
+            phys = (num_blocks, BLOCK_SIZE, kv_heads, 2 * HEAD_DIM)
+        else:
+            phys = (num_blocks, kv_heads, BLOCK_SIZE, 2 * HEAD_DIM)
+        one_bytes = math.prod(phys) * (1 if fp8_kv else 2)
         copies = max(1, math.ceil(min_kv_bytes / one_bytes))
         self.kv_caches = []
         for _ in range(copies):
+            # K/V like the model's: q_norm/k_norm'd, roped, about unit scale with
+            # both signs (k_scale/v_scale are 1 here), stored as fp8 bytes for
+            # an fp8 cache.
+            kv = torch.randn(phys, dtype=bf16, device=dev, generator=gen)
             if fp8_kv:
-                kv = torch.randint(0, 120, shape, dtype=torch.uint8, device=dev, generator=gen)
-            else:
-                kv = torch.randn(shape, dtype=kv_dtype, device=dev, generator=gen)
+                kv = kv.to(torch.float8_e4m3fn).view(torch.uint8)
+            if kv_layout == "LBNHC":
+                kv = kv.permute(0, 2, 1, 3)  # logical [blocks, kv_heads, block, 2*head]
             self.kv_caches.append(kv)
         self.layer = 0
 
@@ -166,12 +250,30 @@ class StepInputs:
                 block_table=self.block_table[nd:],
                 n=len(pf_q),
             )
+        # Whole batch in one call (FLASH_ATTN backend).
+        cu_all = [0]
+        for x in q_lens:
+            cu_all.append(cu_all[-1] + x)
+        self.full = dict(
+            cu_q=torch.tensor(cu_all, **i32),
+            max_q=max(q_lens),
+            seq_lens=self.seq_lens,
+            block_table=self.block_table,
+            n=len(reqs),
+        )
         one = torch.ones(1, dtype=torch.float32, device=dev)
         self.k_scale = self.v_scale = self.q_scale = one
 
 
-def run_layer(s: StepInputs, ops, xpu_ops, canon, fp8_dtype):
-    """One decoder layer's attention, in the backend's order."""
+def run_layer(s: StepInputs, ops, xpu_ops, canon, fp8_dtype, backend="flash_attn"):
+    """One decoder layer's attention, in the backend's order.
+
+    flash_attn (FLASH_ATTN backend, the XPU default): one call for the whole
+    batch; a mixed batch runs with is_mix_batch=True (the wrapper default),
+    i.e. chunk prefill for the prefill rows plus the paged decode kernel for the
+    decode rows with a single KV split. xpu_attn (XPU_ATTN backend): a mixed
+    batch is split into a decode-only call (split-KV chosen by the kernel) and
+    a prefill-only call."""
     kv_cache = s.kv_caches[s.layer % len(s.kv_caches)]
     s.layer += 1
     key_cache, value_cache = kv_cache.transpose(1, 2).split(HEAD_DIM, dim=-1)
@@ -187,7 +289,11 @@ def run_layer(s: StepInputs, ops, xpu_ops, canon, fp8_dtype):
     query = q2d.view(-1, s.heads, HEAD_DIM)
     key_cache, value_cache = canon(key_cache), canon(value_cache)
     nd = s.num_decodes
-    for part, sl in ((s.decode, slice(0, nd)), (s.prefill, slice(nd, None))):
+    if backend == "flash_attn":
+        calls = ((s.full, slice(0, None), True),)
+    else:
+        calls = ((s.decode, slice(0, nd), False), (s.prefill, slice(nd, None), False))
+    for part, sl, mix in calls:
         if part is None:
             continue
         shape = (part["n"], s.kv_heads)
@@ -200,7 +306,7 @@ def run_layer(s: StepInputs, ops, xpu_ops, canon, fp8_dtype):
             block_table=part["block_table"], softcap=0.0, fa_version=2,
             q_descale=s.q_scale.expand(shape) if s.fp8_kv else None,
             k_descale=descale, v_descale=s.v_scale.expand(shape),
-            s_aux=None, is_mix_batch=False,
+            s_aux=None, is_mix_batch=mix,
         )
 
 
@@ -282,6 +388,20 @@ def main():
                    help="also print each step's max KV length and fmha/splitK time")
     p.add_argument("--gap-ms", type=float, default=0.0,
                    help="device idle time between layer calls (sync + host sleep)")
+    p.add_argument("--backend", choices=("flash_attn", "xpu_attn"), default="flash_attn",
+                   help="attention backend to replay; the server logs which one it uses "
+                   "('Using Flash Attention backend.' = flash_attn, the XPU default)")
+    p.add_argument("--kv-layout", choices=("LBNHC", "LBHNC"), default="LBNHC",
+                   help="physical KV cache layout; the served model logs LBNHC")
+    p.add_argument("--block-alloc", choices=("trace", "sequential", "random"), default="trace",
+                   help="block ids per request: 'trace' replays vLLM's allocator over the "
+                   "whole steps csv (needs request_ids, from the start of the run); "
+                   "'sequential' hands them out in order; 'random' scatters them")
+    p.add_argument("--max-model-len", type=int, default=8192,
+                   help="server --max-model-len; sets the block table row width like vLLM")
+    p.add_argument("--kv-pool-blocks", type=int, default=0,
+                   help="blocks in each layer's KV pool (the model logs its KV cache size "
+                   "in tokens; /64). 0 = just what the step needs")
     p.add_argument("--min-kv-gib", type=float, default=2.0,
                    help="rotate per-layer KV cache copies totalling at least this much "
                    "(cold reads like the model; 0 = reuse one cache)")
@@ -306,19 +426,31 @@ def main():
         num_steps = int(a.op_steps.max() if "op_steps" in a else a.steps.max()) if len(a) else 0
     num_steps = num_steps or 20
     steps = load_steps(args.steps_csv, args.m, num_steps)
+    replayed = {}
+    if args.block_alloc == "trace":
+        replayed = replay_block_tables(args.steps_csv, {sid for sid, _ in steps})
 
     torch.xpu.set_device(args.device)
     dev = torch.device("xpu", args.device)
     gen = torch.Generator(device=dev).manual_seed(0)
     print(f"quant={args.quant} tp={args.tp} heads/rank={heads} kv_heads/rank={kv_heads} "
-          f"kv={'fp8' if fp8_kv else 'bf16'} m={args.m} steps={len(steps)}")
+          f"kv={'fp8' if fp8_kv else 'bf16'} m={args.m} steps={len(steps)} "
+          f"backend={args.backend} kv_layout={args.kv_layout} block_alloc={args.block_alloc} "
+          f"kv_pool_blocks={args.kv_pool_blocks or 'step'} "
+          f"block_table_cols={math.ceil(args.max_model_len / BLOCK_SIZE)}")
 
     totals = defaultdict(list)
     proj_rows = []  # (bench_attn, lmproj_attn, bench_q, lmproj_q, mixed)
-    for k, reqs in enumerate(steps):
-        s = StepInputs(reqs, heads, kv_heads, fp8_kv, gen, dev, args.min_kv_gib * 2**30)
+    for k, (sid, rreqs) in enumerate(steps):
+        reqs = [(c, n) for c, n, _ in rreqs]
+        tables = None
+        if args.block_alloc == "trace":
+            tables = [replayed[sid][rid] for _, _, rid in rreqs]
+        s = StepInputs(reqs, heads, kv_heads, fp8_kv, gen, dev, args.min_kv_gib * 2**30,
+                       args.kv_layout, args.block_alloc, args.kv_pool_blocks, tables,
+                       args.max_model_len)
         per = profile_step(
-            lambda: run_layer(s, ops, xpu_ops, canon, current_platform.fp8_dtype()),
+            lambda: run_layer(s, ops, xpu_ops, canon, current_platform.fp8_dtype(), args.backend),
             args.warmup, args.iters, args.gap_ms / 1000,
         )
         for c in COMPONENTS:

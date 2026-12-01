@@ -2,17 +2,18 @@
 # Replay the attention of all six configs (bf16 / mxfp8 x TP 1/2/4) on ONE XPU,
 # at the decode batch and at m=4096, and compare with LMProj's per-step
 # projection of the same requests (plus the in-model kernels for reference).
-# Run inside the qiming container (login shell so oneAPI/oneCCL are set up):
-#   docker exec qiming bash -lc 'bash <this dir>/run_all.sh'
-# Inputs (steps.csv, kernel_vs_projection.xlsx) come from vllm-xpu
-# tools/profiler/kernel_bench/<quant>/tp<N>/ (run_all.sh there).
+# Needs the oneAPI runtime (in a container, run under bash -l).
 
 set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-KB=${KB:-/mnt/disk1/qiming/vllm-xpu/tools/profiler/kernel_bench}
+# Inputs live in this repo (../data, refreshed with ../data/collect.sh); point KB
+# at a kernel_bench results tree to read it directly instead.
+KB=${KB:-$HERE/../data}
 OUT=${OUT:-$HERE/logs}
 DEVICE=${DEVICE:-0}
-source /mnt/disk1/qiming/my_envs/qiming_2969/bin/activate
+# Python env with torch-xpu, vllm and vllm_xpu_kernels: activate $VENV if
+# given, else use the python already on PATH.
+if [ -n "${VENV:-}" ]; then source "$VENV/bin/activate"; fi
 mkdir -p "$OUT"
 
 # quant tp decode_batch (= max_concurrency in kernel_bench client.sh)

@@ -1,18 +1,21 @@
 #!/bin/bash
 # Replay the MoE routed-experts layer of all six configs (bf16 / mxfp8 x TP 1/2/4)
-# on ONE XPU, at the decode batch (synthetic skewed routing fitted to the measured
-# active-expert count) and at m=4096 (real rows_per_expert captures), and compare
-# with LMProj (plus the in-model kernels for reference).
-# Run inside the qiming container (login shell so oneAPI is set up):
-#   docker exec qiming bash -lc 'bash <this dir>/run_all.sh'
+# on ONE XPU, at the decode batch and at m=4096, using the profiled run's real
+# routing (fallbacks: synthetic decode routing, ../token_distribution for 4096),
+# and compare with LMProj (plus the in-model kernels for reference).
+# Needs the oneAPI runtime (in a container, run under bash -l).
 
 set -uo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-KB=${KB:-/mnt/disk1/qiming/vllm-xpu/tools/profiler/kernel_bench}
+# Inputs live in this repo (../data, refreshed with ../data/collect.sh); point KB
+# at a kernel_bench results tree to read it directly instead.
+KB=${KB:-$HERE/../data}
 TD=${TD:-$HERE/../token_distribution}
 OUT=${OUT:-$HERE/logs}
 DEVICE=${DEVICE:-0}
-source /mnt/disk1/qiming/my_envs/qiming_2969/bin/activate
+# Python env with torch-xpu, vllm and vllm_xpu_kernels: activate $VENV if
+# given, else use the python already on PATH.
+if [ -n "${VENV:-}" ]; then source "$VENV/bin/activate"; fi
 mkdir -p "$OUT"
 export ZE_AFFINITY_MASK=$DEVICE
 
