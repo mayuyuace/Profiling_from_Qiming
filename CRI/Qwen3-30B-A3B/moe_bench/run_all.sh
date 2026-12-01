@@ -22,12 +22,21 @@ for cfg in "bf16 1 52 bf16_tp1" "bf16 2 62 bf16_tp1" "bf16 4 68 bf16_tp1" \
   set -- $cfg; q=$1; tp=$2; dm=$3; df=$4
   common=(--quant $q --tp $tp --lmproj-csv-dir "$KB/$q/tp$tp/lmproj_csv"
           --compare-xlsx "$KB/$q/tp$tp/kernel_vs_projection.xlsx" --per-dist)
-  # decode: fit routing to the measured mean active experts of that run
-  act=$(sed -n 's/^average: *//p' "$KB/$q/tp$tp/avg_activated_experts.log")
-  python "$HERE/moe_bench.py" "${common[@]}" --m $dm --active-experts "$act" \
-    > "$OUT/${q}_tp${tp}_m${dm}.log" 2>&1
-  echo "$q tp$tp m$dm (active $act) rc=$?"
-  python "$HERE/moe_bench.py" "${common[@]}" --dist-file "$TD/${df}_rows_per_expert.txt" \
-    > "$OUT/${q}_tp${tp}_m4096.log" 2>&1
-  echo "$q tp$tp m4096 rc=$?"
+  # Real routing of the profiled run (server_kernels with
+  # VLLM_XPU_FUSED_MOE_DUMP_ROWS_PER_EXPERT=1), when it was captured.
+  RD="$KB/$q/tp$tp/rows_per_expert"
+  # decode: real routing if captured, else fit synthetic routing to the
+  # measured mean active experts of that run
+  if [ -s "$RD/rows_per_expert_m$dm.txt" ]; then
+    dec=(--dist-file "$RD/rows_per_expert_m$dm.txt"); src="real"
+  else
+    act=$(sed -n 's/^average: *//p' "$KB/$q/tp$tp/avg_activated_experts.log")
+    dec=(--m $dm --active-experts "$act"); src="synthetic, active $act"
+  fi
+  python "$HERE/moe_bench.py" "${common[@]}" "${dec[@]}" > "$OUT/${q}_tp${tp}_m${dm}.log" 2>&1
+  echo "$q tp$tp m$dm ($src) rc=$?"
+  pf="$RD/rows_per_expert_m4096.txt"
+  [ -s "$pf" ] || pf="$TD/${df}_rows_per_expert.txt"
+  python "$HERE/moe_bench.py" "${common[@]}" --dist-file "$pf" > "$OUT/${q}_tp${tp}_m4096.log" 2>&1
+  echo "$q tp$tp m4096 ($pf) rc=$?"
 done

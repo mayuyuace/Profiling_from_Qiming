@@ -81,7 +81,8 @@ def load_steps(path: str, m: int, num_steps: int) -> list[list[tuple[int, int]]]
             for c, n in zip(r["context_lens"].split(";"), r["num_scheduled_tokens"].split(";"))
             if c.strip() and n.strip()
         ]
-        steps.append(sorted(reqs, key=lambda x: x[1] > 1))
+        if reqs:  # startup dummy runs log a batch header with no requests
+            steps.append(sorted(reqs, key=lambda x: x[1] > 1))
     if not steps:
         raise SystemExit(f"no step with m={m} in {path}")
     return steps
