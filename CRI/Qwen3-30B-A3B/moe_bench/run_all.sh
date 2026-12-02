@@ -24,7 +24,7 @@ for cfg in "bf16 1 52 bf16_tp1" "bf16 2 62 bf16_tp1" "bf16 4 68 bf16_tp1" \
            "mxfp8 1 72 mxfp8_tp4" "mxfp8 2 74 mxfp8_tp4" "mxfp8 4 72 mxfp8_tp4"; do
   set -- $cfg; q=$1; tp=$2; dm=$3; df=$4
   common=(--quant $q --tp $tp --lmproj-csv-dir "$KB/$q/tp$tp/lmproj_csv"
-          --compare-xlsx "$KB/$q/tp$tp/kernel_vs_projection.xlsx" --per-dist)
+          --compare-xlsx "$KB/$q/tp$tp/kernel_vs_projection.xlsx" --lmproj-routing --per-dist)
   # Real routing of the profiled run (server_kernels with
   # VLLM_XPU_FUSED_MOE_DUMP_ROWS_PER_EXPERT=1), when it was captured.
   RD="$KB/$q/tp$tp/rows_per_expert"

@@ -247,6 +247,11 @@ def main():
                    help="routing samples (layers) to run; default one step of 48 layers")
     p.add_argument("--lmproj-csv-dir", default=None, help="kernel_bench lmproj_csv dir")
     p.add_argument("--compare-xlsx", default=None, help="kernel_vs_projection.xlsx (in-model, reference)")
+    p.add_argument("--lmproj-routing", action="store_true",
+                   help="also project gemm1/gemm2 with LMProj for each sample's own rows per "
+                   "expert (lmproj_moe_split.py); the csv uses LMProj's own routing")
+    p.add_argument("--lmproj-src", default="/mnt/cached_oses/qiming/LMProj",
+                   help="LMProj source tree for --lmproj-routing")
     p.add_argument("--gate-up", action="store_true",
                    help="allow the fused gate/up kernel (kernel_bench runs set it off)")
     p.add_argument("--min-weight-gib", type=float, default=2.0,
@@ -335,6 +340,18 @@ def main():
             r = sum(ref.values()) if k == "total" else ref.get(k, 0.0)
             line += f" {r:10.2f} {100 * b / r:11.1f}%" if r else f" {'-':>10} {'-':>12}"
         print(line)
+
+    if args.lmproj_routing:
+        from lmproj_moe_split import LMProjMoE
+
+        lmr = LMProjMoE(args.quant, args.tp, m, src=args.lmproj_src)
+        proj = [lmr.project(d) for d in dists]
+        print(f"\nvs LMProj with the bench's routing ({len(dists)} samples, rows per expert "
+              f"passed to LMProj's grouped GEMM model):")
+        print(f"{'part':8} {'bench us':>10} {'LMProj us':>10} {'LMProj/bench':>13}")
+        for k in ("gemm1", "gemm2"):
+            v = statistics.fmean(x[k] for x in proj)
+            print(f"{k:8} {bench[k]:10.2f} {v:10.2f} {100 * v / bench[k]:12.1f}%")
 
 
 if __name__ == "__main__":

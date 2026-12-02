@@ -1,153 +1,158 @@
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
 quant=bf16 tp=2 inter/rank=384 m=62 (decode) routing=real captures rows_per_expert_m62.txt samples=48 active=71.1 gini=0.76 weight_copies=4 (2.2 GiB)
-  sample  0 active= 89 max_rows=   22 remap=   6.49 gemm1= 216.73 act=   2.00 gemm2= 106.68 gather=   4.50
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample  1 active= 83 max_rows=   24 remap=   6.31 gemm1= 204.37 act=   1.94 gemm2= 100.65 gather=   4.41
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample  2 active= 67 max_rows=   21 remap=   6.30 gemm1= 167.59 act=   1.93 gemm2=  82.33 gather=   4.37
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample  3 active= 83 max_rows=   25 remap=   6.28 gemm1= 203.80 act=   1.94 gemm2=  99.70 gather=   4.37
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample  4 active= 74 max_rows=   43 remap=   6.33 gemm1= 183.58 act=   2.01 gemm2=  90.05 gather=   4.41
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample  5 active= 70 max_rows=   40 remap=   6.36 gemm1= 172.91 act=   1.96 gemm2=  84.55 gather=   4.40
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample  6 active= 71 max_rows=   45 remap=   6.12 gemm1= 178.95 act=   1.95 gemm2=  87.12 gather=   4.28
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample  7 active= 71 max_rows=   55 remap=   6.30 gemm1= 177.14 act=   1.95 gemm2=  86.59 gather=   4.41
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample  8 active= 66 max_rows=   45 remap=   6.24 gemm1= 164.35 act=   1.96 gemm2=  79.81 gather=   4.32
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample  9 active= 71 max_rows=   55 remap=   6.18 gemm1= 174.62 act=   1.95 gemm2=  85.72 gather=   4.26
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 10 active= 66 max_rows=   38 remap=   6.34 gemm1= 162.71 act=   1.91 gemm2=  80.73 gather=   4.39
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 11 active= 76 max_rows=   42 remap=   6.35 gemm1= 189.87 act=   2.00 gemm2=  91.12 gather=   4.41
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 12 active= 70 max_rows=   38 remap=   6.33 gemm1= 173.96 act=   1.93 gemm2=  84.81 gather=   4.35
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 13 active= 68 max_rows=   51 remap=   6.22 gemm1= 168.55 act=   1.97 gemm2=  83.01 gather=   4.32
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 14 active= 70 max_rows=   54 remap=   6.40 gemm1= 176.57 act=   1.99 gemm2=  84.91 gather=   4.35
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 15 active= 66 max_rows=   40 remap=   6.20 gemm1= 164.46 act=   1.91 gemm2=  80.63 gather=   4.37
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 16 active= 73 max_rows=   51 remap=   6.36 gemm1= 180.75 act=   1.98 gemm2=  88.37 gather=   4.33
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 17 active= 72 max_rows=   57 remap=   6.33 gemm1= 177.34 act=   2.02 gemm2=  87.10 gather=   4.33
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 18 active= 66 max_rows=   47 remap=   6.34 gemm1= 164.52 act=   1.98 gemm2=  81.52 gather=   4.43
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 19 active= 61 max_rows=   56 remap=   6.34 gemm1= 151.92 act=   2.04 gemm2=  74.91 gather=   4.38
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 20 active= 53 max_rows=   48 remap=   6.36 gemm1= 135.80 act=   2.04 gemm2=  65.79 gather=   4.40
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 21 active= 57 max_rows=   54 remap=   6.39 gemm1= 142.31 act=   2.02 gemm2=  70.34 gather=   4.37
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 22 active= 56 max_rows=   48 remap=   6.36 gemm1= 140.71 act=   1.99 gemm2=  69.03 gather=   4.36
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 23 active= 60 max_rows=   50 remap=   6.34 gemm1= 150.27 act=   2.02 gemm2=  73.36 gather=   4.42
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 24 active= 62 max_rows=   45 remap=   6.34 gemm1= 155.36 act=   2.00 gemm2=  75.53 gather=   4.42
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 25 active= 62 max_rows=   48 remap=   6.33 gemm1= 155.33 act=   2.02 gemm2=  75.63 gather=   4.36
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 26 active= 67 max_rows=   51 remap=   6.19 gemm1= 164.98 act=   2.00 gemm2=  81.49 gather=   4.28
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 27 active= 63 max_rows=   40 remap=   6.19 gemm1= 158.33 act=   2.02 gemm2=  77.51 gather=   4.32
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 28 active= 71 max_rows=   52 remap=   6.28 gemm1= 175.60 act=   1.93 gemm2=  86.34 gather=   4.32
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 29 active= 77 max_rows=   41 remap=   6.23 gemm1= 190.03 act=   1.89 gemm2=  92.47 gather=   4.30
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 30 active= 62 max_rows=   46 remap=   6.18 gemm1= 155.48 act=   1.95 gemm2=  76.02 gather=   4.31
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 31 active= 67 max_rows=   54 remap=   6.27 gemm1= 166.53 act=   1.96 gemm2=  81.50 gather=   4.33
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 32 active= 61 max_rows=   47 remap=   6.20 gemm1= 151.46 act=   2.04 gemm2=  74.85 gather=   4.32
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 33 active= 62 max_rows=   50 remap=   6.20 gemm1= 153.54 act=   2.03 gemm2=  75.73 gather=   4.33
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 34 active= 72 max_rows=   52 remap=   6.21 gemm1= 177.18 act=   1.93 gemm2=  86.95 gather=   4.27
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 35 active= 74 max_rows=   50 remap=   6.30 gemm1= 180.56 act=   1.95 gemm2=  89.30 gather=   4.28
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 36 active= 72 max_rows=   39 remap=   6.34 gemm1= 179.53 act=   2.04 gemm2=  86.69 gather=   4.42
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 37 active= 72 max_rows=   46 remap=   6.27 gemm1= 180.23 act=   2.01 gemm2=  87.81 gather=   4.35
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 38 active= 73 max_rows=   43 remap=   6.29 gemm1= 182.68 act=   2.04 gemm2=  88.71 gather=   4.41
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 39 active= 74 max_rows=   42 remap=   6.35 gemm1= 182.73 act=   1.94 gemm2=  89.27 gather=   4.35
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 40 active= 73 max_rows=   49 remap=   6.34 gemm1= 180.36 act=   2.01 gemm2=  88.29 gather=   4.37
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 41 active= 78 max_rows=   30 remap=   6.30 gemm1= 190.59 act=   1.94 gemm2=  93.94 gather=   4.48
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 42 active= 88 max_rows=   30 remap=   6.29 gemm1= 214.91 act=   1.97 gemm2= 105.35 gather=   4.40
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 43 active= 87 max_rows=   32 remap=   6.28 gemm1= 212.06 act=   1.97 gemm2= 104.45 gather=   4.34
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 44 active= 78 max_rows=   26 remap=   6.31 gemm1= 191.44 act=   1.95 gemm2=  93.92 gather=   4.42
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 45 active= 84 max_rows=   31 remap=   6.22 gemm1= 206.23 act=   1.90 gemm2= 101.30 gather=   4.39
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 46 active= 84 max_rows=   31 remap=   6.30 gemm1= 207.39 act=   1.97 gemm2= 101.16 gather=   4.43
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:39] profiler_start
-USDT:2026-12-01 08:56:26 210389:210389 SyncActivityProfilerHandler.cpp:46] profiler_stop
-  sample 47 active= 89 max_rows=   33 remap=   6.21 gemm1= 215.82 act=   1.92 gemm2= 106.92 gather=   4.30
+  sample  0 active= 89 max_rows=   22 remap=   6.52 gemm1= 216.39 act=   1.94 gemm2= 106.43 gather=   4.40
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample  1 active= 83 max_rows=   24 remap=   6.25 gemm1= 201.26 act=   1.94 gemm2= 100.41 gather=   4.40
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample  2 active= 67 max_rows=   21 remap=   6.26 gemm1= 165.45 act=   1.97 gemm2=  82.21 gather=   4.33
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample  3 active= 83 max_rows=   25 remap=   6.29 gemm1= 201.62 act=   1.95 gemm2=  99.70 gather=   4.42
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample  4 active= 74 max_rows=   43 remap=   6.30 gemm1= 184.31 act=   1.98 gemm2=  89.87 gather=   4.37
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample  5 active= 70 max_rows=   40 remap=   6.24 gemm1= 172.13 act=   1.86 gemm2=  85.06 gather=   4.32
+USDT:2026-12-02 03:30:52 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample  6 active= 71 max_rows=   45 remap=   6.15 gemm1= 177.87 act=   1.98 gemm2=  86.91 gather=   4.36
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample  7 active= 71 max_rows=   55 remap=   6.32 gemm1= 175.49 act=   1.96 gemm2=  86.28 gather=   4.37
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample  8 active= 66 max_rows=   45 remap=   6.30 gemm1= 166.10 act=   2.01 gemm2=  79.99 gather=   4.37
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample  9 active= 71 max_rows=   55 remap=   6.27 gemm1= 175.52 act=   1.99 gemm2=  86.11 gather=   4.35
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 10 active= 66 max_rows=   38 remap=   6.32 gemm1= 164.77 act=   1.91 gemm2=  80.32 gather=   4.43
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 11 active= 76 max_rows=   42 remap=   6.28 gemm1= 186.75 act=   1.92 gemm2=  91.68 gather=   4.40
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 12 active= 70 max_rows=   38 remap=   6.21 gemm1= 173.03 act=   1.97 gemm2=  84.69 gather=   4.33
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 13 active= 68 max_rows=   51 remap=   6.39 gemm1= 168.61 act=   1.97 gemm2=  82.98 gather=   4.37
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 14 active= 70 max_rows=   54 remap=   6.36 gemm1= 172.81 act=   2.01 gemm2=  85.09 gather=   4.42
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 15 active= 66 max_rows=   40 remap=   6.25 gemm1= 166.18 act=   1.94 gemm2=  80.51 gather=   4.32
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 16 active= 73 max_rows=   51 remap=   6.37 gemm1= 179.35 act=   1.96 gemm2=  88.21 gather=   4.33
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 17 active= 72 max_rows=   57 remap=   6.29 gemm1= 176.42 act=   2.01 gemm2=  87.30 gather=   4.40
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 18 active= 66 max_rows=   47 remap=   6.33 gemm1= 165.76 act=   2.04 gemm2=  81.34 gather=   4.33
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 19 active= 61 max_rows=   56 remap=   6.36 gemm1= 152.84 act=   1.97 gemm2=  74.75 gather=   4.34
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 20 active= 53 max_rows=   48 remap=   6.36 gemm1= 135.31 act=   2.05 gemm2=  65.70 gather=   4.45
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 21 active= 57 max_rows=   54 remap=   6.39 gemm1= 142.86 act=   2.03 gemm2=  70.16 gather=   4.36
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 22 active= 56 max_rows=   48 remap=   6.34 gemm1= 142.16 act=   1.97 gemm2=  69.15 gather=   4.36
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 23 active= 60 max_rows=   50 remap=   6.35 gemm1= 152.14 act=   1.99 gemm2=  73.29 gather=   4.46
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 24 active= 62 max_rows=   45 remap=   6.19 gemm1= 154.66 act=   2.04 gemm2=  75.78 gather=   4.35
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 25 active= 62 max_rows=   48 remap=   6.22 gemm1= 155.35 act=   1.92 gemm2=  75.42 gather=   4.37
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 26 active= 67 max_rows=   51 remap=   6.21 gemm1= 166.73 act=   1.95 gemm2=  81.09 gather=   4.33
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 27 active= 63 max_rows=   40 remap=   6.27 gemm1= 157.47 act=   2.04 gemm2=  77.86 gather=   4.39
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 28 active= 71 max_rows=   52 remap=   6.31 gemm1= 175.40 act=   2.00 gemm2=  85.86 gather=   4.31
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 29 active= 77 max_rows=   41 remap=   6.26 gemm1= 188.52 act=   1.93 gemm2=  92.56 gather=   4.39
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 30 active= 62 max_rows=   46 remap=   6.17 gemm1= 153.14 act=   1.98 gemm2=  75.98 gather=   4.35
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 31 active= 67 max_rows=   54 remap=   6.26 gemm1= 166.16 act=   1.97 gemm2=  81.69 gather=   4.32
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 32 active= 61 max_rows=   47 remap=   6.22 gemm1= 152.69 act=   2.05 gemm2=  74.84 gather=   4.36
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 33 active= 62 max_rows=   50 remap=   6.24 gemm1= 152.44 act=   2.05 gemm2=  75.94 gather=   4.33
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 34 active= 72 max_rows=   52 remap=   6.25 gemm1= 177.81 act=   1.93 gemm2=  86.93 gather=   4.29
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 35 active= 74 max_rows=   50 remap=   6.35 gemm1= 182.43 act=   1.99 gemm2=  89.51 gather=   4.42
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 36 active= 72 max_rows=   39 remap=   6.35 gemm1= 180.28 act=   2.01 gemm2=  86.88 gather=   4.41
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 37 active= 72 max_rows=   46 remap=   6.22 gemm1= 180.17 act=   1.96 gemm2=  87.70 gather=   4.32
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 38 active= 73 max_rows=   43 remap=   6.30 gemm1= 180.40 act=   2.05 gemm2=  88.89 gather=   4.36
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 39 active= 74 max_rows=   42 remap=   6.35 gemm1= 182.01 act=   1.96 gemm2=  89.19 gather=   4.41
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 40 active= 73 max_rows=   49 remap=   6.32 gemm1= 180.70 act=   2.00 gemm2=  88.48 gather=   4.36
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 41 active= 78 max_rows=   30 remap=   6.31 gemm1= 192.80 act=   1.92 gemm2=  93.92 gather=   4.39
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 42 active= 88 max_rows=   30 remap=   6.26 gemm1= 214.50 act=   1.93 gemm2= 105.79 gather=   4.37
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 43 active= 87 max_rows=   32 remap=   6.22 gemm1= 213.05 act=   1.92 gemm2= 104.27 gather=   4.37
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 44 active= 78 max_rows=   26 remap=   6.27 gemm1= 191.76 act=   1.98 gemm2=  94.16 gather=   4.36
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 45 active= 84 max_rows=   31 remap=   6.30 gemm1= 205.77 act=   1.96 gemm2= 101.25 gather=   4.30
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 46 active= 84 max_rows=   31 remap=   6.21 gemm1= 206.60 act=   1.92 gemm2= 100.74 gather=   4.35
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-02 03:30:53 227148:227148 SyncActivityProfilerHandler.cpp:46] profiler_stop
+  sample 47 active= 89 max_rows=   33 remap=   6.18 gemm1= 217.75 act=   1.90 gemm2= 106.93 gather=   4.33
 
 part       bench us  LMProj us  LMProj/bench   model us  bench/model
-remap          6.29       1.48         23.6%       6.13       102.7%
-gemm1        176.09     178.84        101.6%     193.16        91.2%
-act            1.97       0.83         42.3%       2.07        95.5%
+remap          6.29       1.48         23.6%       6.13       102.6%
+gemm1        175.91     178.84        101.7%     193.16        91.1%
+act            1.97       0.83         42.3%       2.07        95.4%
 gemm2         86.25      90.16        104.5%      93.34        92.4%
-gather         4.36       1.48         34.0%       4.65        93.9%
-total        274.97     272.81         99.2%     299.34        91.9%
+gather         4.37       1.48         34.0%       4.65        94.0%
+total        274.78     272.81         99.3%     299.34        91.8%
+
+vs LMProj with the bench's routing (48 samples, rows per expert passed to LMProj's grouped GEMM model):
+part       bench us  LMProj us  LMProj/bench
+gemm1        175.91     165.21         93.9%
+gemm2         86.25      83.35         96.6%
