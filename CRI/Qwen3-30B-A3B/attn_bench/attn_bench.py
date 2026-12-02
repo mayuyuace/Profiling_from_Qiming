@@ -22,7 +22,12 @@ compare_with_projection.py from the same steps.csv):
   * decode-only step: fmha_decode + reduce_splitk <-> decode.csv attention
   * mixed step:       all attention kernels       <-> prefill.csv attention
                       (lmproj projects the step's requests as one attention)
-  * q_fp8_quant <-> prefill.csv quantize[fp8]; kv_write is not modeled.
+  * q_fp8_quant <-> prefill.csv quantize[fp8]; LMProj adds the KV write
+                      (bytes / BW) inside its attention node.
+--lmproj-split additionally splits LMProj's attention node into its
+per-request terms (lmproj_split.py) and compares kernel by kernel:
+decode rows <-> fmha_decode (+reduce_splitk, not modeled), prefill rows <->
+fmha_prefill, KV write <-> kv_write.
 --compare-xlsx additionally prints the in-model attn kernels (a different run,
 so its request mix is not identical).
 
@@ -378,6 +383,11 @@ def main():
                    help="first N steps of this m (default: as many as the model profiled, else 20)")
     p.add_argument("--lmproj-csv-dir", default=None,
                    help="kernel_bench lmproj_csv dir: compare each step with LMProj")
+    p.add_argument("--lmproj-split", action="store_true",
+                   help="also compare kernel by kernel: run LMProj in-process (lmproj_split.py) "
+                   "and split its attention node into decode rows / prefill rows / KV write")
+    p.add_argument("--lmproj-src", default="/mnt/cached_oses/qiming/LMProj",
+                   help="LMProj source tree for --lmproj-split")
     p.add_argument("--compare-xlsx", default=None,
                    help="kernel_vs_projection.xlsx: also show the in-model attn kernels "
                    "(and default --num-steps to the profiled step count)")
@@ -388,7 +398,7 @@ def main():
                    help="also print each step's max KV length and fmha/splitK time")
     p.add_argument("--gap-ms", type=float, default=0.0,
                    help="device idle time between layer calls (sync + host sleep)")
-    p.add_argument("--backend", choices=("flash_attn", "xpu_attn"), default="flash_attn",
+    p.add_argument("--backend", choices=("flash_attn", "xpu_attn"), default="xpu_attn",
                    help="attention backend to replay; the server logs which one it uses "
                    "('Using Flash Attention backend.' = flash_attn, the XPU default)")
     p.add_argument("--kv-layout", choices=("LBNHC", "LBHNC"), default="LBNHC",
@@ -439,6 +449,13 @@ def main():
           f"kv_pool_blocks={args.kv_pool_blocks or 'step'} "
           f"block_table_cols={math.ceil(args.max_model_len / BLOCK_SIZE)}")
 
+    splitter = None
+    if args.lmproj_split:
+        from lmproj_split import LMProjSplitter
+
+        splitter = LMProjSplitter(args.quant, args.tp, src=args.lmproj_src)
+    split_rows = []  # (per-kernel bench dict, lmproj split dict)
+
     totals = defaultdict(list)
     proj_rows = []  # (bench_attn, lmproj_attn, bench_q, lmproj_q, mixed)
     for k, (sid, rreqs) in enumerate(steps):
@@ -460,10 +477,18 @@ def main():
         lp = lmproj_step(args.lmproj_csv_dir, args.m, k, mixed) if args.lmproj_csv_dir else {}
         if lp.get("attn") is not None:
             proj_rows.append((b_attn, lp["attn"], per.get("q_fp8_quant", 0.0), lp.get("q_fp8_quant"), mixed))
+        sp = None
+        if splitter is not None:
+            # Same phase/csv as lmproj_step: decode-only steps -> decode.csv.
+            sp = splitter.split(reqs, "prefill" if mixed else "decode")
+            split_rows.append((dict(per), sp))
         if args.per_step:
             extra = ""
             if lp.get("attn") is not None:
                 extra = f" | attn={b_attn:7.2f} lmproj={lp['attn']:7.2f} ({100 * lp['attn'] / b_attn:5.1f}%)"
+            if sp is not None:
+                extra += (f" | lmproj dec={sp['decode_core']:7.2f} pre={sp['prefill_core']:7.2f} "
+                          f"kvw={sp['kv_write']:5.2f}")
             print(f"  step{k:3d} decodes={s.num_decodes:3d} "
                   f"prefills={len(reqs) - s.num_decodes} max_seq={s.max_seq_len:5d} "
                   f"fmha_decode={per.get('fmha_decode', 0.0):7.2f} "
@@ -486,7 +511,32 @@ def main():
             bq = statistics.fmean(q[0] for q in qs)
             lq = statistics.fmean(q[1] for q in qs)
             print(f"{'q_fp8_quant':14} {bq:15.2f} {lq:16.2f} {100 * lq / bq:12.1f}%")
-        print(f"{'kv_write':14} {bench.get('kv_write', 0.0):15.2f} {'(not modeled)':>16}")
+        print(f"{'kv_write':14} {bench.get('kv_write', 0.0):15.2f} "
+              f"{'(inside attention)':>16}")
+    if split_rows:
+        n = len(split_rows)
+
+        def mean_b(*keys):
+            return sum(b.get(c, 0.0) for b, _ in split_rows for c in keys) / n
+
+        def mean_l(key):
+            return sum(s[key] for _, s in split_rows) / n
+
+        rows = [
+            ("decode rows", "fmha_decode", mean_b("fmha_decode"), mean_l("decode_core")),
+            ("  +splitK", "+reduce_splitk", mean_b("fmha_decode", "reduce_splitk"), mean_l("decode_core")),
+            ("prefill rows", "fmha_prefill", mean_b("fmha_prefill"), mean_l("prefill_core")),
+            ("kv_write", "kv_write", mean_b("kv_write"), mean_l("kv_write")),
+            ("attn total", "decode+splitK+prefill+kv_write",
+             mean_b("fmha_decode", "reduce_splitk", "fmha_prefill", "kv_write"), mean_l("total")),
+        ]
+        print(f"\nvs LMProj per kernel ({n} steps; LMProj attention node split into its "
+              f"per-request terms, ReduceSplitK not modeled):")
+        print(f"{'':14} {'bench kernel':31} {'bench us/layer':>15} {'LMProj us/layer':>16} {'LMProj/bench':>13}")
+        for name, kern, b, l in rows:
+            if b or l:
+                pct = f"{100 * l / b:12.1f}%" if b else f"{'-':>13}"
+                print(f"{name:14} {kern:31} {b:15.2f} {l:16.2f} {pct}")
     print(f"\n{'component':14} {'bench us/layer':>15}" + (f" {'model us/layer':>15} {'bench/model':>12}" if ref else ""))
     for c in COMPONENTS + ("total",):
         b = sum(bench.values()) if c == "total" else bench.get(c, 0.0)

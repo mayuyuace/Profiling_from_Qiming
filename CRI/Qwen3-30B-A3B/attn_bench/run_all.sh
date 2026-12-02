@@ -26,7 +26,7 @@ for cfg in "bf16 1 52" "bf16 2 62" "bf16 4 68" "mxfp8 1 72" "mxfp8 2 74" "mxfp8 
     ZE_AFFINITY_MASK=$DEVICE python "$HERE/attn_bench.py" --quant $q --tp $tp --m $m \
       --steps-csv "$steps" \
       --lmproj-csv-dir "$KB/$q/tp$tp/lmproj_csv" \
-      --compare-xlsx "$KB/$q/tp$tp/kernel_vs_projection.xlsx" --per-step \
+      --compare-xlsx "$KB/$q/tp$tp/kernel_vs_projection.xlsx" --lmproj-split --per-step \
       > "$OUT/${q}_tp${tp}_m${m}.log" 2>&1
     echo "$q tp$tp m$m rc=$?"
   done
