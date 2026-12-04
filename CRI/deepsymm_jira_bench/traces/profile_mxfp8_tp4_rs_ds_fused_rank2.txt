@@ -1,0 +1,36 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg      Self XPU    Self XPU %     XPU total  XPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+__sycl_kernel_c10d::symmetric_memory::barrier_kernel...         0.00%       0.000us         0.00%       0.000us       0.000us       3.033ms        62.07%       3.033ms     121.333us            25  
+                                            aten::copy_         8.02%     276.934us        23.56%     813.257us      23.236us       1.313ms        26.87%       1.313ms      37.516us            35  
+                          Memcpy D2D (Device -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       1.279ms        26.16%       1.279ms      85.239us            15  
+                                              aten::sum         2.87%      98.986us         4.96%     171.350us      34.270us     247.394us         5.06%     247.394us      49.479us             5  
+void __sycl_kernel_at::native::xpu::reduce_kernel<4,...         0.00%       0.000us         0.00%       0.000us       0.000us     247.394us         5.06%     247.394us      49.479us             5  
+                                    aten::_scaled_mm_v2        28.40%     980.388us        51.80%       1.788ms      89.415us     220.413us         4.51%     254.886us      12.744us            20  
+                                            gemm_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     220.413us         4.51%     220.413us      11.021us            20  
+                          _C::per_token_group_fp8_quant         1.87%      64.501us         5.30%     182.968us      36.594us      72.498us         1.48%      72.498us      14.500us             5  
+vllm::quant_kernels_asm::per_token_group_quant_mxfp8...         0.00%       0.000us         0.00%       0.000us       0.000us      72.498us         1.48%      72.498us      14.500us             5  
+void __sycl_kernel_at::native::xpu::elementwise_glob...         0.00%       0.000us         0.00%       0.000us       0.000us      34.473us         0.71%      34.473us       1.724us            20  
+                                             aten::view         1.09%      37.805us         1.09%      37.805us       2.520us       0.000us         0.00%       0.000us       0.000us            15  
+                                       aten::empty_like         0.52%      17.883us         1.95%      67.455us       2.698us       0.000us         0.00%       0.000us       0.000us            25  
+                                    aten::empty_strided         0.52%      17.833us         0.52%      17.833us       3.567us       0.000us         0.00%       0.000us       0.000us             5  
+                                            aten::empty         1.30%      44.816us         1.30%      44.816us       1.494us       0.000us         0.00%       0.000us       0.000us            30  
+                       urEnqueueKernelLaunchWithArgsExp         6.59%     227.679us        26.99%     931.995us      12.427us       0.000us         0.00%       0.000us       0.000us            75  
+                                   zeKernelSetGroupSize         0.11%       3.746us         0.11%       3.746us       0.050us       0.000us         0.00%       0.000us       0.000us            75  
+                                        Instrumentation        11.92%     411.534us        11.92%     411.534us       0.820us       0.000us         0.00%       0.000us       0.000us           502  
+           zeCommandListAppendLaunchKernelWithArguments         9.94%     343.346us         9.94%     343.346us       4.578us       0.000us         0.00%       0.000us       0.000us            75  
+                                          aten::movedim         1.22%      41.978us         2.31%      79.673us       5.312us       0.000us         0.00%       0.000us       0.000us            15  
+                                          aten::permute         0.89%      30.900us         1.09%      37.695us       2.513us       0.000us         0.00%       0.000us       0.000us            15  
+                                       aten::as_strided         1.09%      37.579us         1.09%      37.579us       0.376us       0.000us         0.00%       0.000us       0.000us           100  
+                                          aten::flatten         0.07%       2.464us         0.07%       2.464us       0.493us       0.000us         0.00%       0.000us       0.000us             5  
+                                            aten::chunk         0.42%      14.388us         4.20%     144.927us       9.662us       0.000us         0.00%       0.000us       0.000us            15  
+                                            aten::split         1.51%      52.023us         3.78%     130.539us       8.703us       0.000us         0.00%       0.000us       0.000us            15  
+                                           aten::narrow         1.03%      35.586us         2.27%      78.516us       1.309us       0.000us         0.00%       0.000us       0.000us            60  
+                                            aten::slice         0.83%      28.771us         1.24%      42.930us       0.716us       0.000us         0.00%       0.000us       0.000us            60  
+                                        aten::new_empty         0.20%       6.970us         0.40%      13.713us       2.743us       0.000us         0.00%       0.000us       0.000us             5  
+                                  zeKernelGetProperties         0.16%       5.403us         0.16%       5.403us       0.180us       0.000us         0.00%       0.000us       0.000us            30  
+                         zeCommandListAppendSignalEvent         0.12%       4.045us         0.12%       4.045us       0.202us       0.000us         0.00%       0.000us       0.000us            20  
+                        zeCommandListAppendWaitOnEvents         1.74%      60.134us         1.74%      60.134us       6.013us       0.000us         0.00%       0.000us       0.000us            10  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 3.453ms
+Self XPU time total: 4.887ms

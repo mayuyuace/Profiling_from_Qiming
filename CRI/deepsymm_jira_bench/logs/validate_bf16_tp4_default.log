@@ -1,0 +1,39 @@
+[rank2]:W1204 03:01:02.950000 33358 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1204 03:01:02.951000 33358 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1204 03:01:02.951000 33358 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 03:01:02.990000 33356 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 03:01:02.990000 33356 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 03:01:02.991000 33356 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1204 03:01:02.995000 33359 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1204 03:01:02.996000 33359 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1204 03:01:02.996000 33359 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1204 03:01:02.996000 33357 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 03:01:02.996000 33357 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 03:01:02.997000 33357 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-03:01:03:33356 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:01:03:33358 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:01:03:33357 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:01:03:33359 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:01:04:33356:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"op": "ag", "path": "vllm", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.5401819999999999, "mean": 0.5597690866666667, "p10": 0.5268229999999999, "p90": 0.557188, "min": 0.512344, "b2b": 0.32877708, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_ref", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.5721615, "mean": 0.5777202, "p10": 0.556927, "p90": 0.591719, "min": 0.544115, "b2b": 0.33294792, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_fused", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.667786, "mean": 0.7015839266666667, "p10": 0.620208, "p90": 0.7134889999999999, "min": 0.5972919999999999, "b2b": 0.31256354, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+{"op": "rs", "path": "vllm", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.46562549999999997, "mean": 0.4696087199999999, "p10": 0.45125, "p90": 0.487761, "min": 0.435156, "b2b": 0.32540625999999995, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_ref", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.5584374999999999, "mean": 0.56413474, "p10": 0.545885, "p90": 0.582865, "min": 0.537084, "b2b": 0.3317875, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_fused", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.6242449999999999, "mean": 0.6237676666666666, "p10": 0.608854, "p90": 0.636979, "min": 0.591302, "b2b": 0.41857292, "rel_err_vs_vllm": 0.002975424751639366, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}

@@ -1,0 +1,36 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg      Self XPU    Self XPU %     XPU total  XPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                  xccl:_all_gather_base         0.00%       0.000us         0.00%       0.000us       0.000us       1.442ms        93.92%       1.442ms     288.372us             5  
+                                     record_param_comms        27.70%       1.652ms        50.75%       3.027ms     605.344us       1.237ms        80.60%       1.237ms     247.476us             5  
+allgatherv_large_su_ring_chunking<sycl::_V1::ext::on...         0.00%       0.000us         0.00%       0.000us       0.000us     773.850us        50.41%     773.850us      77.385us            10  
+allgatherv_large_su_ring_chunking<sycl::_V1::ext::on...         0.00%       0.000us         0.00%       0.000us       0.000us     412.811us        26.89%     412.811us      82.562us             5  
+                                       _xpu_C::fp8_gemm         5.73%     341.665us         9.54%     568.741us     113.748us     208.436us        13.58%     208.436us      41.687us             5  
+                                            gemm_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     208.436us        13.58%     208.436us      41.687us             5  
+                          _C::per_token_group_fp8_quant         1.51%      90.222us        32.60%       1.945ms     388.915us      89.373us         5.82%      89.373us      17.875us             5  
+vllm::quant_kernels_asm::per_token_group_quant_mxfp8...         0.00%       0.000us         0.00%       0.000us       0.000us      89.373us         5.82%      89.373us      17.875us             5  
+invoke_p2p_barrier(std::shared_ptr<ccl_comm>, sycl::...         0.00%       0.000us         0.00%       0.000us       0.000us      33.118us         2.16%      33.118us       2.208us            15  
+                                  oneccl_invoke_barrier         0.00%       0.000us         0.00%       0.000us       0.000us      17.603us         1.15%      17.603us       3.521us             5  
+                                            aten::empty         1.24%      73.876us         1.24%      73.876us       3.694us       0.000us         0.00%       0.000us       0.000us            20  
+                                 c10d::_allgather_base_         3.35%     200.018us        54.10%       3.227ms     645.348us       0.000us         0.00%       1.237ms     247.476us             5  
+                  zeCommandListIsGraphCaptureEnabledExt         0.03%       1.948us         0.03%       1.948us       0.056us       0.000us         0.00%       0.000us       0.000us            35  
+                                  xccl:_all_gather_base         0.00%       0.000us             0       2.868ms     573.660us       0.000us         0.00%       0.000us       0.000us             5  
+                                zeMemGetAllocProperties         0.12%       6.955us         0.12%       6.955us       0.348us       0.000us         0.00%       0.000us       0.000us            20  
+                                  zeDeviceGetProperties         0.20%      11.873us         0.20%      11.873us       0.594us       0.000us         0.00%       0.000us       0.000us            20  
+                 zeDeviceGetCommandQueueGroupProperties         0.07%       4.419us         0.07%       4.419us       0.221us       0.000us         0.00%       0.000us       0.000us            20  
+                                   zeMemGetAddressRange         0.04%       2.665us         0.04%       2.665us       0.533us       0.000us         0.00%       0.000us       0.000us             5  
+                       urEnqueueKernelLaunchWithArgsExp        13.70%     817.331us        56.02%       3.341ms      74.251us       0.000us         0.00%       0.000us       0.000us            45  
+                                   zeKernelSetGroupSize         0.10%       5.793us         0.10%       5.793us       0.129us       0.000us         0.00%       0.000us       0.000us            45  
+                                        Instrumentation        33.22%       1.981ms        33.22%       1.981ms       1.232us       0.000us         0.00%       0.000us       0.000us          1608  
+           zeCommandListAppendLaunchKernelWithArguments         9.56%     570.261us         9.56%     570.261us      12.672us       0.000us         0.00%       0.000us       0.000us            45  
+                         zeCommandListAppendSignalEvent         0.06%       3.720us         0.06%       3.720us       0.248us       0.000us         0.00%       0.000us       0.000us            15  
+                                       aten::empty_like         0.26%      15.533us         0.95%      56.865us      11.373us       0.000us         0.00%       0.000us       0.000us             5  
+                                    aten::empty_strided         1.11%      66.450us         1.11%      66.450us       6.645us       0.000us         0.00%       0.000us       0.000us            10  
+                                                aten::t         0.62%      36.747us         1.12%      66.867us      13.373us       0.000us         0.00%       0.000us       0.000us             5  
+                                        aten::transpose         0.24%      14.609us         0.51%      30.120us       6.024us       0.000us         0.00%       0.000us       0.000us             5  
+                                       aten::as_strided         0.26%      15.511us         0.26%      15.511us       3.102us       0.000us         0.00%       0.000us       0.000us             5  
+                                             aten::ones         0.30%      17.923us         0.87%      52.075us      10.415us       0.000us         0.00%       0.000us       0.000us             5  
+                                            aten::fill_         0.18%      10.826us         0.18%      10.826us       2.165us       0.000us         0.00%       0.000us       0.000us             5  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 5.964ms
+Self XPU time total: 1.535ms

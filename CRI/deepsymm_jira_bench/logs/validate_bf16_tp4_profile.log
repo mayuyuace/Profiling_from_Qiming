@@ -1,0 +1,79 @@
+[rank2]:W1204 03:03:19.102000 37608 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1204 03:03:19.102000 37608 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1204 03:03:19.103000 37608 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1204 03:03:19.333000 37607 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 03:03:19.334000 37607 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 03:03:19.334000 37607 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1204 03:03:19.446000 37609 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1204 03:03:19.446000 37609 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1204 03:03:19.446000 37609 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 03:03:19.466000 37606 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 03:03:19.466000 37606 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 03:03:19.466000 37606 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-03:03:19:37606 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:03:19:37609 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:03:19:37607 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:03:19:37608 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:03:21:37606:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"op": "ag", "path": "vllm", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.546485, "mean": 0.59850522, "p10": 0.529844, "p90": 0.586406, "min": 0.5163019999999999, "b2b": 0.33113126000000004, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_ref", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.5739845, "mean": 0.5782124799999999, "p10": 0.552708, "p90": 0.6105729999999999, "min": 0.550833, "b2b": 0.33230314, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_fused", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.647708, "mean": 0.6551292200000001, "p10": 0.612448, "p90": 0.7007289999999999, "min": 0.590989, "b2b": 0.3125677, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 4, "dtype": "bf16", "M": 4096}
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:46] profiler_stop
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+{"op": "rs", "path": "vllm", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.47460949999999996, "mean": 0.47689997999999995, "p10": 0.45213499999999995, "p90": 0.5066149999999999, "min": 0.44442699999999996, "b2b": 0.32841353999999995, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_ref", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.5562499999999999, "mean": 0.57483852, "p10": 0.534948, "p90": 0.620781, "min": 0.523594, "b2b": 1.9984937399999998, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_fused", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.636354, "mean": 0.65945948, "p10": 0.611927, "p90": 0.682136, "min": 0.593907, "b2b": 0.43739061999999995, "rel_err_vs_vllm": 0.002975424751639366, "env": {}, "tag": "profile", "tp": 4, "dtype": "bf16", "M": 4096}
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:23 37609:37609 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37607:37607 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37606:37606 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:23 37608:37608 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:24 37609:37609 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:24 37607:37607 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:24 37606:37606 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:24 37608:37608 SyncActivityProfilerHandler.cpp:46] profiler_stop

@@ -1,0 +1,32 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg      Self XPU    Self XPU %     XPU total  XPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                   xccl:reduce_scatter_tensor_coalesced         0.00%       0.000us         0.00%       0.000us       0.000us       1.618ms        72.31%       1.618ms     323.585us             5  
+                                     record_param_comms        24.66%     592.302us        36.15%     868.360us      86.836us       1.612ms        72.05%       1.612ms     161.218us            10  
+reduce_scatter_large_su_ring_multi_kernels<sycl::_V1...         0.00%       0.000us         0.00%       0.000us       0.000us     784.061us        35.04%     784.061us     156.812us             5  
+                                  oneccl_invoke_barrier         0.00%       0.000us         0.00%       0.000us       0.000us     631.248us        28.21%     631.248us     126.250us             5  
+                                               aten::mm        17.49%     420.056us        27.27%     654.998us     131.000us     625.310us        27.95%     625.310us     125.062us             5  
+                                            gemm_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     625.310us        27.95%     625.310us     125.062us             5  
+invoke_p2p_barrier(std::shared_ptr<ccl_comm>, sycl::...         0.00%       0.000us         0.00%       0.000us       0.000us     112.914us         5.05%     112.914us      22.583us             5  
+reduce_scatter_large_su_ring_multi_kernels<sycl::_V1...         0.00%       0.000us         0.00%       0.000us       0.000us      83.956us         3.75%      83.956us      16.791us             5  
+                                           aten::matmul         0.41%       9.740us        27.67%     664.738us     132.948us       0.000us         0.00%     625.310us     125.062us             5  
+                                          aten::resize_         0.22%       5.194us         0.22%       5.194us       1.039us       0.000us         0.00%       0.000us       0.000us             5  
+                                zeMemGetAllocProperties         0.29%       7.033us         0.29%       7.033us       0.201us       0.000us         0.00%       0.000us       0.000us            35  
+                                            aten::empty         0.73%      17.533us         0.73%      17.533us       1.753us       0.000us         0.00%       0.000us       0.000us            10  
+                  zeCommandListIsGraphCaptureEnabledExt         0.03%       0.819us         0.03%       0.819us       0.041us       0.000us         0.00%       0.000us       0.000us            20  
+                       urEnqueueKernelLaunchWithArgsExp         4.49%     107.856us        17.26%     414.507us      16.580us       0.000us         0.00%       0.000us       0.000us            25  
+                                   zeKernelSetGroupSize         0.13%       3.208us         0.13%       3.208us       0.128us       0.000us         0.00%       0.000us       0.000us            25  
+                                        Instrumentation         6.93%     166.514us         6.93%     166.514us       0.900us       0.000us         0.00%       0.000us       0.000us           185  
+           zeCommandListAppendLaunchKernelWithArguments         6.32%     151.752us         6.32%     151.752us       6.070us       0.000us         0.00%       0.000us       0.000us            25  
+                _c10d_functional::reduce_scatter_tensor         5.14%     123.467us        43.47%       1.044ms     208.823us       0.000us         0.00%       1.612ms     322.436us             5  
+                 c10d::reduce_scatter_tensor_coalesced_         4.06%      97.407us        37.89%     910.213us     182.043us       0.000us         0.00%       1.612ms     322.436us             5  
+                         zeCommandListAppendSignalEvent         0.18%       4.443us         0.18%       4.443us       0.148us       0.000us         0.00%       0.000us       0.000us            30  
+                        zeCommandListAppendWaitOnEvents         2.72%      65.379us         2.72%      65.379us       6.538us       0.000us         0.00%       0.000us       0.000us            10  
+                   xccl:reduce_scatter_tensor_coalesced         0.00%       0.000us             0     691.717us     138.343us       0.000us         0.00%       0.000us       0.000us             5  
+                                  zeDeviceGetProperties         0.27%       6.525us         0.27%       6.525us       0.653us       0.000us         0.00%       0.000us       0.000us            10  
+                          _c10d_functional::wait_tensor         5.64%     135.384us        28.92%     694.671us      46.311us       0.000us         0.00%       0.000us       0.000us            15  
+                                         PythonSubclass        15.68%     376.610us        20.97%     503.733us     100.747us       0.000us         0.00%       0.000us       0.000us             5  
+                                    zeDeviceSynchronize         4.61%     110.772us         4.61%     110.772us      55.386us       0.000us         0.00%       0.000us       0.000us             2  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 2.402ms
+Self XPU time total: 2.237ms

@@ -1,0 +1,36 @@
+[rank1]:W1204 03:22:19.217000 40864 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 03:22:19.218000 40864 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 03:22:19.218000 40864 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 03:22:19.218000 40863 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 03:22:19.218000 40863 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 03:22:19.219000 40863 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-03:22:25:40863 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:22:25:40864 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:22:26:40863:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "full/vllm_tp", "b2b": 1.1569965333333334, "samples": [1.1881145999999998, 1.1569965333333334, 1.1545816], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "full/vllm_tp_xcclAR", "b2b": 1.1562378666666666, "samples": [1.1613194333333332, 1.1557100666666666, 1.1562378666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "full/vllm_sp_bf16ag", "b2b": 1.1547969, "samples": [1.1547969, 1.1539132, 1.1575798666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "full/vllm_sp_q8ag", "b2b": 1.0676076333333333, "samples": [1.0676076333333333, 1.0668212, 1.0710972333333333], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "full/ds_ref", "b2b": 1.1728350666666667, "samples": [1.1728350666666667, 1.1724444333333333, 1.1754548666666667], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "full/ds_fused", "b2b": 1.1280156333333333, "samples": [1.1280989666666665, 1.1271892333333333, 1.1280156333333333], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "dispatch/vllm_tp(quant+remap, no comm)", "b2b": 0.13223436666666666, "samples": [0.13223436666666666, 0.13230899999999998, 0.1322066], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "dispatch/vllm_sp_bf16ag(AG+quant+remap)", "b2b": 0.3493975666666666, "samples": [0.34835416666666663, 0.3508090333333333, 0.3493975666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "dispatch/vllm_sp_q8ag(quant+AG+remap)", "b2b": 0.26019096666666663, "samples": [0.2590381666666667, 0.2611736333333333, 0.26019096666666663], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "dispatch/ds_ref(quant+AG+permute)", "b2b": 0.24289063333333333, "samples": [0.24289063333333333, 0.24434896666666667, 0.24177256666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "dispatch/ds_fused(quant+fused)", "b2b": 0.20064236666666665, "samples": [0.20064236666666665, 0.2009809, 0.20064236666666665], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "experts/XpuFusedMoe(incl remap+gather)", "b2b": 0.7595555333333334, "samples": [0.7595555333333334, 0.7590955, 0.7597326333333333], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "experts/grouped_gemm(ds layout)", "b2b": 0.6131996333333334, "samples": [0.6131996333333334, 0.6118975666666666, 0.6157638666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "combine/vllm_tp(gather+AR)", "b2b": 0.4961944666666666, "samples": [0.4969184, 0.4958698, 0.4961944666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "combine/vllm_tp(gather+xcclAR)", "b2b": 0.49694616666666663, "samples": [0.49694616666666663, 0.4969514, 0.49676736666666665], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "combine/vllm_sp(gather+RS)", "b2b": 0.3269896, "samples": [0.32681773333333336, 0.3269896, 0.3271232333333333], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "combine/ds_ref(unpermute+RS)", "b2b": 0.32733333333333337, "samples": [0.32733333333333337, 0.32589583333333333, 0.3291632], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "combine/ds_fused", "b2b": 0.29098436666666666, "samples": [0.2899791666666667, 0.2927899333333333, 0.29098436666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "piece/AR_only", "b2b": 0.35118923333333335, "samples": [0.35062499999999996, 0.3515538333333333, 0.35118923333333335], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "piece/xcclAR_only", "b2b": 0.3516875, "samples": [0.351783, 0.35128123333333333, 0.3516875], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "piece/RS_only", "b2b": 0.1737743, "samples": [0.17410416666666664, 0.1737743, 0.17352776666666667], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "piece/AG_bf16_only", "b2b": 0.1618472, "samples": [0.1618472, 0.16315453333333335, 0.1614618], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "piece/remap_only", "b2b": 0.10423783333333334, "samples": [0.10423783333333334, 0.10490626666666666, 0.10423783333333334], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "piece/moe_gather_only", "b2b": 0.1327448, "samples": [0.13324303333333332, 0.1327448, 0.13260763333333334], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "piece/quant_full", "b2b": 0.019057266666666666, "samples": [0.0191823, 0.019057266666666666, 0.018871533333333333], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 2, "dtype": "mxfp8", "path": "piece/quant_local", "b2b": 0.01760763333333333, "samples": [0.016039933333333332, 0.01760763333333333, 0.01920833333333333], "ar_impl": "xccl"}
+rel_err vs vllm_tp: {"vllm_tp_dsAR": null, "vllm_sp_bf16ag": 0.0, "vllm_sp_q8ag": 0.0, "ds_ref": 0.015079018659889698, "ds_fused": 0.015019495040178299}

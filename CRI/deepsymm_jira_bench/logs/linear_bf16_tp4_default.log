@@ -1,0 +1,47 @@
+[rank1]:W1204 02:46:07.788000 7004 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 02:46:07.788000 7004 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 02:46:07.789000 7004 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1204 02:46:07.789000 7006 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1204 02:46:07.789000 7006 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1204 02:46:07.790000 7006 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank2]:W1204 02:46:08.456000 7005 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1204 02:46:08.457000 7005 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1204 02:46:08.457000 7005 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 02:46:08.457000 7003 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 02:46:08.457000 7003 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 02:46:08.458000 7003 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-02:46:08: 7003 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:46:08: 7006 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:46:08: 7004 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:46:08: 7005 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:46:10: 7003:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"op": "ag", "path": "vllm", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.5458335000000001, "mean": 0.5726583133333333, "p10": 0.529583, "p90": 0.58802, "min": 0.5168229999999999, "b2b": 0.33036772, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_ref", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.586745, "mean": 0.6029527933333333, "p10": 0.566093, "p90": 0.666146, "min": 0.553438, "b2b": 0.33279584, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_fused", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.6701564999999999, "mean": 0.6879072666666666, "p10": 0.625261, "p90": 0.793646, "min": 0.594792, "b2b": 0.31202707999999996, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+{"op": "rs", "path": "vllm", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.483307, "mean": 0.49026077999999995, "p10": 0.458958, "p90": 0.524948, "min": 0.443698, "b2b": 0.32716144, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_ref", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.577005, "mean": 0.6220388533333333, "p10": 0.548542, "p90": 0.63573, "min": 0.540052, "b2b": 0.33272188, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_fused", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.63513, "mean": 0.6398672733333334, "p10": 0.6153649999999999, "p90": 0.674375, "min": 0.597864, "b2b": 0.41214895999999995, "rel_err_vs_vllm": 0.002975424751639366, "env": {}, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "gemm_ag", "path": "F.linear(vllm)", "N": 1280, "K": 2048, "gemm_M": 1024, "layout": "ba", "median": 0.1253125, "mean": 0.12943758, "p10": 0.111042, "p90": 0.15317699999999998, "min": 0.10380199999999999, "b2b": 0.024375, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "gemm_ag", "path": "torch.mm(deepsymm)", "N": 1280, "K": 2048, "gemm_M": 1024, "layout": "ba", "median": 0.1221355, "mean": 0.1442958, "p10": 0.098854, "p90": 0.217552, "min": 0.094427, "b2b": 0.03873958, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "gemm_ag", "path": "F.linear(vllm)", "N": 1280, "K": 2048, "gemm_M": 4096, "layout": "ba", "median": 0.228984, "mean": 0.22952402, "p10": 0.21895799999999999, "p90": 0.24265699999999998, "min": 0.204896, "b2b": 0.08039999999999999, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "gemm_ag", "path": "torch.mm(deepsymm)", "N": 1280, "K": 2048, "gemm_M": 4096, "layout": "ba", "median": 0.21096349999999997, "mean": 0.21184788, "p10": 0.199792, "p90": 0.226979, "min": 0.19156299999999998, "b2b": 0.0792625, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "gemm_rs", "path": "F.linear(vllm)", "N": 2048, "K": 1024, "gemm_M": 1024, "layout": "ba", "median": 0.2328385, "mean": 0.23441454, "p10": 0.219323, "p90": 0.246719, "min": 0.2125, "b2b": 0.04244479999999999, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "gemm_rs", "path": "torch.mm(deepsymm)", "N": 2048, "K": 1024, "gemm_M": 1024, "layout": "ba", "median": 0.21487, "mean": 0.21442605999999997, "p10": 0.20005199999999998, "p90": 0.227344, "min": 0.18984399999999998, "b2b": 0.039383339999999996, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "gemm_rs", "path": "F.linear(vllm)", "N": 2048, "K": 1024, "gemm_M": 4096, "layout": "ba", "median": 0.228177, "mean": 0.24887293999999996, "p10": 0.219583, "p90": 0.24650999999999998, "min": 0.21354199999999998, "b2b": 0.06617395999999999, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "gemm_rs", "path": "torch.mm(deepsymm)", "N": 2048, "K": 1024, "gemm_M": 4096, "layout": "ba", "median": 0.21234399999999998, "mean": 0.33240626, "p10": 0.200104, "p90": 0.22833299999999998, "min": 0.188698, "b2b": 0.06745625999999999, "tag": "default", "tp": 4, "dtype": "bf16", "M": 4096}

@@ -1,0 +1,33 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg      Self XPU    Self XPU %     XPU total  XPU time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                              xccl:_reduce_scatter_base         0.00%       0.000us         0.00%       0.000us       0.000us       1.738ms        84.82%       1.738ms     347.694us             5  
+                                     record_param_comms        22.19%     479.810us        39.97%     864.245us     172.849us       1.729ms        84.35%       1.729ms     345.747us             5  
+reduce_scatter_large_su_ring_multi_kernels<sycl::_V1...         0.00%       0.000us         0.00%       0.000us       0.000us     818.015us        39.91%     818.015us      81.802us            10  
+                                  oneccl_invoke_barrier         0.00%       0.000us         0.00%       0.000us       0.000us     388.436us        18.95%     388.436us      77.687us             5  
+reduce_scatter_large_su_ring_multi_kernels<sycl::_V1...         0.00%       0.000us         0.00%       0.000us       0.000us     387.810us        18.92%     387.810us      77.562us             5  
+                                               aten::mm        13.84%     299.214us        20.61%     445.566us      89.113us     320.831us        15.65%     320.831us      64.166us             5  
+                                            gemm_kernel         0.00%       0.000us         0.00%       0.000us       0.000us     320.831us        15.65%     320.831us      64.166us             5  
+invoke_p2p_barrier(std::shared_ptr<ccl_comm>, sycl::...         0.00%       0.000us         0.00%       0.000us       0.000us     101.661us         4.96%     101.661us       6.777us            15  
+reduce_scatter_large_su_ring_multi_kernels<sycl::_V1...         0.00%       0.000us         0.00%       0.000us       0.000us      32.811us         1.60%      32.811us       6.562us             5  
+                                           aten::linear         0.57%      12.375us        23.12%     499.891us      99.978us       0.000us         0.00%     320.831us      64.166us             5  
+                                                aten::t         0.74%      16.051us         1.68%      36.278us       7.256us       0.000us         0.00%       0.000us       0.000us             5  
+                                        aten::transpose         0.46%       9.917us         0.94%      20.227us       4.045us       0.000us         0.00%       0.000us       0.000us             5  
+                                       aten::as_strided         0.48%      10.310us         0.48%      10.310us       2.062us       0.000us         0.00%       0.000us       0.000us             5  
+                                           aten::matmul         0.26%       5.672us        20.87%     451.238us      90.248us       0.000us         0.00%     320.831us      64.166us             5  
+                                          aten::resize_         0.16%       3.536us         0.16%       3.536us       0.707us       0.000us         0.00%       0.000us       0.000us             5  
+                                zeMemGetAllocProperties         0.25%       5.422us         0.25%       5.422us       0.155us       0.000us         0.00%       0.000us       0.000us            35  
+                                            aten::empty         0.54%      11.725us         0.54%      11.725us       1.173us       0.000us         0.00%       0.000us       0.000us            10  
+                  zeCommandListIsGraphCaptureEnabledExt         0.04%       0.809us         0.04%       0.809us       0.027us       0.000us         0.00%       0.000us       0.000us            30  
+                       urEnqueueKernelLaunchWithArgsExp         7.01%     151.519us        23.61%     510.441us      11.343us       0.000us         0.00%       0.000us       0.000us            45  
+                                   zeKernelSetGroupSize         0.11%       2.391us         0.11%       2.391us       0.053us       0.000us         0.00%       0.000us       0.000us            45  
+                                        Instrumentation         7.57%     163.608us         7.57%     163.608us       0.496us       0.000us         0.00%       0.000us       0.000us           330  
+           zeCommandListAppendLaunchKernelWithArguments         9.93%     214.701us         9.93%     214.701us       4.771us       0.000us         0.00%       0.000us       0.000us            45  
+                            c10d::_reduce_scatter_base_         4.37%      94.465us        44.34%     958.710us     191.742us       0.000us         0.00%       1.729ms     345.747us             5  
+                              xccl:_reduce_scatter_base         0.00%       0.000us             0     820.578us     164.116us       0.000us         0.00%       0.000us       0.000us             5  
+                                  zeDeviceGetProperties         0.21%       4.449us         0.21%       4.449us       0.445us       0.000us         0.00%       0.000us       0.000us            10  
+                         zeCommandListAppendSignalEvent         0.09%       1.843us         0.09%       1.843us       0.123us       0.000us         0.00%       0.000us       0.000us            15  
+                                    zeDeviceSynchronize        31.20%     674.575us        31.20%     674.575us     337.288us       0.000us         0.00%       0.000us       0.000us             2  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 2.162ms
+Self XPU time total: 2.050ms

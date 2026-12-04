@@ -1,0 +1,80 @@
+=== tp=2 dtype=mxfp8 cfg=default env=[] ===
+rc=0 -> logs/moe_mxfp8_tp2_default.log
+=== tp=2 dtype=mxfp8 cfg=d_push__c_push env=[FUSION_RING_DISPATCH=push FUSION_RING_COMBINE=push] ===
+rc=0 -> logs/moe_mxfp8_tp2_d_push__c_push.log
+=== tp=2 dtype=mxfp8 cfg=d_staged__c_staged env=[FUSION_RING_DISPATCH=0 FUSION_RING_COMBINE=0] ===
+rc=0 -> logs/moe_mxfp8_tp2_d_staged__c_staged.log
+=== tp=2 dtype=mxfp8 cfg=d_pullwg16__c_pullwg16 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=16 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=16] ===
+rc=0 -> logs/moe_mxfp8_tp2_d_pullwg16__c_pullwg16.log
+=== tp=2 dtype=mxfp8 cfg=d_pullwg32__c_pullwg32 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=32 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=32] ===
+rc=0 -> logs/moe_mxfp8_tp2_d_pullwg32__c_pullwg32.log
+=== tp=2 dtype=mxfp8 cfg=d_pullwg96__c_pullwg64 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=96 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=64] ===
+rc=0 -> logs/moe_mxfp8_tp2_d_pullwg96__c_pullwg64.log
+=== tp=2 dtype=mxfp8 cfg=d_pullwg128__c_pullwg96 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=128 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=96] ===
+rc=0 -> logs/moe_mxfp8_tp2_d_pullwg128__c_pullwg96.log
+=== tp=2 dtype=mxfp8 cfg=d_pullwg256__c_pullwg128 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=256 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=128] ===
+rc=0 -> logs/moe_mxfp8_tp2_d_pullwg256__c_pullwg128.log
+=== tp=2 dtype=mxfp8 cfg=d_pushwg32__c_pushst env=[FUSION_RING_DISPATCH=push RING_ALLGATHER_PERMUTE_PUSH_MAX_WG=32 FUSION_RING_COMBINE=push MOE_TP_PUSH_STORE=st] ===
+rc=0 -> logs/moe_mxfp8_tp2_d_pushwg32__c_pushst.log
+=== tp=2 dtype=mxfp8 cfg=d_pushst__c_pushwg env=[FUSION_RING_DISPATCH=push MOE_TP_PUSH_STORE=st FUSION_RING_COMBINE=push RING_REDUCE_SCATTER_UNPERMUTE_PUSH_NUM_WG=32] ===
+rc=0 -> logs/moe_mxfp8_tp2_d_pushst__c_pushwg.log
+=== tp=2 dtype=bf16 cfg=default env=[] ===
+rc=0 -> logs/moe_bf16_tp2_default.log
+=== tp=2 dtype=bf16 cfg=d_push__c_push env=[FUSION_RING_DISPATCH=push FUSION_RING_COMBINE=push] ===
+rc=0 -> logs/moe_bf16_tp2_d_push__c_push.log
+=== tp=2 dtype=bf16 cfg=d_staged__c_staged env=[FUSION_RING_DISPATCH=0 FUSION_RING_COMBINE=0] ===
+rc=0 -> logs/moe_bf16_tp2_d_staged__c_staged.log
+=== tp=2 dtype=bf16 cfg=d_pullwg16__c_pullwg16 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=16 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=16] ===
+rc=0 -> logs/moe_bf16_tp2_d_pullwg16__c_pullwg16.log
+=== tp=2 dtype=bf16 cfg=d_pullwg32__c_pullwg32 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=32 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=32] ===
+rc=0 -> logs/moe_bf16_tp2_d_pullwg32__c_pullwg32.log
+=== tp=2 dtype=bf16 cfg=d_pullwg96__c_pullwg64 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=96 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=64] ===
+rc=0 -> logs/moe_bf16_tp2_d_pullwg96__c_pullwg64.log
+=== tp=2 dtype=bf16 cfg=d_pullwg128__c_pullwg96 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=128 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=96] ===
+rc=0 -> logs/moe_bf16_tp2_d_pullwg128__c_pullwg96.log
+=== tp=2 dtype=bf16 cfg=d_pullwg256__c_pullwg128 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=256 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=128] ===
+rc=0 -> logs/moe_bf16_tp2_d_pullwg256__c_pullwg128.log
+=== tp=2 dtype=bf16 cfg=d_pushwg32__c_pushst env=[FUSION_RING_DISPATCH=push RING_ALLGATHER_PERMUTE_PUSH_MAX_WG=32 FUSION_RING_COMBINE=push MOE_TP_PUSH_STORE=st] ===
+rc=0 -> logs/moe_bf16_tp2_d_pushwg32__c_pushst.log
+=== tp=2 dtype=bf16 cfg=d_pushst__c_pushwg env=[FUSION_RING_DISPATCH=push MOE_TP_PUSH_STORE=st FUSION_RING_COMBINE=push RING_REDUCE_SCATTER_UNPERMUTE_PUSH_NUM_WG=32] ===
+rc=0 -> logs/moe_bf16_tp2_d_pushst__c_pushwg.log
+=== tp=4 dtype=mxfp8 cfg=default env=[] ===
+rc=0 -> logs/moe_mxfp8_tp4_default.log
+=== tp=4 dtype=mxfp8 cfg=d_push__c_push env=[FUSION_RING_DISPATCH=push FUSION_RING_COMBINE=push] ===
+rc=0 -> logs/moe_mxfp8_tp4_d_push__c_push.log
+=== tp=4 dtype=mxfp8 cfg=d_staged__c_staged env=[FUSION_RING_DISPATCH=0 FUSION_RING_COMBINE=0] ===
+rc=0 -> logs/moe_mxfp8_tp4_d_staged__c_staged.log
+=== tp=4 dtype=mxfp8 cfg=d_pullwg16__c_pullwg16 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=16 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=16] ===
+rc=0 -> logs/moe_mxfp8_tp4_d_pullwg16__c_pullwg16.log
+=== tp=4 dtype=mxfp8 cfg=d_pullwg32__c_pullwg32 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=32 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=32] ===
+rc=0 -> logs/moe_mxfp8_tp4_d_pullwg32__c_pullwg32.log
+=== tp=4 dtype=mxfp8 cfg=d_pullwg96__c_pullwg64 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=96 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=64] ===
+rc=0 -> logs/moe_mxfp8_tp4_d_pullwg96__c_pullwg64.log
+=== tp=4 dtype=mxfp8 cfg=d_pullwg128__c_pullwg96 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=128 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=96] ===
+rc=0 -> logs/moe_mxfp8_tp4_d_pullwg128__c_pullwg96.log
+=== tp=4 dtype=mxfp8 cfg=d_pullwg256__c_pullwg128 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=256 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=128] ===
+rc=0 -> logs/moe_mxfp8_tp4_d_pullwg256__c_pullwg128.log
+=== tp=4 dtype=mxfp8 cfg=d_pushwg32__c_pushst env=[FUSION_RING_DISPATCH=push RING_ALLGATHER_PERMUTE_PUSH_MAX_WG=32 FUSION_RING_COMBINE=push MOE_TP_PUSH_STORE=st] ===
+rc=0 -> logs/moe_mxfp8_tp4_d_pushwg32__c_pushst.log
+=== tp=4 dtype=mxfp8 cfg=d_pushst__c_pushwg env=[FUSION_RING_DISPATCH=push MOE_TP_PUSH_STORE=st FUSION_RING_COMBINE=push RING_REDUCE_SCATTER_UNPERMUTE_PUSH_NUM_WG=32] ===
+rc=0 -> logs/moe_mxfp8_tp4_d_pushst__c_pushwg.log
+=== tp=4 dtype=bf16 cfg=default env=[] ===
+rc=0 -> logs/moe_bf16_tp4_default.log
+=== tp=4 dtype=bf16 cfg=d_push__c_push env=[FUSION_RING_DISPATCH=push FUSION_RING_COMBINE=push] ===
+rc=0 -> logs/moe_bf16_tp4_d_push__c_push.log
+=== tp=4 dtype=bf16 cfg=d_staged__c_staged env=[FUSION_RING_DISPATCH=0 FUSION_RING_COMBINE=0] ===
+rc=0 -> logs/moe_bf16_tp4_d_staged__c_staged.log
+=== tp=4 dtype=bf16 cfg=d_pullwg16__c_pullwg16 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=16 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=16] ===
+rc=0 -> logs/moe_bf16_tp4_d_pullwg16__c_pullwg16.log
+=== tp=4 dtype=bf16 cfg=d_pullwg32__c_pullwg32 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=32 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=32] ===
+rc=0 -> logs/moe_bf16_tp4_d_pullwg32__c_pullwg32.log
+=== tp=4 dtype=bf16 cfg=d_pullwg96__c_pullwg64 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=96 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=64] ===
+rc=0 -> logs/moe_bf16_tp4_d_pullwg96__c_pullwg64.log
+=== tp=4 dtype=bf16 cfg=d_pullwg128__c_pullwg96 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=128 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=96] ===
+rc=0 -> logs/moe_bf16_tp4_d_pullwg128__c_pullwg96.log
+=== tp=4 dtype=bf16 cfg=d_pullwg256__c_pullwg128 env=[RING_ALLGATHER_PERMUTE_PULL_MAX_WG=256 RING_REDUCE_SCATTER_UNPERMUTE_PULL_MAX_WG=128] ===
+rc=0 -> logs/moe_bf16_tp4_d_pullwg256__c_pullwg128.log
+=== tp=4 dtype=bf16 cfg=d_pushwg32__c_pushst env=[FUSION_RING_DISPATCH=push RING_ALLGATHER_PERMUTE_PUSH_MAX_WG=32 FUSION_RING_COMBINE=push MOE_TP_PUSH_STORE=st] ===
+rc=0 -> logs/moe_bf16_tp4_d_pushwg32__c_pushst.log
+=== tp=4 dtype=bf16 cfg=d_pushst__c_pushwg env=[FUSION_RING_DISPATCH=push MOE_TP_PUSH_STORE=st FUSION_RING_COMBINE=push RING_REDUCE_SCATTER_UNPERMUTE_PUSH_NUM_WG=32] ===
+rc=0 -> logs/moe_bf16_tp4_d_pushst__c_pushwg.log

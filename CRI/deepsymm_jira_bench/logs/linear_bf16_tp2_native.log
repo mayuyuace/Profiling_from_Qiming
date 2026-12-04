@@ -1,0 +1,48 @@
+[rank1]:W1204 02:44:09.360000 6713 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 02:44:09.360000 6713 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 02:44:09.361000 6713 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 02:44:09.361000 6712 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 02:44:09.361000 6712 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 02:44:09.362000 6712 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-02:44:09: 6712 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:44:09: 6713 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:44:10: 6712:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 300, in <module>
+[rank0]:     outs = {k: f() for k, f in paths.items()}
+[rank0]:                ^^^
+[rank0]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 170, in <lambda>
+[rank0]:     paths["ds_fused"] = lambda: async_tp.fused_all_gather_matmul(x, W, gather_dim=0, group_name=gname)
+[rank0]:                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py", line 2346, in fused_all_gather_matmul
+[rank0]:     gathered_A, outputs = op(A_shard, [B], gather_dim, group_name, return_A)
+[rank0]:                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/torch/_ops.py", line 1496, in __call__
+[rank0]:     return self._op(*args, **kwargs)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]: RuntimeError: symm_mem::fused_all_gather_matmul() takes 4 positional argument(s) but 5 was/were given.  Declaration: symm_mem::fused_all_gather_matmul(Tensor A, Tensor[] Bs, int gather_dim, str group_name, *, bool return_A=True) -> (Tensor?, Tensor[])
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 300, in <module>
+[rank1]:     outs = {k: f() for k, f in paths.items()}
+[rank1]:                ^^^
+[rank1]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 170, in <lambda>
+[rank1]:     paths["ds_fused"] = lambda: async_tp.fused_all_gather_matmul(x, W, gather_dim=0, group_name=gname)
+[rank1]:                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py", line 2346, in fused_all_gather_matmul
+[rank1]:     gathered_A, outputs = op(A_shard, [B], gather_dim, group_name, return_A)
+[rank1]:                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/torch/_ops.py", line 1496, in __call__
+[rank1]:     return self._op(*args, **kwargs)
+[rank1]:            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]: RuntimeError: symm_mem::fused_all_gather_matmul() takes 4 positional argument(s) but 5 was/were given.  Declaration: symm_mem::fused_all_gather_matmul(Tensor A, Tensor[] Bs, int gather_dim, str group_name, *, bool return_A=True) -> (Tensor?, Tensor[])
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun detected that one or more processes exited with non-zero status, thus causing
+the job to be terminated. The first process to do so was:
+
+  Process name: [[65499,1],1]
+  Exit code:    1
+--------------------------------------------------------------------------

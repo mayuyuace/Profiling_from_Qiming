@@ -1,0 +1,39 @@
+[rank1]:W1204 02:46:57.420000 8494 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1204 02:46:57.420000 8496 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1204 02:46:57.421000 8496 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 02:46:57.421000 8494 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1204 02:46:57.421000 8496 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1204 02:46:57.421000 8494 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank2]:W1204 02:46:58.032000 8495 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1204 02:46:58.032000 8495 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1204 02:46:58.032000 8495 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 02:46:58.033000 8493 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 02:46:58.034000 8493 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 02:46:58.034000 8493 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-02:46:58: 8493 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:46:58: 8495 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:46:58: 8496 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:46:58: 8494 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:46:59: 8493:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"op": "ag", "path": "vllm", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.5417185, "mean": 0.5845954733333333, "p10": 0.5222399999999999, "p90": 0.579479, "min": 0.5137499999999999, "b2b": 0.32839687999999995, "rel_err_vs_vllm": null, "env": {"ASYNC_TP_CROSS_UPI_AG": "1", "ASYNC_TP_CROSS_UPI_RING_MODE": "push", "ASYNC_TP_CROSS_UPI_RS": "1"}, "tag": "cross_upi_push", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_ref", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.5676559999999999, "mean": 0.6059802533333333, "p10": 0.5558339999999999, "p90": 0.613229, "min": 0.5490619999999999, "b2b": 0.33206144000000004, "rel_err_vs_vllm": 0.0, "env": {"ASYNC_TP_CROSS_UPI_AG": "1", "ASYNC_TP_CROSS_UPI_RING_MODE": "push", "ASYNC_TP_CROSS_UPI_RS": "1"}, "tag": "cross_upi_push", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_fused", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "median": 0.586198, "mean": 0.6071437333333333, "p10": 0.568282, "p90": 0.6315109999999999, "min": 0.5578649999999999, "b2b": 0.29102604, "rel_err_vs_vllm": 0.0, "env": {"ASYNC_TP_CROSS_UPI_AG": "1", "ASYNC_TP_CROSS_UPI_RING_MODE": "push", "ASYNC_TP_CROSS_UPI_RS": "1"}, "tag": "cross_upi_push", "tp": 4, "dtype": "bf16", "M": 4096}
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+{"op": "rs", "path": "vllm", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.46895849999999994, "mean": 0.5338559466666666, "p10": 0.451146, "p90": 0.667187, "min": 0.434635, "b2b": 0.32872915999999996, "rel_err_vs_vllm": null, "env": {"ASYNC_TP_CROSS_UPI_AG": "1", "ASYNC_TP_CROSS_UPI_RING_MODE": "push", "ASYNC_TP_CROSS_UPI_RS": "1"}, "tag": "cross_upi_push", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_ref", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.7635155, "mean": 0.70657914, "p10": 0.549375, "p90": 0.782187, "min": 0.532708, "b2b": 0.33333124, "rel_err_vs_vllm": 0.0, "env": {"ASYNC_TP_CROSS_UPI_AG": "1", "ASYNC_TP_CROSS_UPI_RING_MODE": "push", "ASYNC_TP_CROSS_UPI_RS": "1"}, "tag": "cross_upi_push", "tp": 4, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_fused", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "median": 0.622422, "mean": 0.7568225599999999, "p10": 0.5998439999999999, "p90": 1.054427, "min": 0.583021, "b2b": 0.29802396, "rel_err_vs_vllm": 0.0, "env": {"ASYNC_TP_CROSS_UPI_AG": "1", "ASYNC_TP_CROSS_UPI_RING_MODE": "push", "ASYNC_TP_CROSS_UPI_RS": "1"}, "tag": "cross_upi_push", "tp": 4, "dtype": "bf16", "M": 4096}

@@ -1,0 +1,60 @@
+=== tp=2 dtype=bf16 cfg=default env=[] ===
+rc=0 -> logs/linear_bf16_tp2_default.log
+=== tp=2 dtype=bf16 cfg=ag_slice_1mb env=[ASYNC_TP_AG_SLICE_MB=1 ASYNC_TP_RS_SLICE_MB=1] ===
+rc=0 -> logs/linear_bf16_tp2_ag_slice_1mb.log
+=== tp=2 dtype=bf16 cfg=ag_slice_2mb env=[ASYNC_TP_AG_SLICE_MB=2 ASYNC_TP_RS_SLICE_MB=2] ===
+rc=0 -> logs/linear_bf16_tp2_ag_slice_2mb.log
+=== tp=2 dtype=bf16 cfg=ag_slice_4mb env=[ASYNC_TP_AG_SLICE_MB=4 ASYNC_TP_RS_SLICE_MB=4] ===
+rc=0 -> logs/linear_bf16_tp2_ag_slice_4mb.log
+=== tp=2 dtype=bf16 cfg=slice_16mb env=[ASYNC_TP_AG_SLICE_MB=16 ASYNC_TP_RS_SLICE_MB=16] ===
+rc=0 -> logs/linear_bf16_tp2_slice_16mb.log
+=== tp=2 dtype=bf16 cfg=cross_upi_push env=[ASYNC_TP_CROSS_UPI_AG=1 ASYNC_TP_CROSS_UPI_RS=1 ASYNC_TP_CROSS_UPI_RING_MODE=push] ===
+rc=0 -> logs/linear_bf16_tp2_cross_upi_push.log
+=== tp=2 dtype=bf16 cfg=cross_upi_pull env=[ASYNC_TP_CROSS_UPI_AG=1 ASYNC_TP_CROSS_UPI_RS=1 ASYNC_TP_CROSS_UPI_RING_MODE=pull] ===
+rc=0 -> logs/linear_bf16_tp2_cross_upi_pull.log
+=== tp=2 dtype=bf16 cfg=native env=[ASYNC_TP_IMPL=native] ===
+rc=1 -> logs/linear_bf16_tp2_native.log
+=== tp=2 dtype=mxfp8 cfg=default env=[] ===
+rc=0 -> logs/linear_mxfp8_tp2_default.log
+=== tp=2 dtype=mxfp8 cfg=ag_slice_1mb env=[ASYNC_TP_AG_SLICE_MB=1 ASYNC_TP_RS_SLICE_MB=1] ===
+rc=0 -> logs/linear_mxfp8_tp2_ag_slice_1mb.log
+=== tp=2 dtype=mxfp8 cfg=ag_slice_2mb env=[ASYNC_TP_AG_SLICE_MB=2 ASYNC_TP_RS_SLICE_MB=2] ===
+rc=0 -> logs/linear_mxfp8_tp2_ag_slice_2mb.log
+=== tp=2 dtype=mxfp8 cfg=ag_slice_4mb env=[ASYNC_TP_AG_SLICE_MB=4 ASYNC_TP_RS_SLICE_MB=4] ===
+rc=0 -> logs/linear_mxfp8_tp2_ag_slice_4mb.log
+=== tp=2 dtype=mxfp8 cfg=slice_16mb env=[ASYNC_TP_AG_SLICE_MB=16 ASYNC_TP_RS_SLICE_MB=16] ===
+rc=0 -> logs/linear_mxfp8_tp2_slice_16mb.log
+=== tp=2 dtype=mxfp8 cfg=cross_upi_push env=[ASYNC_TP_CROSS_UPI_AG=1 ASYNC_TP_CROSS_UPI_RS=1 ASYNC_TP_CROSS_UPI_RING_MODE=push] ===
+rc=0 -> logs/linear_mxfp8_tp2_cross_upi_push.log
+=== tp=2 dtype=mxfp8 cfg=cross_upi_pull env=[ASYNC_TP_CROSS_UPI_AG=1 ASYNC_TP_CROSS_UPI_RS=1 ASYNC_TP_CROSS_UPI_RING_MODE=pull] ===
+rc=0 -> logs/linear_mxfp8_tp2_cross_upi_pull.log
+=== tp=4 dtype=bf16 cfg=default env=[] ===
+rc=0 -> logs/linear_bf16_tp4_default.log
+=== tp=4 dtype=bf16 cfg=ag_slice_1mb env=[ASYNC_TP_AG_SLICE_MB=1 ASYNC_TP_RS_SLICE_MB=1] ===
+rc=0 -> logs/linear_bf16_tp4_ag_slice_1mb.log
+=== tp=4 dtype=bf16 cfg=ag_slice_2mb env=[ASYNC_TP_AG_SLICE_MB=2 ASYNC_TP_RS_SLICE_MB=2] ===
+rc=0 -> logs/linear_bf16_tp4_ag_slice_2mb.log
+=== tp=4 dtype=bf16 cfg=ag_slice_4mb env=[ASYNC_TP_AG_SLICE_MB=4 ASYNC_TP_RS_SLICE_MB=4] ===
+rc=0 -> logs/linear_bf16_tp4_ag_slice_4mb.log
+=== tp=4 dtype=bf16 cfg=slice_16mb env=[ASYNC_TP_AG_SLICE_MB=16 ASYNC_TP_RS_SLICE_MB=16] ===
+rc=0 -> logs/linear_bf16_tp4_slice_16mb.log
+=== tp=4 dtype=bf16 cfg=cross_upi_push env=[ASYNC_TP_CROSS_UPI_AG=1 ASYNC_TP_CROSS_UPI_RS=1 ASYNC_TP_CROSS_UPI_RING_MODE=push] ===
+rc=0 -> logs/linear_bf16_tp4_cross_upi_push.log
+=== tp=4 dtype=bf16 cfg=cross_upi_pull env=[ASYNC_TP_CROSS_UPI_AG=1 ASYNC_TP_CROSS_UPI_RS=1 ASYNC_TP_CROSS_UPI_RING_MODE=pull] ===
+rc=0 -> logs/linear_bf16_tp4_cross_upi_pull.log
+=== tp=4 dtype=bf16 cfg=native env=[ASYNC_TP_IMPL=native] ===
+rc=1 -> logs/linear_bf16_tp4_native.log
+=== tp=4 dtype=mxfp8 cfg=default env=[] ===
+rc=134 -> logs/linear_mxfp8_tp4_default.log
+=== tp=4 dtype=mxfp8 cfg=ag_slice_1mb env=[ASYNC_TP_AG_SLICE_MB=1 ASYNC_TP_RS_SLICE_MB=1] ===
+rc=0 -> logs/linear_mxfp8_tp4_ag_slice_1mb.log
+=== tp=4 dtype=mxfp8 cfg=ag_slice_2mb env=[ASYNC_TP_AG_SLICE_MB=2 ASYNC_TP_RS_SLICE_MB=2] ===
+rc=0 -> logs/linear_mxfp8_tp4_ag_slice_2mb.log
+=== tp=4 dtype=mxfp8 cfg=ag_slice_4mb env=[ASYNC_TP_AG_SLICE_MB=4 ASYNC_TP_RS_SLICE_MB=4] ===
+rc=0 -> logs/linear_mxfp8_tp4_ag_slice_4mb.log
+=== tp=4 dtype=mxfp8 cfg=slice_16mb env=[ASYNC_TP_AG_SLICE_MB=16 ASYNC_TP_RS_SLICE_MB=16] ===
+rc=0 -> logs/linear_mxfp8_tp4_slice_16mb.log
+=== tp=4 dtype=mxfp8 cfg=cross_upi_push env=[ASYNC_TP_CROSS_UPI_AG=1 ASYNC_TP_CROSS_UPI_RS=1 ASYNC_TP_CROSS_UPI_RING_MODE=push] ===
+rc=0 -> logs/linear_mxfp8_tp4_cross_upi_push.log
+=== tp=4 dtype=mxfp8 cfg=cross_upi_pull env=[ASYNC_TP_CROSS_UPI_AG=1 ASYNC_TP_CROSS_UPI_RS=1 ASYNC_TP_CROSS_UPI_RING_MODE=pull] ===
+rc=0 -> logs/linear_mxfp8_tp4_cross_upi_pull.log

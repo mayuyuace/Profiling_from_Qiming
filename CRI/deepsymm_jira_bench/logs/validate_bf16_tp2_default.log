@@ -1,0 +1,23 @@
+[rank1]:W1204 03:00:46.095000 33305 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 03:00:46.095000 33305 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 03:00:46.096000 33305 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 03:00:46.096000 33304 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 03:00:46.096000 33304 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 03:00:46.096000 33304 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-03:00:46:33304 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:00:46:33305 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:00:47:33304:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"op": "ag", "path": "vllm", "N": 2560, "K": 2048, "x": [2048, 2048], "layout": "ba", "median": 0.492734, "mean": 0.49913747333333336, "p10": 0.47479099999999996, "p90": 0.533125, "min": 0.467396, "b2b": 0.32284999999999997, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 2, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_ref", "N": 2560, "K": 2048, "x": [2048, 2048], "layout": "ba", "median": 0.5319529999999999, "mean": 0.54939196, "p10": 0.513385, "p90": 0.570417, "min": 0.501198, "b2b": 0.32780104, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 2, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_fused", "N": 2560, "K": 2048, "x": [2048, 2048], "layout": "ba", "median": 0.5445309999999999, "mean": 0.5519113866666666, "p10": 0.525833, "p90": 0.577656, "min": 0.520157, "b2b": 0.25095104, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 2, "dtype": "bf16", "M": 4096}
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+{"op": "rs", "path": "vllm", "N": 2048, "K": 2048, "x": [4096, 2048], "layout": "ba", "median": 0.40085899999999997, "mean": 0.40435205333333335, "p10": 0.389271, "p90": 0.425521, "min": 0.383177, "b2b": 0.30776978, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 2, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_ref", "N": 2048, "K": 2048, "x": [4096, 2048], "layout": "ba", "median": 0.5316144999999999, "mean": 0.5385885266666667, "p10": 0.51276, "p90": 0.5688019999999999, "min": 0.496511, "b2b": 0.31230625999999995, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 2, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_fused", "N": 2048, "K": 2048, "x": [4096, 2048], "layout": "ba", "median": 0.5128904999999999, "mean": 0.5538756533333333, "p10": 0.49598899999999996, "p90": 0.5425, "min": 0.48458399999999996, "b2b": 0.33233854, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 2, "dtype": "bf16", "M": 4096}

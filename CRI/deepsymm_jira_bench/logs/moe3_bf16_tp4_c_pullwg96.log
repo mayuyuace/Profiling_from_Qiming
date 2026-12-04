@@ -1,0 +1,44 @@
+[rank1]:W1204 03:23:18.179000 43056 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 03:23:18.180000 43056 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 03:23:18.180000 43056 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1204 03:23:18.704000 43058 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1204 03:23:18.704000 43058 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1204 03:23:18.704000 43058 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank2]:W1204 03:23:18.791000 43057 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1204 03:23:18.792000 43057 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1204 03:23:18.792000 43057 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 03:23:18.792000 43055 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 03:23:18.792000 43055 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 03:23:18.793000 43055 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-03:23:25:43055 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:23:25:43057 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:23:25:43058 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:23:25:43056 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:23:26:43055:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "full/vllm_tp", "b2b": 1.4260815999999998, "samples": [1.6811996333333332, 1.4260815999999998, 1.4237517333333332], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "full/vllm_tp_xcclAR", "b2b": 1.4280868, "samples": [1.428140633333333, 1.4261996666666665, 1.4280868], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "full/vllm_sp_bf16ag", "b2b": 1.4552430333333333, "samples": [1.4552430333333333, 1.4558559, 1.4535434], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "full/vllm_sp_q8ag", "b2b": 1.4555139, "samples": [1.4543194333333331, 1.4583784666666666, 1.4555139], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "full/ds_ref", "b2b": 1.4660607666666665, "samples": [1.4673368333333334, 1.465625, 1.4660607666666665], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "full/ds_fused", "b2b": 1.2767256999999999, "samples": [1.2781597333333332, 1.2759166666666666, 1.2767256999999999], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "dispatch/vllm_tp(quant+remap, no comm)", "b2b": 0.1772309, "samples": [0.17649649999999997, 0.17770486666666666, 0.1772309], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "dispatch/vllm_sp_bf16ag(AG+quant+remap)", "b2b": 0.47850866666666664, "samples": [0.47850866666666664, 0.4770989666666666, 0.4787014], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "dispatch/vllm_sp_q8ag(quant+AG+remap)", "b2b": 0.47682986666666666, "samples": [0.47464236666666665, 0.47682986666666666, 0.47722049999999994], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "dispatch/ds_ref(quant+AG+permute)", "b2b": 0.4486354333333333, "samples": [0.4486354333333333, 0.44771873333333334, 0.4487291666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "dispatch/ds_fused(quant+fused)", "b2b": 0.32019793333333335, "samples": [0.32019793333333335, 0.31987846666666664, 0.32237153333333335], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "experts/XpuFusedMoe(incl remap+gather)", "b2b": 0.8959600666666667, "samples": [0.8978819333333333, 0.8959600666666667, 0.8958837], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "experts/grouped_gemm(ds layout)", "b2b": 0.5821527999999999, "samples": [0.5826302333333333, 0.5813645666666666, 0.5821527999999999], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "combine/vllm_tp(gather+AR)", "b2b": 0.6648663333333332, "samples": [0.6638784666666666, 0.6648663333333332, 0.6681267333333333], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "combine/vllm_tp(gather+xcclAR)", "b2b": 0.6641440999999999, "samples": [0.6640902666666667, 0.6641440999999999, 0.6647204666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "combine/vllm_sp(gather+RS)", "b2b": 0.4170989666666667, "samples": [0.4172066, 0.4170989666666667, 0.4156545333333333], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "combine/ds_ref(unpermute+RS)", "b2b": 0.41707986666666663, "samples": [0.4171458333333333, 0.4169514, 0.41707986666666663], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "combine/ds_fused", "b2b": 0.3319548666666667, "samples": [0.3323194666666666, 0.3319548666666667, 0.3305642333333333], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "piece/AR_only", "b2b": 0.5135347333333333, "samples": [0.5135347333333333, 0.5126336666666667, 0.5135937666666667], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "piece/xcclAR_only", "b2b": 0.5138402666666667, "samples": [0.5138402666666667, 0.5121996666666667, 0.5148680666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "piece/RS_only", "b2b": 0.26123436666666666, "samples": [0.26123436666666666, 0.26189236666666665, 0.2612135666666667], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "piece/AG_bf16_only", "b2b": 0.24867536666666668, "samples": [0.24867536666666668, 0.24886113333333335, 0.24783506666666666], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "piece/remap_only", "b2b": 0.1767326333333333, "samples": [0.17685243333333334, 0.1767326333333333, 0.17634376666666665], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "piece/moe_gather_only", "b2b": 0.13321876666666665, "samples": [0.13302433333333333, 0.1332552, 0.13321876666666665], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "piece/quant_full", "b2b": 0.0019531333333333333, "samples": [0.0019531333333333333, 0.0021128666666666665, 0.0015919999999999999], "ar_impl": "xccl"}
+{"tag": "c_pullwg96", "tp": 4, "dtype": "bf16", "path": "piece/quant_local", "b2b": 0.0018732666666666667, "samples": [0.0020902666666666667, 0.0018732666666666667, 0.0016545333333333333], "ar_impl": "xccl"}
+rel_err vs vllm_tp: {"vllm_tp_dsAR": null, "vllm_sp_bf16ag": 0.0, "vllm_sp_q8ag": 0.0, "ds_ref": 0.006176416762173176, "ds_fused": 0.006057557184249163}

@@ -1,0 +1,43 @@
+[rank1]:W1204 03:02:58.017000 37541 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 03:02:58.018000 37540 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 03:02:58.018000 37541 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 03:02:58.018000 37541 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 03:02:58.018000 37540 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 03:02:58.018000 37540 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-03:02:58:37540 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:02:58:37541 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:02:59:37540:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"op": "ag", "path": "vllm", "N": 2560, "K": 2048, "x": [2048, 2048], "layout": "ba", "median": 0.492943, "mean": 0.5021874599999999, "p10": 0.479896, "p90": 0.517656, "min": 0.47531199999999996, "b2b": 0.32893333999999996, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 2, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_ref", "N": 2560, "K": 2048, "x": [2048, 2048], "layout": "ba", "median": 0.5243749999999999, "mean": 0.5265792, "p10": 0.512135, "p90": 0.5453129999999999, "min": 0.49968799999999997, "b2b": 0.32642708, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 2, "dtype": "bf16", "M": 4096}
+{"op": "ag", "path": "ds_fused", "N": 2560, "K": 2048, "x": [2048, 2048], "layout": "ba", "median": 0.5438285, "mean": 0.5469614, "p10": 0.531041, "p90": 0.57, "min": 0.516562, "b2b": 0.25296562, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 2, "dtype": "bf16", "M": 4096}
+USDT:2026-12-04 03:03:00 37541:37541 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:00 37540:37540 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:00 37541:37541 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:00 37540:37540 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:46] profiler_stop
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:292: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(A @ B, reduce_op, scatter_dim, group_name)
+{"op": "rs", "path": "vllm", "N": 2048, "K": 2048, "x": [4096, 2048], "layout": "ba", "median": 0.41028699999999996, "mean": 0.41151254000000004, "p10": 0.395209, "p90": 0.43401, "min": 0.389843, "b2b": 0.3077802, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 2, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_ref", "N": 2048, "K": 2048, "x": [4096, 2048], "layout": "ba", "median": 0.5402345, "mean": 0.5492938599999999, "p10": 0.522604, "p90": 0.579427, "min": 0.510469, "b2b": 0.3127427, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 2, "dtype": "bf16", "M": 4096}
+{"op": "rs", "path": "ds_fused", "N": 2048, "K": 2048, "x": [4096, 2048], "layout": "ba", "median": 0.5303125, "mean": 0.5302104, "p10": 0.49968799999999997, "p90": 0.562291, "min": 0.49151, "b2b": 0.33271561999999993, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 2, "dtype": "bf16", "M": 4096}
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:01 37541:37541 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:01 37540:37540 SyncActivityProfilerHandler.cpp:46] profiler_stop

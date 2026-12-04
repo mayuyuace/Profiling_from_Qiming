@@ -1,0 +1,7250 @@
+ {
+    "schemaVersion": 1,
+    "deviceProperties": [{"id": 0, "name": "Intel(R) Graphics [0x674f]", "totalGlobalMem": 171786108928, "maxComputeUnits": 256, "maxWorkGroupSize": 1024, "maxClockFrequency": 2500, "maxMemAllocSize": 168350384128, "localMemSize": 393216, "vendor": "Intel(R) Corporation", "driverVersion": "1.18.41070"},{"id": 1, "name": "Intel(R) Graphics [0x674f]", "totalGlobalMem": 171786108928, "maxComputeUnits": 256, "maxWorkGroupSize": 1024, "maxClockFrequency": 2500, "maxMemAllocSize": 168350384128, "localMemSize": 393216, "vendor": "Intel(R) Corporation", "driverVersion": "1.18.41070"},{"id": 2, "name": "Intel(R) Graphics [0x674f]", "totalGlobalMem": 171786108928, "maxComputeUnits": 256, "maxWorkGroupSize": 1024, "maxClockFrequency": 2500, "maxMemAllocSize": 168350384128, "localMemSize": 393216, "vendor": "Intel(R) Corporation", "driverVersion": "1.18.41070"},{"id": 3, "name": "Intel(R) Graphics [0x674f]", "totalGlobalMem": 171786108928, "maxComputeUnits": 256, "maxWorkGroupSize": 1024, "maxClockFrequency": 2500, "maxMemAllocSize": 168350384128, "localMemSize": 393216, "vendor": "Intel(R) Corporation", "driverVersion": "1.18.41070"}],
+    
+      "trace_id": "75187B4FD0E04CB592EB6BEDEF8EFAB4",
+      "distributedInfo": {"backend": "xccl", "rank": 0, "world_size": 2, "pg_count": 1, "pg_config": [{"pg_name": "0", "pg_desc": "default_pg", "backend_config": "xpu:xccl", "pg_size": 2, "ranks": [0, 1]}]},
+      "xpupti_version": "1.3.0",
+      "host_name": "JFCRIx4SMCAIFW0",
+    "displayTimeUnit": "ms",
+    "baseTimeNanoseconds": 1790857026000000000,
+    "traceEvents": [
+    
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 37540,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 37540,
+    "tid": 0,
+    "args": {
+      "labels": "CPU"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 37540,
+    "tid": 0,
+    "args": {
+      "sort_index": 37540
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 0,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 0,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 0"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 0,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000000
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 1,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 1,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 1"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 1,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000001
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 2,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 2,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 2"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 2,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000002
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 3,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 3,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 3"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 3,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000003
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 4,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 4,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 4"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 4,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000004
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 5,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 5,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 5"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 5,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000005
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 6,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 6,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 6"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 6,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000006
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 7,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 7,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 7"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 7,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000007
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 8,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 8,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 8"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 8,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000008
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 9,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 9,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 9"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 9,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000009
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 10,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 10,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 10"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 10,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000010
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 11,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 11,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 11"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 11,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000011
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 12,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 12,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 12"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 12,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000012
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 13,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 13,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 13"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 13,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000013
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 14,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 14,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 14"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 14,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000014
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_name",
+    "ts": 5496355559116.478,
+    "pid": 15,
+    "tid": 0,
+    "args": {
+      "name": "python"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_labels",
+    "ts": 5496355559116.478,
+    "pid": 15,
+    "tid": 0,
+    "args": {
+      "labels": "GPU 15"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 15,
+    "tid": 0,
+    "args": {
+      "sort_index": 5000015
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5496355559116.478,
+    "pid": 37540,
+    "tid": 37540,
+    "args": {
+      "name": "thread 37540 (python)"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 37540,
+    "tid": 37540,
+    "args": {
+      "sort_index": 37540
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5496355559116.478,
+    "pid": 37540,
+    "tid": 37540,
+    "args": {
+      "name": "thread 37540 (python)"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 37540,
+    "tid": 37540,
+    "args": {
+      "sort_index": 37540
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5496355559116.478,
+    "pid": 0,
+    "tid": 64,
+    "args": {
+      "name": "Stream 64"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 0,
+    "tid": 64,
+    "args": {
+      "sort_index": 64
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 5496355559116.478,
+    "pid": 0,
+    "tid": 33,
+    "args": {
+      "name": "Stream 33"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 5496355559116.478,
+    "pid": 0,
+    "tid": 33,
+    "args": {
+      "sort_index": 33
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::matmul",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559198.891,
+    "dur": 197.757
+    ,
+    "args": {
+      "External id": 2049,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 0
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::mm",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559200.661,
+    "dur": 195.399
+    ,
+    "args": {
+      "External id": 2050,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resize_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559216.995,
+    "dur": 1.569
+    ,
+    "args": {
+      "External id": 2051,"Record function id": 0, "Ev Idx": 2
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559273.375,
+    "dur": 1.686
+    ,
+    "args": {
+      "External id": 2052,"Record function id": 0, "Ev Idx": 3
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::reduce_scatter_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559442.255,
+    "dur": 330.597
+    ,
+    "args": {
+      "External id": 2053,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 4
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559468.150,
+    "dur": 2.590
+    ,
+    "args": {
+      "External id": 2054,"Record function id": 0, "Ev Idx": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "c10d::reduce_scatter_tensor_coalesced_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559472.619,
+    "dur": 288.779
+    ,
+    "args": {
+      "External id": 2055,"Record function id": 0, "Ev Idx": 6
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559495.416,
+    "dur": 263.244
+    ,
+    "args": {
+      "External id": 2056,"Record function id": 0, "Is asynchronized op": true, "Seq": 909, "Rank": 0, "Collective name": "reduce_scatter_tensor_coalesced", "Process Group Description": "default_pg", "dtype": "BFloat16", "Ev Idx": 7, "In msg nelems": 8388608, "Global rank start": 0, "Group size": 2, "Process Group Ranks": "[0, 1]", "Out msg nelems": 4194304, "Out split size": "[]", "In split size": "[]", "Global rank stride": 1, "Comms Id": 2297668046887196742, "Process Group Name": "0"
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559549.351,
+    "dur": 205.336
+    ,
+    "args": {
+      "External id": 2057,"Record function id": 0, "Ev Idx": 8
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559856.350,
+    "dur": 161.561
+    ,
+    "args": {
+      "External id": 2058,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 9
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "PythonSubclass",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559869.046,
+    "dur": 144.808
+    ,
+    "args": {
+      "External id": 2059,"Record function id": 0, "Ev Idx": 10
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559939.787,
+    "dur": 40.195
+    ,
+    "args": {
+      "External id": 2060,"Record function id": 0, "Ev Idx": 11
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559953.190,
+    "dur": 18.211
+    ,
+    "args": {
+      "External id": 2061,"Record function id": 0, "Is asynchronized op": false, "Collective name": "wait", "Process Group Description": "default_pg", "dtype": "Byte", "Rank": 0, "Ev Idx": 12, "In msg nelems": 0, "Group size": 1, "Process Group Ranks": "[]", "Out msg nelems": 0, "Out split size": "[]", "In split size": "[]", "Comms Id": 2297668041578325072, "Process Group Name": "0", "Seq": 909
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560009.811,
+    "dur": 0.885
+    ,
+    "args": {
+      "External id": 2062,"Record function id": 0, "Ev Idx": 13
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::matmul",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560026.918,
+    "dur": 148.469
+    ,
+    "args": {
+      "External id": 2063,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 14
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::mm",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560028.251,
+    "dur": 146.752
+    ,
+    "args": {
+      "External id": 2064,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 15
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resize_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560039.969,
+    "dur": 1.391
+    ,
+    "args": {
+      "External id": 2065,"Record function id": 0, "Ev Idx": 16
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560088.203,
+    "dur": 1.579
+    ,
+    "args": {
+      "External id": 2066,"Record function id": 0, "Ev Idx": 17
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::reduce_scatter_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560207.759,
+    "dur": 212.317
+    ,
+    "args": {
+      "External id": 2067,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 18
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560223.515,
+    "dur": 2.121
+    ,
+    "args": {
+      "External id": 2068,"Record function id": 0, "Ev Idx": 19
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "c10d::reduce_scatter_tensor_coalesced_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560227.095,
+    "dur": 185.691
+    ,
+    "args": {
+      "External id": 2069,"Record function id": 0, "Ev Idx": 20
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560246.333,
+    "dur": 164.805
+    ,
+    "args": {
+      "External id": 2070,"Record function id": 0, "Is asynchronized op": true, "Seq": 910, "Rank": 0, "Collective name": "reduce_scatter_tensor_coalesced", "Process Group Description": "default_pg", "dtype": "BFloat16", "Ev Idx": 21, "In msg nelems": 8388608, "Global rank start": 0, "Group size": 2, "Process Group Ranks": "[0, 1]", "Out msg nelems": 4194304, "Out split size": "[]", "In split size": "[]", "Global rank stride": 1, "Comms Id": 2297668046887196797, "Process Group Name": "0"
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560262.554,
+    "dur": 145.146
+    ,
+    "args": {
+      "External id": 2071,"Record function id": 0, "Ev Idx": 22
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560472.721,
+    "dur": 109.790
+    ,
+    "args": {
+      "External id": 2072,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 23
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "PythonSubclass",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560480.919,
+    "dur": 98.898
+    ,
+    "args": {
+      "External id": 2073,"Record function id": 0, "Ev Idx": 24
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560530.227,
+    "dur": 24.081
+    ,
+    "args": {
+      "External id": 2074,"Record function id": 0, "Ev Idx": 25
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560538.494,
+    "dur": 10.309
+    ,
+    "args": {
+      "External id": 2075,"Record function id": 0, "Is asynchronized op": false, "Collective name": "wait", "Process Group Description": "default_pg", "dtype": "Byte", "Rank": 0, "Ev Idx": 26, "In msg nelems": 0, "Group size": 1, "Process Group Ranks": "[]", "Out msg nelems": 0, "Out split size": "[]", "In split size": "[]", "Comms Id": 2297668041578325135, "Process Group Name": "0", "Seq": 910
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560577.149,
+    "dur": 0.539
+    ,
+    "args": {
+      "External id": 2076,"Record function id": 0, "Ev Idx": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::matmul",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560588.329,
+    "dur": 116.376
+    ,
+    "args": {
+      "External id": 2077,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::mm",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560589.466,
+    "dur": 114.785
+    ,
+    "args": {
+      "External id": 2078,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 29
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resize_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560597.737,
+    "dur": 0.926
+    ,
+    "args": {
+      "External id": 2079,"Record function id": 0, "Ev Idx": 30
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560633.671,
+    "dur": 0.983
+    ,
+    "args": {
+      "External id": 2080,"Record function id": 0, "Ev Idx": 31
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::reduce_scatter_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560728.956,
+    "dur": 202.912
+    ,
+    "args": {
+      "External id": 2081,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 32
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560742.160,
+    "dur": 1.705
+    ,
+    "args": {
+      "External id": 2082,"Record function id": 0, "Ev Idx": 33
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "c10d::reduce_scatter_tensor_coalesced_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560745.001,
+    "dur": 179.487
+    ,
+    "args": {
+      "External id": 2083,"Record function id": 0, "Ev Idx": 34
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560759.908,
+    "dur": 162.796
+    ,
+    "args": {
+      "External id": 2084,"Record function id": 0, "Is asynchronized op": true, "Seq": 911, "Rank": 0, "Collective name": "reduce_scatter_tensor_coalesced", "Process Group Description": "default_pg", "dtype": "BFloat16", "Ev Idx": 35, "In msg nelems": 8388608, "Global rank start": 0, "Group size": 2, "Process Group Ranks": "[0, 1]", "Out msg nelems": 4194304, "Out split size": "[]", "In split size": "[]", "Global rank stride": 1, "Comms Id": 2297668046887196608, "Process Group Name": "0"
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560773.249,
+    "dur": 146.046
+    ,
+    "args": {
+      "External id": 2085,"Record function id": 0, "Ev Idx": 36
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560982.662,
+    "dur": 103.176
+    ,
+    "args": {
+      "External id": 2086,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 37
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "PythonSubclass",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560990.536,
+    "dur": 92.632
+    ,
+    "args": {
+      "External id": 2087,"Record function id": 0, "Ev Idx": 38
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561032.293,
+    "dur": 22.834
+    ,
+    "args": {
+      "External id": 2088,"Record function id": 0, "Ev Idx": 39
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561039.411,
+    "dur": 10.402
+    ,
+    "args": {
+      "External id": 2089,"Record function id": 0, "Is asynchronized op": false, "Collective name": "wait", "Process Group Description": "default_pg", "dtype": "Byte", "Rank": 0, "Ev Idx": 40, "In msg nelems": 0, "Group size": 1, "Process Group Ranks": "[]", "Out msg nelems": 0, "Out split size": "[]", "In split size": "[]", "Comms Id": 2297668041578324942, "Process Group Name": "0", "Seq": 911
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561080.578,
+    "dur": 0.625
+    ,
+    "args": {
+      "External id": 2090,"Record function id": 0, "Ev Idx": 41
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::matmul",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561091.289,
+    "dur": 117.460
+    ,
+    "args": {
+      "External id": 2091,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 42
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::mm",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561092.376,
+    "dur": 115.919
+    ,
+    "args": {
+      "External id": 2092,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 43
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resize_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561100.646,
+    "dur": 0.817
+    ,
+    "args": {
+      "External id": 2093,"Record function id": 0, "Ev Idx": 44
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561135.386,
+    "dur": 1.173
+    ,
+    "args": {
+      "External id": 2094,"Record function id": 0, "Ev Idx": 45
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::reduce_scatter_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561234.489,
+    "dur": 180.535
+    ,
+    "args": {
+      "External id": 2095,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 46
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561246.971,
+    "dur": 1.793
+    ,
+    "args": {
+      "External id": 2096,"Record function id": 0, "Ev Idx": 47
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "c10d::reduce_scatter_tensor_coalesced_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561249.794,
+    "dur": 158.168
+    ,
+    "args": {
+      "External id": 2097,"Record function id": 0, "Ev Idx": 48
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561264.574,
+    "dur": 141.867
+    ,
+    "args": {
+      "External id": 2098,"Record function id": 0, "Is asynchronized op": true, "Seq": 912, "Rank": 0, "Collective name": "reduce_scatter_tensor_coalesced", "Process Group Description": "default_pg", "dtype": "BFloat16", "Ev Idx": 49, "In msg nelems": 8388608, "Global rank start": 0, "Group size": 2, "Process Group Ranks": "[0, 1]", "Out msg nelems": 4194304, "Out split size": "[]", "In split size": "[]", "Global rank stride": 1, "Comms Id": 2297668046887196650, "Process Group Name": "0"
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561277.344,
+    "dur": 125.932
+    ,
+    "args": {
+      "External id": 2099,"Record function id": 0, "Ev Idx": 50
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561465.857,
+    "dur": 99.748
+    ,
+    "args": {
+      "External id": 2100,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 51
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "PythonSubclass",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561473.481,
+    "dur": 89.454
+    ,
+    "args": {
+      "External id": 2101,"Record function id": 0, "Ev Idx": 52
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561516.271,
+    "dur": 23.660
+    ,
+    "args": {
+      "External id": 2102,"Record function id": 0, "Ev Idx": 53
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561523.645,
+    "dur": 10.829
+    ,
+    "args": {
+      "External id": 2103,"Record function id": 0, "Is asynchronized op": false, "Collective name": "wait", "Process Group Description": "default_pg", "dtype": "Byte", "Rank": 0, "Ev Idx": 54, "In msg nelems": 0, "Group size": 1, "Process Group Ranks": "[]", "Out msg nelems": 0, "Out split size": "[]", "In split size": "[]", "Comms Id": 2297668041578324980, "Process Group Name": "0", "Seq": 912
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561560.301,
+    "dur": 0.606
+    ,
+    "args": {
+      "External id": 2104,"Record function id": 0, "Ev Idx": 55
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::matmul",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561571.113,
+    "dur": 118.239
+    ,
+    "args": {
+      "External id": 2105,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::mm",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561572.142,
+    "dur": 116.822
+    ,
+    "args": {
+      "External id": 2106,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 57
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resize_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561580.858,
+    "dur": 0.681
+    ,
+    "args": {
+      "External id": 2107,"Record function id": 0, "Ev Idx": 58
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561616.269,
+    "dur": 1.101
+    ,
+    "args": {
+      "External id": 2108,"Record function id": 0, "Ev Idx": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::reduce_scatter_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561714.850,
+    "dur": 204.625
+    ,
+    "args": {
+      "External id": 2109,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 60
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561727.060,
+    "dur": 1.660
+    ,
+    "args": {
+      "External id": 2110,"Record function id": 0, "Ev Idx": 61
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "c10d::reduce_scatter_tensor_coalesced_",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561729.730,
+    "dur": 180.937
+    ,
+    "args": {
+      "External id": 2111,"Record function id": 0, "Ev Idx": 62
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561743.446,
+    "dur": 165.107
+    ,
+    "args": {
+      "External id": 2112,"Record function id": 0, "Is asynchronized op": true, "Seq": 913, "Rank": 0, "Collective name": "reduce_scatter_tensor_coalesced", "Process Group Description": "default_pg", "dtype": "BFloat16", "Ev Idx": 63, "In msg nelems": 8388608, "Global rank start": 0, "Group size": 2, "Process Group Ranks": "[0, 1]", "Out msg nelems": 4194304, "Out split size": "[]", "In split size": "[]", "Global rank stride": 1, "Comms Id": 2297668046887198503, "Process Group Name": "0"
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561756.889,
+    "dur": 148.051
+    ,
+    "args": {
+      "External id": 2113,"Record function id": 0, "Ev Idx": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561974.260,
+    "dur": 108.651
+    ,
+    "args": {
+      "External id": 2114,"Record function id": 0, "Sequence number": 0, "Fwd thread id": 0, "Ev Idx": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "PythonSubclass",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561982.576,
+    "dur": 97.488
+    ,
+    "args": {
+      "External id": 2115,"Record function id": 0, "Ev Idx": 66
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355562030.319,
+    "dur": 25.654
+    ,
+    "args": {
+      "External id": 2116,"Record function id": 0, "Ev Idx": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "record_param_comms",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355562037.684,
+    "dur": 12.162
+    ,
+    "args": {
+      "External id": 2117,"Record function id": 0, "Is asynchronized op": false, "Collective name": "wait", "Process Group Description": "default_pg", "dtype": "Byte", "Rank": 0, "Ev Idx": 68, "In msg nelems": 0, "Group size": 1, "Process Group Ranks": "[]", "Out msg nelems": 0, "Out split size": "[]", "In split size": "[]", "Comms Id": 2297668041578326837, "Process Group Name": "0", "Seq": 913
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "_c10d_functional::wait_tensor",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355562077.469,
+    "dur": 0.613
+    ,
+    "args": {
+      "External id": 2118,"Record function id": 0, "Ev Idx": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559257.593,
+    "dur": 1.346
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1484
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559264.820,
+    "dur": 0.099
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1486
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559266.205,
+    "dur": 0.514
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1488
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559267.460,
+    "dur": 0.075
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1490
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559268.486,
+    "dur": 0.144
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1492
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559269.378,
+    "dur": 0.042
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1494
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559286.576,
+    "dur": 0.206
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1496
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559316.291,
+    "dur": 0.401
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1498
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559321.901,
+    "dur": 0.257
+    ,
+    "args": {
+      "overhead api id": 229, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 257
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559322.464,
+    "dur": 0.287
+    ,
+    "args": {
+      "overhead api id": 230, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 287
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559323.569,
+    "dur": 1.024
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 1024
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559325.889,
+    "dur": 26.646
+    ,
+    "args": {
+      "overhead api id": 133, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 26646
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559378.420,
+    "dur": 1.238
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 1238
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559380.308,
+    "dur": 1.000
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 1000
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559352.765,
+    "dur": 25.057
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1497
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559312.571,
+    "dur": 71.111
+    ,
+    "args": {
+      "External id": 2050,"correlation": 1497
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1497,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559312.571,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559497.054,
+    "dur": 0.096
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1501
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559502.581,
+    "dur": 0.334
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1504
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559507.061,
+    "dur": 35.933
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1506
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559543.781,
+    "dur": 0.190
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1507
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559582.231,
+    "dur": 0.439
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1510
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559585.924,
+    "dur": 1.358
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1511
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559598.947,
+    "dur": 0.120
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1513
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559600.440,
+    "dur": 0.314
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1514
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559606.969,
+    "dur": 0.019
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1516
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559620.642,
+    "dur": 0.111
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1518
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559623.692,
+    "dur": 0.223
+    ,
+    "args": {
+      "overhead api id": 229, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 223
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559624.087,
+    "dur": 0.208
+    ,
+    "args": {
+      "overhead api id": 230, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 208
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559625.101,
+    "dur": 0.578
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 578
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559640.518,
+    "dur": 0.946
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 946
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559641.979,
+    "dur": 0.121
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 121
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559626.695,
+    "dur": 13.303
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1517
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559618.452,
+    "dur": 25.590
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1517
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1517,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559618.452,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559655.461,
+    "dur": 0.095
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1522
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559656.675,
+    "dur": 0.064
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559657.025,
+    "dur": 28.388
+    ,
+    "args": {
+      "overhead api id": 133, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 28388
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559690.116,
+    "dur": 0.071
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 71
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559690.505,
+    "dur": 0.081
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 81
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559685.600,
+    "dur": 4.201
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1521
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559654.613,
+    "dur": 36.843
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1521
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1521,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559654.613,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559698.670,
+    "dur": 0.084
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1525
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559699.472,
+    "dur": 0.074
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 74
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559704.027,
+    "dur": 0.073
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 73
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559704.348,
+    "dur": 0.074
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 74
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559699.807,
+    "dur": 3.623
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1524
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559698.146,
+    "dur": 6.967
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1524
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1524,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559698.146,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559711.290,
+    "dur": 0.107
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1527
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559712.151,
+    "dur": 0.163
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 163
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559717.487,
+    "dur": 0.146
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 146
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355559717.900,
+    "dur": 0.155
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 155
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559712.563,
+    "dur": 4.615
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1526
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559710.800,
+    "dur": 7.938
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1526
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1526,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559710.800,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559726.560,
+    "dur": 0.216
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1529
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559736.841,
+    "dur": 0.058
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1535
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559744.895,
+    "dur": 0.083
+    ,
+    "args": {
+      "External id": 2056,"correlation": 1537
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559957.053,
+    "dur": 6.302
+    ,
+    "args": {
+      "External id": 2061,"correlation": 1539
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355559964.140,
+    "dur": 0.258
+    ,
+    "args": {
+      "External id": 2061,"correlation": 1540
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560075.355,
+    "dur": 0.761
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1544
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560078.451,
+    "dur": 0.087
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1546
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560080.137,
+    "dur": 0.427
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1548
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560081.562,
+    "dur": 0.102
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1550
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560082.825,
+    "dur": 0.146
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1552
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560083.634,
+    "dur": 0.039
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1554
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560099.960,
+    "dur": 0.097
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1556
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560121.173,
+    "dur": 0.152
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1558
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560123.282,
+    "dur": 0.782
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 782
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560125.260,
+    "dur": 22.353
+    ,
+    "args": {
+      "overhead api id": 133, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 22353
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560162.247,
+    "dur": 1.005
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 1005
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560163.940,
+    "dur": 0.259
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 259
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560147.795,
+    "dur": 14.125
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1557
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560119.244,
+    "dur": 46.327
+    ,
+    "args": {
+      "External id": 2064,"correlation": 1557
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1557,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560119.244,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560247.432,
+    "dur": 0.099
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1561
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560250.987,
+    "dur": 0.264
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1564
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560253.656,
+    "dur": 4.655
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1566
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560258.812,
+    "dur": 0.136
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1567
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560287.655,
+    "dur": 0.354
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1570
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560293.693,
+    "dur": 1.370
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1571
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560305.820,
+    "dur": 0.022
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1573
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560306.880,
+    "dur": 0.277
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1574
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560312.973,
+    "dur": 0.019
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1576
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560321.726,
+    "dur": 0.212
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1578
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560322.997,
+    "dur": 0.314
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 314
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560333.552,
+    "dur": 0.341
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 341
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560334.360,
+    "dur": 0.154
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 154
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560323.857,
+    "dur": 9.365
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1577
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560320.647,
+    "dur": 15.150
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1577
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1577,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560320.647,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560345.362,
+    "dur": 0.101
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1582
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560346.337,
+    "dur": 0.067
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560350.622,
+    "dur": 0.079
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 79
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560350.982,
+    "dur": 0.084
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 84
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560346.662,
+    "dur": 3.670
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1581
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560344.582,
+    "dur": 7.131
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1581
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1581,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560344.582,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560357.424,
+    "dur": 0.082
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1585
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560358.134,
+    "dur": 0.040
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 40
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560362.437,
+    "dur": 0.073
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 73
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560362.747,
+    "dur": 0.072
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 72
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560358.406,
+    "dur": 3.508
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1584
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560356.957,
+    "dur": 6.625
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1584
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1584,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560356.957,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560369.087,
+    "dur": 0.120
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1587
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560370.089,
+    "dur": 0.120
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 120
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560375.147,
+    "dur": 0.220
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 220
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560375.651,
+    "dur": 0.153
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 153
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560370.491,
+    "dur": 4.435
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1586
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560368.602,
+    "dur": 7.918
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1586
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1586,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560368.602,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560383.909,
+    "dur": 0.143
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1589
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560393.251,
+    "dur": 0.213
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1595
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560400.213,
+    "dur": 0.054
+    ,
+    "args": {
+      "External id": 2070,"correlation": 1597
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560540.539,
+    "dur": 3.886
+    ,
+    "args": {
+      "External id": 2075,"correlation": 1599
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560544.987,
+    "dur": 0.100
+    ,
+    "args": {
+      "External id": 2075,"correlation": 1600
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560624.687,
+    "dur": 0.667
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1604
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560626.972,
+    "dur": 0.101
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1606
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560628.217,
+    "dur": 0.252
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1608
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560629.097,
+    "dur": 0.076
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1610
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560630.126,
+    "dur": 0.146
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1612
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560630.849,
+    "dur": 0.040
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1614
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560642.449,
+    "dur": 0.100
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1616
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560658.958,
+    "dur": 0.182
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1618
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560660.137,
+    "dur": 0.302
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 302
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560661.089,
+    "dur": 22.751
+    ,
+    "args": {
+      "overhead api id": 133, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 22751
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560693.933,
+    "dur": 0.302
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 302
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560694.653,
+    "dur": 0.189
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 189
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560683.969,
+    "dur": 9.753
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1617
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560657.867,
+    "dur": 37.920
+    ,
+    "args": {
+      "External id": 2078,"correlation": 1617
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1617,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560657.867,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560760.907,
+    "dur": 0.022
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1621
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560763.847,
+    "dur": 0.206
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1624
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560765.975,
+    "dur": 3.709
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1626
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560770.192,
+    "dur": 0.061
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1627
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560792.001,
+    "dur": 0.299
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1630
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560794.632,
+    "dur": 0.861
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1631
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560804.086,
+    "dur": 0.022
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1633
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560805.062,
+    "dur": 0.269
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1634
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560809.982,
+    "dur": 0.024
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1636
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560815.726,
+    "dur": 0.215
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1638
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560816.868,
+    "dur": 0.125
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 125
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560839.732,
+    "dur": 0.297
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 297
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560840.558,
+    "dur": 0.162
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 162
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560817.358,
+    "dur": 21.979
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1637
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560814.842,
+    "dur": 27.204
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1637
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1637,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560814.842,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560852.335,
+    "dur": 0.122
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1642
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560853.438,
+    "dur": 0.062
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 62
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560858.202,
+    "dur": 0.168
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 168
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560858.680,
+    "dur": 0.125
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 125
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560853.778,
+    "dur": 4.184
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1641
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560851.547,
+    "dur": 8.143
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1641
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1641,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560851.547,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560866.268,
+    "dur": 0.108
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1645
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560867.237,
+    "dur": 0.038
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 38
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560872.687,
+    "dur": 0.133
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 133
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560873.226,
+    "dur": 0.127
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 127
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560867.557,
+    "dur": 4.485
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1644
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560865.642,
+    "dur": 8.545
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1644
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1644,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560865.642,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560880.597,
+    "dur": 0.123
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1647
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560881.664,
+    "dur": 0.083
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 83
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560886.835,
+    "dur": 0.262
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 262
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355560887.447,
+    "dur": 0.173
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 173
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560882.137,
+    "dur": 4.495
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1646
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560879.951,
+    "dur": 8.708
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1646
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1646,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560879.951,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560896.241,
+    "dur": 0.182
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1649
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560905.567,
+    "dur": 0.248
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1655
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355560912.340,
+    "dur": 0.071
+    ,
+    "args": {
+      "External id": 2084,"correlation": 1657
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561041.576,
+    "dur": 4.095
+    ,
+    "args": {
+      "External id": 2089,"correlation": 1659
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561046.168,
+    "dur": 0.080
+    ,
+    "args": {
+      "External id": 2089,"correlation": 1660
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561126.988,
+    "dur": 0.450
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1664
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561129.082,
+    "dur": 0.067
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1666
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561130.227,
+    "dur": 0.215
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1668
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561131.097,
+    "dur": 0.080
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1670
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561132.037,
+    "dur": 0.058
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1672
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561132.694,
+    "dur": 0.050
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1674
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561144.609,
+    "dur": 0.192
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1676
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561161.481,
+    "dur": 0.139
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1678
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561163.067,
+    "dur": 0.233
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 233
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561164.082,
+    "dur": 23.613
+    ,
+    "args": {
+      "overhead api id": 133, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 23613
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561197.863,
+    "dur": 0.494
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 494
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561198.866,
+    "dur": 0.139
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 139
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561187.822,
+    "dur": 9.860
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1677
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561160.008,
+    "dur": 40.019
+    ,
+    "args": {
+      "External id": 2092,"correlation": 1677
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1677,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561160.008,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561265.649,
+    "dur": 0.028
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1681
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561268.415,
+    "dur": 0.179
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1684
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561270.557,
+    "dur": 3.176
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1686
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561274.181,
+    "dur": 0.146
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1687
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561298.007,
+    "dur": 0.263
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1690
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561304.034,
+    "dur": 1.131
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1691
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561313.924,
+    "dur": 0.022
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1693
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561314.789,
+    "dur": 0.289
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1694
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561319.735,
+    "dur": 0.037
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1696
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561327.460,
+    "dur": 0.137
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1698
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561328.474,
+    "dur": 0.220
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 220
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561337.393,
+    "dur": 0.231
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 231
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561337.946,
+    "dur": 0.113
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 113
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561329.074,
+    "dur": 8.081
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1697
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561326.421,
+    "dur": 12.605
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1697
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1697,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561326.421,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561347.110,
+    "dur": 0.094
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1702
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561347.910,
+    "dur": 0.069
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561351.646,
+    "dur": 0.123
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 123
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561352.011,
+    "dur": 0.078
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 78
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561348.229,
+    "dur": 3.184
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1701
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561346.495,
+    "dur": 6.221
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1701
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1701,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561346.495,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561358.388,
+    "dur": 0.080
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1705
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561359.071,
+    "dur": 0.035
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 35
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561362.982,
+    "dur": 0.068
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561363.280,
+    "dur": 0.076
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 76
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561359.327,
+    "dur": 3.221
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1704
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561357.906,
+    "dur": 6.035
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1704
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1704,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561357.906,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561368.655,
+    "dur": 0.120
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1707
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561369.389,
+    "dur": 0.066
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 66
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561373.823,
+    "dur": 0.171
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 171
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561374.234,
+    "dur": 0.077
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 77
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561369.721,
+    "dur": 3.736
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1706
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561368.249,
+    "dur": 6.731
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1706
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1706,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561368.249,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561381.776,
+    "dur": 0.127
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1709
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561390.224,
+    "dur": 0.273
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1715
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561396.488,
+    "dur": 0.091
+    ,
+    "args": {
+      "External id": 2098,"correlation": 1717
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561525.997,
+    "dur": 3.965
+    ,
+    "args": {
+      "External id": 2103,"correlation": 1719
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561530.524,
+    "dur": 0.077
+    ,
+    "args": {
+      "External id": 2103,"correlation": 1720
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561607.419,
+    "dur": 0.626
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1724
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561609.704,
+    "dur": 0.087
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1726
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561610.961,
+    "dur": 0.238
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1728
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561611.809,
+    "dur": 0.071
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1730
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561612.845,
+    "dur": 0.059
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1732
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561613.444,
+    "dur": 0.056
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1734
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561625.339,
+    "dur": 0.189
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1736
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561641.919,
+    "dur": 0.120
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1738
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561643.340,
+    "dur": 0.384
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 384
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561644.314,
+    "dur": 23.674
+    ,
+    "args": {
+      "overhead api id": 133, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 23674
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561678.112,
+    "dur": 0.479
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 479
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561679.096,
+    "dur": 0.132
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 132
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561668.106,
+    "dur": 9.823
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1737
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561640.492,
+    "dur": 39.967
+    ,
+    "args": {
+      "External id": 2106,"correlation": 1737
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1737,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561640.492,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561744.497,
+    "dur": 0.082
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1741
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561747.465,
+    "dur": 0.270
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1744
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561749.382,
+    "dur": 3.779
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1746
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561753.649,
+    "dur": 0.130
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1747
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeMemGetAllocProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561776.127,
+    "dur": 0.373
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1750
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561779.419,
+    "dur": 0.948
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1751
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561789.006,
+    "dur": 0.023
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1753
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceGetProperties",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561790.072,
+    "dur": 0.184
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1754
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListIsGraphCaptureEnabledExt",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561794.809,
+    "dur": 0.020
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1756
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561801.571,
+    "dur": 0.128
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1758
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561802.668,
+    "dur": 0.191
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 191
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561811.934,
+    "dur": 0.352
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 352
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561812.675,
+    "dur": 0.131
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 131
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561803.416,
+    "dur": 8.263
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1757
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561800.553,
+    "dur": 13.385
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1757
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1757,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561800.553,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561834.309,
+    "dur": 0.104
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1762
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561835.364,
+    "dur": 0.100
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561840.440,
+    "dur": 0.194
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 194
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561840.969,
+    "dur": 0.110
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 110
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561835.774,
+    "dur": 4.390
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1761
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561833.361,
+    "dur": 8.582
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1761
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1761,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561833.361,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561848.478,
+    "dur": 0.089
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1765
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561849.451,
+    "dur": 0.075
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 75
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561854.889,
+    "dur": 0.170
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 170
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561855.409,
+    "dur": 0.097
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 97
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561849.822,
+    "dur": 4.275
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1764
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561847.830,
+    "dur": 8.444
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1764
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1764,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561847.830,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeKernelSetGroupSize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561862.597,
+    "dur": 0.127
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1767
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561863.629,
+    "dur": 0.199
+    ,
+    "args": {
+      "overhead api id": 164, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 199
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561869.139,
+    "dur": 0.164
+    ,
+    "args": {
+      "overhead api id": 108, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 164
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355561869.684,
+    "dur": 0.231
+    ,
+    "args": {
+      "overhead api id": 51, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 231
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendLaunchKernelWithArguments",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561864.133,
+    "dur": 4.794
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1766
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_runtime",
+    "name": "urEnqueueKernelLaunchWithArgsExp",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561861.869,
+    "dur": 8.964
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1766
+    }
+  },
+  {
+    "ph": "s",
+    "id": 1766,
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561861.869,
+    "cat": "ac2g",
+    "name": "ac2g"
+    
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561879.224,
+    "dur": 0.163
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1769
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561890.209,
+    "dur": 0.210
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1775
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355561897.599,
+    "dur": 0.099
+    ,
+    "args": {
+      "External id": 2112,"correlation": 1777
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendWaitOnEvents",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355562040.268,
+    "dur": 4.520
+    ,
+    "args": {
+      "External id": 2117,"correlation": 1779
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeCommandListAppendSignalEvent",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355562045.444,
+    "dur": 0.164
+    ,
+    "args": {
+      "External id": 2117,"correlation": 1780
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562128.391,
+    "dur": 2.758
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 2758
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562131.534,
+    "dur": 1.657
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 1657
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562134.114,
+    "dur": 0.801
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 801
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562135.491,
+    "dur": 0.088
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 88
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562135.853,
+    "dur": 0.378
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 378
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562136.344,
+    "dur": 0.346
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 346
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562137.057,
+    "dur": 0.076
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 76
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562137.322,
+    "dur": 0.086
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 86
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562137.553,
+    "dur": 0.046
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 46
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562137.692,
+    "dur": 0.222
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 222
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562140.060,
+    "dur": 0.074
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 74
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562140.296,
+    "dur": 0.072
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 72
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562140.562,
+    "dur": 0.031
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 31
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562140.783,
+    "dur": 0.157
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 157
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562141.143,
+    "dur": 0.078
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 78
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562141.320,
+    "dur": 0.072
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 72
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562141.590,
+    "dur": 0.262
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 262
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562141.979,
+    "dur": 0.176
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 176
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562142.835,
+    "dur": 0.077
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 77
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562143.066,
+    "dur": 0.069
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562143.315,
+    "dur": 0.245
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 245
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562143.653,
+    "dur": 0.153
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 153
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562143.991,
+    "dur": 0.072
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 72
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562144.164,
+    "dur": 0.067
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562144.462,
+    "dur": 0.039
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 39
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562144.622,
+    "dur": 0.205
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 205
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562145.106,
+    "dur": 0.069
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562145.276,
+    "dur": 0.068
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562145.571,
+    "dur": 0.028
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562145.691,
+    "dur": 0.153
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 153
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562146.149,
+    "dur": 0.068
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562146.361,
+    "dur": 0.067
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562146.591,
+    "dur": 0.028
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562146.714,
+    "dur": 0.145
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 145
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562147.706,
+    "dur": 0.068
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562147.922,
+    "dur": 0.071
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 71
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562148.219,
+    "dur": 0.033
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 33
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562148.367,
+    "dur": 0.159
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 159
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562148.731,
+    "dur": 0.069
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562148.900,
+    "dur": 0.068
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562149.129,
+    "dur": 0.031
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 31
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562149.253,
+    "dur": 0.146
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 146
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562149.541,
+    "dur": 0.064
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562149.706,
+    "dur": 0.068
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562150.008,
+    "dur": 0.187
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 187
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562150.312,
+    "dur": 0.147
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 147
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562150.711,
+    "dur": 0.068
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562150.879,
+    "dur": 0.066
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 66
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562151.145,
+    "dur": 0.028
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562151.328,
+    "dur": 0.149
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 149
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562151.700,
+    "dur": 0.067
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562151.868,
+    "dur": 0.065
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562152.070,
+    "dur": 0.033
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 33
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562152.195,
+    "dur": 0.150
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 150
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562152.660,
+    "dur": 0.069
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562152.829,
+    "dur": 0.065
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562153.057,
+    "dur": 0.033
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 33
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562153.244,
+    "dur": 0.153
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 153
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562153.606,
+    "dur": 0.067
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562153.773,
+    "dur": 0.064
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562153.977,
+    "dur": 0.032
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 32
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562154.105,
+    "dur": 0.157
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 157
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562154.406,
+    "dur": 0.070
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 70
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562154.599,
+    "dur": 0.065
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562154.809,
+    "dur": 0.029
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 29
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562154.930,
+    "dur": 0.149
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 149
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562156.277,
+    "dur": 0.074
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 74
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562156.455,
+    "dur": 0.067
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562156.689,
+    "dur": 0.028
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562156.809,
+    "dur": 0.154
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 154
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562157.209,
+    "dur": 0.069
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562157.458,
+    "dur": 0.064
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562157.662,
+    "dur": 0.028
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562157.820,
+    "dur": 0.148
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 148
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562158.166,
+    "dur": 0.066
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 66
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562158.334,
+    "dur": 0.065
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562158.537,
+    "dur": 0.031
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 31
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562158.669,
+    "dur": 0.146
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 146
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562159.023,
+    "dur": 0.068
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562159.190,
+    "dur": 0.065
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562159.406,
+    "dur": 0.033
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 33
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562159.531,
+    "dur": 0.147
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 147
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562159.819,
+    "dur": 0.063
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 63
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562159.983,
+    "dur": 0.064
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562160.195,
+    "dur": 0.041
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 41
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562160.337,
+    "dur": 0.149
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 149
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562160.683,
+    "dur": 0.068
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 68
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562160.853,
+    "dur": 0.065
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562161.057,
+    "dur": 0.029
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 29
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562161.179,
+    "dur": 0.147
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 147
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562161.465,
+    "dur": 0.066
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 66
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562161.633,
+    "dur": 0.063
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 63
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562161.835,
+    "dur": 0.029
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 29
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562161.959,
+    "dur": 0.143
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 143
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562162.245,
+    "dur": 0.064
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562162.410,
+    "dur": 0.064
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562162.613,
+    "dur": 0.029
+    ,
+    "args": {
+      "overhead api id": 85, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 29
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562162.735,
+    "dur": 0.147
+    ,
+    "args": {
+      "overhead api id": 87, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 147
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562163.017,
+    "dur": 0.065
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "overhead",
+    "name": "Instrumentation",
+    "pid": -1,
+    "tid": 37540,
+    "ts": 5496355562163.182,
+    "dur": 0.064
+    ,
+    "args": {
+      "overhead api id": 86, "overhead count": 1, "overhead occupancy": "100%", "overhead cost": 64
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "gemm_kernel",
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355559377.217,
+    "dur": 129.479
+    ,
+    "args": {
+      "External id": 2050,"sycl_node_id": 773485360, "kernel_id": 111, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1497, "device": 0, "sycl_invocation_id": 31, "sycl_enqk_begin": "5496355559312.575", "sycl_enqk_begin_rel_to_start": "-64.642", "appended": "5496355559352.634", "sycl_task_begin": "5496355559310.792", "submitted": "5496355559352.634", "submitted_rel_to_start": "-24.583", "l0 queue": "0x00000000239de6f8", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-24.583", "sycl_task_begin_rel_to_start": "-66.425", "context": "0x0000000020f19558", "sycl queue": 64
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1497,
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355559377.217,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "oneccl_invoke_barrier",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355559638.975,
+    "dur": 3.750
+    ,
+    "args": {
+      "External id": 2056,"sycl_node_id": 758518224, "kernel_id": 112, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1517, "device": 0, "sycl_invocation_id": 16, "sycl_enqk_begin": "5496355559618.456", "sycl_enqk_begin_rel_to_start": "-20.519", "appended": "5496355559626.580", "sycl_task_begin": "5496355559616.851", "submitted": "5496355559626.580", "submitted_rel_to_start": "-12.395", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-12.395", "sycl_task_begin_rel_to_start": "-22.124", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 909,"Comms Id": 2297668046887196742
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1517,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355559638.975,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355559689.537,
+    "dur": 154.479
+    ,
+    "args": {
+      "External id": 2056,"sycl_node_id": 659312400, "kernel_id": 113, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1521, "device": 0, "sycl_invocation_id": 6, "sycl_enqk_begin": "5496355559654.617", "sycl_enqk_begin_rel_to_start": "-34.920", "appended": "5496355559685.579", "sycl_task_begin": "5496355559653.905", "submitted": "5496355559685.579", "submitted_rel_to_start": "-3.958", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-3.958", "sycl_task_begin_rel_to_start": "-35.632", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 909,"Comms Id": 2297668046887196742
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1521,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355559689.537,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "invoke_p2p_barrier(std::shared_ptr<ccl_comm>, sycl::_V1::queue, std::vector<sycl::_V1::event, std::allocator<sycl::_V1::event> > const&, bool)::{lambda(sycl::_V1::handler&)#2}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355559844.215,
+    "dur": 2.500
+    ,
+    "args": {
+      "External id": 2056,"sycl_node_id": 763102144, "kernel_id": 114, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1524, "device": 0, "sycl_invocation_id": 16, "sycl_enqk_begin": "5496355559698.150", "sycl_enqk_begin_rel_to_start": "-146.065", "appended": "5496355559699.788", "sycl_task_begin": "5496355559697.551", "submitted": "5496355559699.788", "submitted_rel_to_start": "-144.427", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-144.427", "sycl_task_begin_rel_to_start": "-146.664", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 909,"Comms Id": 2297668046887196742
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1524,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355559844.215,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::handler&)#4}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355559847.022,
+    "dur": 19.375
+    ,
+    "args": {
+      "External id": 2056,"sycl_node_id": 767970208, "kernel_id": 115, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1526, "device": 0, "sycl_invocation_id": 6, "sycl_enqk_begin": "5496355559710.804", "sycl_enqk_begin_rel_to_start": "-136.218", "appended": "5496355559712.543", "sycl_task_begin": "5496355559710.017", "submitted": "5496355559712.543", "submitted_rel_to_start": "-134.479", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-134.479", "sycl_task_begin_rel_to_start": "-137.005", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 909,"Comms Id": 2297668046887196742
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1526,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355559847.022,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "gemm_kernel",
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355560161.471,
+    "dur": 122.291
+    ,
+    "args": {
+      "External id": 2064,"sycl_node_id": 769162272, "kernel_id": 116, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1557, "device": 0, "sycl_invocation_id": 32, "sycl_enqk_begin": "5496355560119.248", "sycl_enqk_begin_rel_to_start": "-42.223", "appended": "5496355560147.774", "sycl_task_begin": "5496355560118.022", "submitted": "5496355560147.774", "submitted_rel_to_start": "-13.697", "l0 queue": "0x00000000239de6f8", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-13.697", "sycl_task_begin_rel_to_start": "-43.449", "context": "0x0000000020f19558", "sycl queue": 64
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1557,
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355560161.471,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "oneccl_invoke_barrier",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560332.429,
+    "dur": 3.437
+    ,
+    "args": {
+      "External id": 2070,"sycl_node_id": 769527664, "kernel_id": 117, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1577, "device": 0, "sycl_invocation_id": 17, "sycl_enqk_begin": "5496355560320.649", "sycl_enqk_begin_rel_to_start": "-11.780", "appended": "5496355560323.784", "sycl_task_begin": "5496355560319.325", "submitted": "5496355560323.784", "submitted_rel_to_start": "-8.645", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-8.645", "sycl_task_begin_rel_to_start": "-13.104", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 910,"Comms Id": 2297668046887196797
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1577,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560332.429,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560349.817,
+    "dur": 153.750
+    ,
+    "args": {
+      "External id": 2070,"sycl_node_id": 772775728, "kernel_id": 118, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1581, "device": 0, "sycl_invocation_id": 7, "sycl_enqk_begin": "5496355560344.584", "sycl_enqk_begin_rel_to_start": "-5.233", "appended": "5496355560346.640", "sycl_task_begin": "5496355560343.703", "submitted": "5496355560346.640", "submitted_rel_to_start": "-3.177", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-3.177", "sycl_task_begin_rel_to_start": "-6.114", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 910,"Comms Id": 2297668046887196797
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1581,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560349.817,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "invoke_p2p_barrier(std::shared_ptr<ccl_comm>, sycl::_V1::queue, std::vector<sycl::_V1::event, std::allocator<sycl::_V1::event> > const&, bool)::{lambda(sycl::_V1::handler&)#2}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560503.852,
+    "dur": 2.916
+    ,
+    "args": {
+      "External id": 2070,"sycl_node_id": 769158256, "kernel_id": 119, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1584, "device": 0, "sycl_invocation_id": 17, "sycl_enqk_begin": "5496355560356.959", "sycl_enqk_begin_rel_to_start": "-146.893", "appended": "5496355560358.384", "sycl_task_begin": "5496355560356.518", "submitted": "5496355560358.384", "submitted_rel_to_start": "-145.468", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-145.468", "sycl_task_begin_rel_to_start": "-147.334", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 910,"Comms Id": 2297668046887196797
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1584,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560503.852,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::handler&)#4}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560507.082,
+    "dur": 18.958
+    ,
+    "args": {
+      "External id": 2070,"sycl_node_id": 769159184, "kernel_id": 120, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1586, "device": 0, "sycl_invocation_id": 7, "sycl_enqk_begin": "5496355560368.604", "sycl_enqk_begin_rel_to_start": "-138.478", "appended": "5496355560370.468", "sycl_task_begin": "5496355560367.949", "submitted": "5496355560370.468", "submitted_rel_to_start": "-136.614", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-136.614", "sycl_task_begin_rel_to_start": "-139.133", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 910,"Comms Id": 2297668046887196797
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1586,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560507.082,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "gemm_kernel",
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355560693.374,
+    "dur": 124.375
+    ,
+    "args": {
+      "External id": 2078,"sycl_node_id": 769898000, "kernel_id": 121, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1617, "device": 0, "sycl_invocation_id": 33, "sycl_enqk_begin": "5496355560657.869", "sycl_enqk_begin_rel_to_start": "-35.505", "appended": "5496355560683.947", "sycl_task_begin": "5496355560656.984", "submitted": "5496355560683.947", "submitted_rel_to_start": "-9.427", "l0 queue": "0x00000000239de6f8", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-9.427", "sycl_task_begin_rel_to_start": "-36.390", "context": "0x0000000020f19558", "sycl queue": 64
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1617,
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355560693.374,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "oneccl_invoke_barrier",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560838.585,
+    "dur": 1.979
+    ,
+    "args": {
+      "External id": 2084,"sycl_node_id": 769163408, "kernel_id": 122, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1637, "device": 0, "sycl_invocation_id": 18, "sycl_enqk_begin": "5496355560814.844", "sycl_enqk_begin_rel_to_start": "-23.741", "appended": "5496355560817.335", "sycl_task_begin": "5496355560813.918", "submitted": "5496355560817.335", "submitted_rel_to_start": "-21.250", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-21.250", "sycl_task_begin_rel_to_start": "-24.667", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 911,"Comms Id": 2297668046887196608
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1637,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560838.585,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560857.505,
+    "dur": 153.541
+    ,
+    "args": {
+      "External id": 2084,"sycl_node_id": 769520832, "kernel_id": 123, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1641, "device": 0, "sycl_invocation_id": 8, "sycl_enqk_begin": "5496355560851.549", "sycl_enqk_begin_rel_to_start": "-5.956", "appended": "5496355560853.755", "sycl_task_begin": "5496355560850.647", "submitted": "5496355560853.755", "submitted_rel_to_start": "-3.750", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-3.750", "sycl_task_begin_rel_to_start": "-6.858", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 911,"Comms Id": 2297668046887196608
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1641,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560857.505,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "invoke_p2p_barrier(std::shared_ptr<ccl_comm>, sycl::_V1::queue, std::vector<sycl::_V1::event, std::allocator<sycl::_V1::event> > const&, bool)::{lambda(sycl::_V1::handler&)#2}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561011.337,
+    "dur": 1.875
+    ,
+    "args": {
+      "External id": 2084,"sycl_node_id": 769522448, "kernel_id": 124, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1644, "device": 0, "sycl_invocation_id": 18, "sycl_enqk_begin": "5496355560865.644", "sycl_enqk_begin_rel_to_start": "-145.693", "appended": "5496355560867.535", "sycl_task_begin": "5496355560865.113", "submitted": "5496355560867.535", "submitted_rel_to_start": "-143.802", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-143.802", "sycl_task_begin_rel_to_start": "-146.224", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 911,"Comms Id": 2297668046887196608
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1644,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561011.337,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::handler&)#4}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561013.469,
+    "dur": 19.166
+    ,
+    "args": {
+      "External id": 2084,"sycl_node_id": 767360912, "kernel_id": 125, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1646, "device": 0, "sycl_invocation_id": 8, "sycl_enqk_begin": "5496355560879.953", "sycl_enqk_begin_rel_to_start": "-133.516", "appended": "5496355560882.115", "sycl_task_begin": "5496355560879.349", "submitted": "5496355560882.115", "submitted_rel_to_start": "-131.354", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-131.354", "sycl_task_begin_rel_to_start": "-134.120", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 911,"Comms Id": 2297668046887196608
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1646,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561013.469,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "gemm_kernel",
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355561197.227,
+    "dur": 123.645
+    ,
+    "args": {
+      "External id": 2092,"sycl_node_id": 772403328, "kernel_id": 126, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1677, "device": 0, "sycl_invocation_id": 34, "sycl_enqk_begin": "5496355561160.010", "sycl_enqk_begin_rel_to_start": "-37.217", "appended": "5496355561187.800", "sycl_task_begin": "5496355561159.127", "submitted": "5496355561187.800", "submitted_rel_to_start": "-9.427", "l0 queue": "0x00000000239de6f8", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-9.427", "sycl_task_begin_rel_to_start": "-38.100", "context": "0x0000000020f19558", "sycl queue": 64
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1677,
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355561197.227,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "oneccl_invoke_barrier",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561336.496,
+    "dur": 1.770
+    ,
+    "args": {
+      "External id": 2098,"sycl_node_id": 769527184, "kernel_id": 127, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1697, "device": 0, "sycl_invocation_id": 19, "sycl_enqk_begin": "5496355561326.421", "sycl_enqk_begin_rel_to_start": "-10.075", "appended": "5496355561329.049", "sycl_task_begin": "5496355561325.568", "submitted": "5496355561329.049", "submitted_rel_to_start": "-7.447", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-7.447", "sycl_task_begin_rel_to_start": "-10.928", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 912,"Comms Id": 2297668046887196650
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1697,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561336.496,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561350.860,
+    "dur": 153.854
+    ,
+    "args": {
+      "External id": 2098,"sycl_node_id": 767359120, "kernel_id": 128, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1701, "device": 0, "sycl_invocation_id": 9, "sycl_enqk_begin": "5496355561346.495", "sycl_enqk_begin_rel_to_start": "-4.365", "appended": "5496355561348.204", "sycl_task_begin": "5496355561345.935", "submitted": "5496355561348.204", "submitted_rel_to_start": "-2.656", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-2.656", "sycl_task_begin_rel_to_start": "-4.925", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 912,"Comms Id": 2297668046887196650
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1701,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561350.860,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "invoke_p2p_barrier(std::shared_ptr<ccl_comm>, sycl::_V1::queue, std::vector<sycl::_V1::event, std::allocator<sycl::_V1::event> > const&, bool)::{lambda(sycl::_V1::handler&)#2}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561504.874,
+    "dur": 2.083
+    ,
+    "args": {
+      "External id": 2098,"sycl_node_id": 558025248, "kernel_id": 129, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1704, "device": 0, "sycl_invocation_id": 19, "sycl_enqk_begin": "5496355561357.906", "sycl_enqk_begin_rel_to_start": "-146.968", "appended": "5496355561359.302", "sycl_task_begin": "5496355561357.488", "submitted": "5496355561359.302", "submitted_rel_to_start": "-145.572", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-145.572", "sycl_task_begin_rel_to_start": "-147.386", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 912,"Comms Id": 2297668046887196650
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1704,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561504.874,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::handler&)#4}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561507.144,
+    "dur": 18.958
+    ,
+    "args": {
+      "External id": 2098,"sycl_node_id": 558026176, "kernel_id": 130, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1706, "device": 0, "sycl_invocation_id": 9, "sycl_enqk_begin": "5496355561368.249", "sycl_enqk_begin_rel_to_start": "-138.895", "appended": "5496355561369.697", "sycl_task_begin": "5496355561367.856", "submitted": "5496355561369.697", "submitted_rel_to_start": "-137.447", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-137.447", "sycl_task_begin_rel_to_start": "-139.288", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 912,"Comms Id": 2297668046887196650
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1706,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561507.144,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "gemm_kernel",
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355561677.509,
+    "dur": 123.645
+    ,
+    "args": {
+      "External id": 2106,"sycl_node_id": 773137600, "kernel_id": 131, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1737, "device": 0, "sycl_invocation_id": 35, "sycl_enqk_begin": "5496355561640.492", "sycl_enqk_begin_rel_to_start": "-37.017", "appended": "5496355561668.082", "sycl_task_begin": "5496355561639.644", "submitted": "5496355561668.082", "submitted_rel_to_start": "-9.427", "l0 queue": "0x00000000239de6f8", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-9.427", "sycl_task_begin_rel_to_start": "-37.865", "context": "0x0000000020f19558", "sycl queue": 64
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1737,
+    "pid": 0,
+    "tid": 64,
+    "ts": 5496355561677.509,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "oneccl_invoke_barrier",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561811.047,
+    "dur": 1.562
+    ,
+    "args": {
+      "External id": 2112,"sycl_node_id": 558022160, "kernel_id": 132, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1757, "device": 0, "sycl_invocation_id": 20, "sycl_enqk_begin": "5496355561800.553", "sycl_enqk_begin_rel_to_start": "-10.494", "appended": "5496355561803.391", "sycl_task_begin": "5496355561799.655", "submitted": "5496355561803.391", "submitted_rel_to_start": "-7.656", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-7.656", "sycl_task_begin_rel_to_start": "-11.392", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 913,"Comms Id": 2297668046887198503
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1757,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561811.047,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561839.540,
+    "dur": 153.645
+    ,
+    "args": {
+      "External id": 2112,"sycl_node_id": 769888928, "kernel_id": 133, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1761, "device": 0, "sycl_invocation_id": 10, "sycl_enqk_begin": "5496355561833.361", "sycl_enqk_begin_rel_to_start": "-6.179", "appended": "5496355561835.738", "sycl_task_begin": "5496355561832.379", "submitted": "5496355561835.738", "submitted_rel_to_start": "-3.802", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-3.802", "sycl_task_begin_rel_to_start": "-7.161", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 913,"Comms Id": 2297668046887198503
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1761,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561839.540,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "invoke_p2p_barrier(std::shared_ptr<ccl_comm>, sycl::_V1::queue, std::vector<sycl::_V1::event, std::allocator<sycl::_V1::event> > const&, bool)::{lambda(sycl::_V1::handler&)#2}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561993.441,
+    "dur": 1.770
+    ,
+    "args": {
+      "External id": 2112,"sycl_node_id": 769890608, "kernel_id": 134, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1764, "device": 0, "sycl_invocation_id": 20, "sycl_enqk_begin": "5496355561847.830", "sycl_enqk_begin_rel_to_start": "-145.611", "appended": "5496355561849.796", "sycl_task_begin": "5496355561847.222", "submitted": "5496355561849.796", "submitted_rel_to_start": "-143.645", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-143.645", "sycl_task_begin_rel_to_start": "-146.219", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 913,"Comms Id": 2297668046887198503
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1764,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561993.441,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "kernel",
+    "name": "reduce_scatter_large_su_ring_multi_kernels<sycl::_V1::ext::oneapi::bfloat16>(void const*, void*, unsigned long, unsigned long, ccl::v1::datatype, ccl::v1::reduction, ccl_comm*, std::shared_ptr<ccl_comm>, ccl_stream*, sycl_ptrs_type&, std::vector<ccl::v1::event, std::allocator<ccl::v1::event> > const&)::{lambda(sycl::_V1::handler&)#4}::operator()(sycl::_V1::handler&) const::{lambda(sycl::_V1::nd_item<1>)#1}",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561995.402,
+    "dur": 19.062
+    ,
+    "args": {
+      "External id": 2112,"sycl_node_id": 558017056, "kernel_id": 135, "source_line_number": 0, "engine_index": 0, "engine_ordinal": 0, "correlation": 1766, "device": 0, "sycl_invocation_id": 10, "sycl_enqk_begin": "5496355561861.869", "sycl_enqk_begin_rel_to_start": "-133.533", "appended": "5496355561864.100", "sycl_task_begin": "5496355561861.174", "submitted": "5496355561864.100", "submitted_rel_to_start": "-131.302", "l0 queue": "0x0000000023938e38", "source_file_name": "<unknown-file>", "appended_rel_to_start": "-131.302", "sycl_task_begin_rel_to_start": "-134.228", "context": "0x0000000020f19558", "sycl queue": 33,"Collective name": "reduce_scatter_tensor_coalesced","In msg nelems": 8388608,"Out msg nelems": 4194304,"Group size": 2,"dtype": "BFloat16","In split size": "[]","Out split size": "[]","Process Group Name": "0","Process Group Description": "default_pg","Process Group Ranks": "[0, 1]","Seq": 913,"Comms Id": 2297668046887198503
+    }
+  },
+  {
+    "ph": "f",
+    "id": 1766,
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561995.402,
+    "cat": "ac2g",
+    "name": "ac2g"
+    , "bp": "e"
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceSynchronize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355562106.150,
+    "dur": 21.727
+    ,
+    "args": {
+      "correlation": 1786
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "xpu_driver",
+    "name": "zeDeviceSynchronize",
+    "pid": 37540,
+    "tid": 37540,
+    "ts": 5496355562205.999,
+    "dur": 2.107
+    ,
+    "args": {
+      "correlation": 1790
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355559638.974,
+    "dur": 227.424
+    ,
+    "args": {
+      "External id": 2057
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560332.428,
+    "dur": 193.613
+    ,
+    "args": {
+      "External id": 2071
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355560838.584,
+    "dur": 194.052
+    ,
+    "args": {
+      "External id": 2085
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561336.495,
+    "dur": 189.608
+    ,
+    "args": {
+      "External id": 2099
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "gpu_user_annotation",
+    "name": "xccl:reduce_scatter_tensor_coalesced",
+    "pid": 0,
+    "tid": 33,
+    "ts": 5496355561811.046,
+    "dur": 203.419
+    ,
+    "args": {
+      "External id": 2113
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "Trace",
+    "name": "PyTorch Profiler (0)",
+    "pid": "Spans",
+    "tid": "PyTorch Profiler",
+    "ts": 5496355559067.077,
+    "dur": 3146.488
+    ,
+    "args": {
+      "Op count": 0
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559067.077,
+    "pid": "Spans",
+    "tid": 0,
+    "args": {
+      "sort_index": 536870912
+    }
+  },
+  {
+    "ph": "i",
+    
+    "s": "g",
+    "name": "Iteration Start: PyTorch Profiler",
+    "pid": "Traces",
+    "tid": "Trace PyTorch Profiler",
+    "ts": 5496355559067.077
+    
+  },
+  {
+    "ph": "X",
+    "cat": "Trace",
+    "name": "__xpu_profiler__ (4)",
+    "pid": "Spans",
+    "tid": "__xpu_profiler__",
+    "ts": 5496355559116.904,
+    "dur": 3254.162
+    ,
+    "args": {
+      "Op count": 207
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 5496355559116.904,
+    "pid": "Spans",
+    "tid": 0,
+    "args": {
+      "sort_index": 536870912
+    }
+  },
+  {
+    "ph": "i",
+    
+    "s": "g",
+    "name": "Iteration Start: __xpu_profiler__",
+    "pid": "Traces",
+    "tid": "Trace __xpu_profiler__",
+    "ts": 5496355559116.904
+    
+  },
+  {
+    "ph": "i",
+    
+    "s": "g",
+    "name": "Record Window End",
+    "pid": "",
+    "tid": "",
+    "ts": 5496355562366.398
+    
+  }
+  ],"traceName": "traces/profile_bf16_tp2_rs_ds_ref_rank0.json" }

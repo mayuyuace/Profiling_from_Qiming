@@ -1,0 +1,70 @@
+[rank3]:W1204 02:47:23.989000 9386 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1204 02:47:23.990000 9386 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1204 02:47:23.990000 9386 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank2]:W1204 02:47:23.991000 9385 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1204 02:47:23.992000 9385 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1204 02:47:23.992000 9385 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1204 02:47:24.690000 9384 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 02:47:24.690000 9384 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 02:47:24.690000 9384 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 02:47:24.716000 9383 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 02:47:24.716000 9383 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 02:47:24.717000 9383 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-02:47:30: 9383 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:47:30: 9385 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:47:30: 9384 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:47:30: 9386 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-02:47:31: 9383:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"op": "ag", "path": "vllm", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.5327605, "mean": 0.57248404, "p10": 0.512865, "p90": 0.5761459999999999, "min": 0.49734399999999995, "b2b": 0.31422915999999995, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "vllm_rm", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.530469, "mean": 0.5786646333333333, "p10": 0.510521, "p90": 0.576355, "min": 0.494948, "b2b": 0.31250311999999997, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "ds_ref", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.828854, "mean": 0.84029824, "p10": 0.793854, "p90": 0.893385, "min": 0.770417, "b2b": 0.48850938, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "ds_fused", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.7884629999999999, "mean": 0.8223603999999999, "p10": 0.759427, "p90": 0.8636459999999999, "min": 0.744115, "b2b": 0.41798749999999996, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "default", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "ds_ref_kernel", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.7550779999999999, "mean": 0.7926117799999999, "p10": 0.730729, "p90": 0.8189059999999999, "min": 0.715209, "b2b": 0.41389165999999994, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "ds_fused_kernel", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.7351559999999999, "mean": 0.75501038, "p10": 0.706302, "p90": 0.816666, "min": 0.691354, "b2b": 0.38009583999999996, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "quant_only", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.0952345, "mean": 0.09996176666666666, "p10": 0.086406, "p90": 0.118281, "min": 0.08073, "b2b": 0.0157875, "rel_err_vs_vllm": null, "env": {}, "tag": "default", "tp": 4, "dtype": "mxfp8", "M": 4096}
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:344: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(C, reduce_op, orig_scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:344: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(C, reduce_op, orig_scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:344: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(C, reduce_op, orig_scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:344: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(C, reduce_op, orig_scatter_dim, group_name)
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 311, in <module>
+[rank0]:     b2b[k].append(time_b2b(f))
+[rank0]:                   ^^^^^^^^^^^
+[rank0]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 259, in time_b2b
+[rank0]:     e.synchronize()
+[rank0]:   File "/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/torch/xpu/streams.py", line 176, in synchronize
+[rank0]:     super().synchronize()
+[rank0]: RuntimeError: level_zero backend failed with error: 20 (UR_RESULT_ERROR_DEVICE_LOST)
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 311, in <module>
+[rank1]:     b2b[k].append(time_b2b(f))
+[rank1]:                   ^^^^^^^^^^^
+[rank1]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 259, in time_b2b
+[rank1]:     e.synchronize()
+[rank1]:   File "/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/torch/xpu/streams.py", line 176, in synchronize
+[rank1]:     super().synchronize()
+[rank1]: RuntimeError: level_zero backend failed with error: 20 (UR_RESULT_ERROR_DEVICE_LOST)
+terminate called after throwing an instance of 'sycl::_V1::exception'
+  what():  level_zero backend failed with error: 20 (UR_RESULT_ERROR_DEVICE_LOST)
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 311, in <module>
+[rank2]:     b2b[k].append(time_b2b(f))
+[rank2]:                   ^^^^^^^^^^^
+[rank2]:   File "/mnt/disk1/qiming/deepsymm_jira_bench/bench_linear.py", line 259, in time_b2b
+[rank2]:     e.synchronize()
+[rank2]:   File "/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/torch/xpu/streams.py", line 176, in synchronize
+[rank2]:     super().synchronize()
+[rank2]: RuntimeError: level_zero backend failed with error: 20 (UR_RESULT_ERROR_DEVICE_LOST)
+terminate called after throwing an instance of 'sycl::_V1::exception'
+  what():  level_zero backend failed with error: 20 (UR_RESULT_ERROR_DEVICE_LOST)
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun noticed that process rank 0 with PID 0 on node JFCRIx4SMCAIFW0 exited on signal 6 (Aborted).
+--------------------------------------------------------------------------

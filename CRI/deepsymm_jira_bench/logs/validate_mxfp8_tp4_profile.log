@@ -1,0 +1,87 @@
+[rank2]:W1204 03:03:27.921000 37906 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1204 03:03:27.922000 37906 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1204 03:03:27.922000 37906 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1204 03:03:28.488000 37905 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1204 03:03:28.488000 37905 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1204 03:03:28.489000 37905 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1204 03:03:28.570000 37907 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1204 03:03:28.570000 37907 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1204 03:03:28.570000 37907 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1204 03:03:28.586000 37904 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1204 03:03:28.587000 37904 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1204 03:03:28.587000 37904 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:04-03:03:34:37904 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:03:34:37907 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:03:34:37905 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:03:34:37906 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:04-03:03:36:37904:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"op": "ag", "path": "vllm", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.539401, "mean": 0.6693428, "p10": 0.5111979999999999, "p90": 0.6865629999999999, "min": 0.496979, "b2b": 0.3129375, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "vllm_rm", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.52164, "mean": 0.5270446599999999, "p10": 0.503334, "p90": 0.556562, "min": 0.49458399999999997, "b2b": 0.31177291999999995, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "ds_ref", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.805573, "mean": 0.8174613399999999, "p10": 0.782813, "p90": 0.870104, "min": 0.774063, "b2b": 0.50262188, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "ds_fused", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.798203, "mean": 0.8169833799999999, "p10": 0.773698, "p90": 0.88698, "min": 0.758594, "b2b": 0.42238332, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "ds_ref_kernel", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.7580205, "mean": 0.77268024, "p10": 0.727291, "p90": 0.82677, "min": 0.713594, "b2b": 0.41443438, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "ds_fused_kernel", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.7458075, "mean": 0.75532296, "p10": 0.7173959999999999, "p90": 0.8209369999999999, "min": 0.699687, "b2b": 0.37915935999999995, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "ag", "path": "quant_only", "N": 1280, "K": 2048, "x": [1024, 2048], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.1226565, "mean": 0.13890838, "p10": 0.08817699999999999, "p90": 0.20385399999999998, "min": 0.084063, "b2b": 0.0283948, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+USDT:2026-12-04 03:03:37 37907:37907 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37905:37905 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37904:37904 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37906:37906 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37905:37905 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37907:37907 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37906:37906 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37904:37904 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37905:37905 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37907:37907 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37906:37906 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37904:37904 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37905:37905 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37907:37907 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37906:37906 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37904:37904 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37907:37907 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37905:37905 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37906:37906 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37904:37904 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:37 37907:37907 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37905:37905 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37906:37906 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:37 37904:37904 SyncActivityProfilerHandler.cpp:46] profiler_stop
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:344: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(C, reduce_op, orig_scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:344: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(C, reduce_op, orig_scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:344: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(C, reduce_op, orig_scatter_dim, group_name)
+/mnt/disk1/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/deep_symm/async_tp/__init__.py:344: FutureWarning: `torch.distributed._functional_collectives.reduce_scatter_tensor` is deprecated. Please use `torch.distributed.functional_collectives.reduce_scatter_single` instead.
+  res = funcol.reduce_scatter_tensor(C, reduce_op, orig_scatter_dim, group_name)
+{"op": "rs", "path": "vllm", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.493568, "mean": 0.5010010399999999, "p10": 0.476875, "p90": 0.535365, "min": 0.468802, "b2b": 0.31477084, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "rs", "path": "vllm_rm", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.4934635, "mean": 0.5001728999999999, "p10": 0.47203199999999995, "p90": 0.534011, "min": 0.46260399999999996, "b2b": 0.31367291999999997, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "rs", "path": "ds_ref", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.7511194999999999, "mean": 0.76706866, "p10": 0.720364, "p90": 0.80151, "min": 0.707916, "b2b": 0.41410314, "rel_err_vs_vllm": 0.0, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "rs", "path": "ds_fused", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.8103644999999999, "mean": 0.8229010199999999, "p10": 0.783021, "p90": 0.8894789999999999, "min": 0.759218, "b2b": 0.43782081999999994, "rel_err_vs_vllm": 0.0029600593261420727, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "rs", "path": "ds_ref_kernel", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.6877605, "mean": 0.70174472, "p10": 0.664532, "p90": 0.7496349999999999, "min": 0.6589579999999999, "b2b": 0.36053125999999996, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "rs", "path": "ds_fused_kernel", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.7550265, "mean": 0.79940218, "p10": 0.7142189999999999, "p90": 0.835104, "min": 0.699531, "b2b": 0.377975, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+{"op": "rs", "path": "quant_only", "N": 2048, "K": 1024, "x": [4096, 1024], "layout": "ba", "vllm_block_major_a_scale": false, "median": 0.0965105, "mean": 0.10035848, "p10": 0.08776099999999999, "p90": 0.124635, "min": 0.08458399999999999, "b2b": 0.01577396, "rel_err_vs_vllm": null, "env": {}, "tag": "profile", "tp": 4, "dtype": "mxfp8", "M": 4096}
+USDT:2026-12-04 03:03:39 37905:37905 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37906:37906 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37907:37907 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37904:37904 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37905:37905 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37906:37906 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37907:37907 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37904:37904 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37905:37905 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37907:37907 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37906:37906 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37904:37904 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37907:37907 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37906:37906 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37905:37905 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37904:37904 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37905:37905 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37906:37906 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37907:37907 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37904:37904 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-04 03:03:39 37906:37906 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37905:37905 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37907:37907 SyncActivityProfilerHandler.cpp:46] profiler_stop
+USDT:2026-12-04 03:03:39 37904:37904 SyncActivityProfilerHandler.cpp:46] profiler_stop
