@@ -1,0 +1,30 @@
+[rank1]:W1207 02:08:06.043000 9996 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1207 02:08:06.043000 9996 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1207 02:08:06.044000 9996 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1207 02:08:06.044000 9995 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1207 02:08:06.044000 9995 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1207 02:08:06.045000 9995 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:07-02:08:06: 9995 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:08:06: 9996 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:08:07: 9995:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"M": 2048, "path": "rs_push", "device": 111.4635, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "a2a_slots", "device": 94.8073, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "a2a_strided", "device": 96.16669999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "gemm_rs", "device": 35.1302, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "gemm_a2a", "device": 34.20309999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "comm_slots", "device": 60.890699999999995, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "comm_strided", "device": 62.8177, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "rs_push", "device": 157.1563, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "a2a_slots", "device": 134.0781, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "a2a_strided", "device": 136.6041, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "gemm_rs", "device": 50.4895, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "gemm_a2a", "device": 50.416700000000006, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "comm_slots", "device": 81.8542, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "comm_strided", "device": 86.7135, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "rs_push", "device": 205.5781, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "a2a_slots", "device": 173.32289999999998, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "a2a_strided", "device": 182.4844, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "gemm_rs", "device": 65.92190000000001, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "gemm_a2a", "device": 64.8021, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "comm_slots", "device": 101.5938, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "comm_strided", "device": 111.0521, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}

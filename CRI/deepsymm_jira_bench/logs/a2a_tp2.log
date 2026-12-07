@@ -1,0 +1,36 @@
+[rank1]:W1207 02:07:55.629000 9971 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1207 02:07:55.629000 9971 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1207 02:07:55.630000 9971 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1207 02:07:55.629000 9970 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1207 02:07:55.630000 9970 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1207 02:07:55.630000 9970 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:07-02:07:55: 9970 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:56: 9971 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:57: 9970:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"M": 2048, "check": {"rs_push": 0.0, "a2a_slots": 0.0028621330857276917, "a2a_strided": 0.0028621330857276917, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "vllm", "per_iter": 219.99949999999998, "b2b": 139.19165999999998, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "rs_push", "per_iter": 415.1039999999999, "b2b": 118.9125, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "a2a_slots", "per_iter": 258.35999999999996, "b2b": 88.80834, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "a2a_strided", "per_iter": 200.911, "b2b": 88.93333999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "gemm_rs", "per_iter": 106.45849999999999, "b2b": 34.175, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "gemm_a2a", "per_iter": 104.74, "b2b": 33.496880000000004, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "comm_slots", "per_iter": 154.16649999999998, "b2b": 55.141679999999994, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "comm_strided", "per_iter": 113.8025, "b2b": 55.64999999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "check": {"rs_push": 0.0, "a2a_slots": 0.002861140063032508, "a2a_strided": 0.002861140063032508, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "vllm", "per_iter": 261.51, "b2b": 180.4698, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "rs_push", "per_iter": 410.10450000000003, "b2b": 153.24167999999997, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "a2a_slots", "per_iter": 260.312, "b2b": 127.52813999999998, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "a2a_strided", "per_iter": 203.7755, "b2b": 128.82604, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "gemm_rs", "per_iter": 107.005, "b2b": 49.44999999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "gemm_a2a", "per_iter": 104.9215, "b2b": 49.28126, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "comm_slots", "per_iter": 151.79649999999998, "b2b": 75.87396, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "comm_strided", "per_iter": 130.9635, "b2b": 79.13436, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "check": {"rs_push": 0.0, "a2a_slots": 0.0028609123546630144, "a2a_strided": 0.0028609123546630144, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "vllm", "per_iter": 300.573, "b2b": 239.35834, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "rs_push", "per_iter": 418.177, "b2b": 201.47292000000002, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "a2a_slots", "per_iter": 259.84399999999994, "b2b": 167.9052, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "a2a_strided", "per_iter": 236.66649999999998, "b2b": 195.02292, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "gemm_rs", "per_iter": 110.416, "b2b": 64.87604, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "gemm_a2a", "per_iter": 110.417, "b2b": 63.44165999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "comm_slots", "per_iter": 150.59949999999998, "b2b": 95.43542000000001, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "comm_strided", "per_iter": 163.307, "b2b": 102.1323, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}

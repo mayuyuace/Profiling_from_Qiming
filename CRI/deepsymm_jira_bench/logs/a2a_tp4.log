@@ -1,0 +1,44 @@
+[rank0]:W1207 02:07:34.808000 9380 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1207 02:07:34.808000 9382 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1207 02:07:34.808000 9380 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1207 02:07:34.808000 9380 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank2]:W1207 02:07:34.808000 9382 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1207 02:07:34.809000 9382 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank3]:W1207 02:07:34.814000 9383 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1207 02:07:34.814000 9381 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1207 02:07:34.814000 9383 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1207 02:07:34.815000 9383 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1207 02:07:34.815000 9381 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank1]:W1207 02:07:34.815000 9381 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:07-02:07:35: 9380 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:35: 9382 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:35: 9381 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:35: 9383 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:36: 9380:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"M": 2048, "check": {"rs_push": 0.0036406395956873894, "a2a_slots": 0.003529471345245838, "a2a_strided": 0.003529471345245838, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "vllm", "per_iter": 287.24, "b2b": 177.18854, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "rs_push", "per_iter": 394.427, "b2b": 153.71457999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "a2a_slots", "per_iter": 295.46849999999995, "b2b": 97.1875, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "a2a_strided", "per_iter": 239.47899999999998, "b2b": 88.18539999999999, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "gemm_rs", "per_iter": 116.04149999999998, "b2b": 22.02292, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "gemm_a2a", "per_iter": 112.0835, "b2b": 18.7646, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "comm_slots", "per_iter": 191.38, "b2b": 74.44688, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "comm_strided", "per_iter": 153.07299999999998, "b2b": 68.37292, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "check": {"rs_push": 0.0036377853248268366, "a2a_slots": 0.003529611974954605, "a2a_strided": 0.003529611974954605, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "vllm", "per_iter": 336.97950000000003, "b2b": 226.51249999999996, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "rs_push", "per_iter": 455.36449999999996, "b2b": 218.11667999999997, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "a2a_slots", "per_iter": 294.7915, "b2b": 97.15313999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "a2a_strided", "per_iter": 238.3335, "b2b": 95.80104000000001, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "gemm_rs", "per_iter": 116.92699999999999, "b2b": 28.051040000000004, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "gemm_a2a", "per_iter": 113.51599999999999, "b2b": 26.2354, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "comm_slots", "per_iter": 194.297, "b2b": 73.96561999999999, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "comm_strided", "per_iter": 154.427, "b2b": 69.025, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "check": {"rs_push": 0.0036374640185385942, "a2a_slots": 0.0035322136245667934, "a2a_strided": 0.0035322136245667934, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "vllm", "per_iter": 405.13, "b2b": 299.66144, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "rs_push", "per_iter": 540.8340000000001, "b2b": 285.87814, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "a2a_slots", "per_iter": 299.974, "b2b": 120.1823, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "a2a_strided", "per_iter": 251.17149999999998, "b2b": 122.25311999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "gemm_rs", "per_iter": 123.255, "b2b": 36.5, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "gemm_a2a", "per_iter": 116.35399999999998, "b2b": 33.6875, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "comm_slots", "per_iter": 192.1875, "b2b": 85.19376, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "comm_strided", "per_iter": 174.766, "b2b": 87.65415999999999, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}

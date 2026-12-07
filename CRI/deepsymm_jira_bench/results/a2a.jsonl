@@ -1,0 +1,96 @@
+{"M": 2048, "check": {"rs_push": 0.0036406395956873894, "a2a_slots": 0.003529471345245838, "a2a_strided": 0.003529471345245838, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "vllm", "per_iter": 287.24, "b2b": 177.18854, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "rs_push", "per_iter": 394.427, "b2b": 153.71457999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "a2a_slots", "per_iter": 295.46849999999995, "b2b": 97.1875, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "a2a_strided", "per_iter": 239.47899999999998, "b2b": 88.18539999999999, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "gemm_rs", "per_iter": 116.04149999999998, "b2b": 22.02292, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "gemm_a2a", "per_iter": 112.0835, "b2b": 18.7646, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "comm_slots", "per_iter": 191.38, "b2b": 74.44688, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "comm_strided", "per_iter": 153.07299999999998, "b2b": 68.37292, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "check": {"rs_push": 0.0036377853248268366, "a2a_slots": 0.003529611974954605, "a2a_strided": 0.003529611974954605, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "vllm", "per_iter": 336.97950000000003, "b2b": 226.51249999999996, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "rs_push", "per_iter": 455.36449999999996, "b2b": 218.11667999999997, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "a2a_slots", "per_iter": 294.7915, "b2b": 97.15313999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "a2a_strided", "per_iter": 238.3335, "b2b": 95.80104000000001, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "gemm_rs", "per_iter": 116.92699999999999, "b2b": 28.051040000000004, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "gemm_a2a", "per_iter": 113.51599999999999, "b2b": 26.2354, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "comm_slots", "per_iter": 194.297, "b2b": 73.96561999999999, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "comm_strided", "per_iter": 154.427, "b2b": 69.025, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "check": {"rs_push": 0.0036374640185385942, "a2a_slots": 0.0035322136245667934, "a2a_strided": 0.0035322136245667934, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "vllm", "per_iter": 405.13, "b2b": 299.66144, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "rs_push", "per_iter": 540.8340000000001, "b2b": 285.87814, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "a2a_slots", "per_iter": 299.974, "b2b": 120.1823, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "a2a_strided", "per_iter": 251.17149999999998, "b2b": 122.25311999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "gemm_rs", "per_iter": 123.255, "b2b": 36.5, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "gemm_a2a", "per_iter": 116.35399999999998, "b2b": 33.6875, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "comm_slots", "per_iter": 192.1875, "b2b": 85.19376, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "comm_strided", "per_iter": 174.766, "b2b": 87.65415999999999, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "rs_push", "device": 155.5365, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "a2a_slots", "device": 74.0573, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "a2a_strided", "device": 75.6563, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "gemm_rs", "device": 22.9427, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "gemm_a2a", "device": 19.593799999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "comm_slots", "device": 55.9011, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "comm_strided", "device": 57.359300000000005, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "rs_push", "device": 219.97390000000001, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "a2a_slots", "device": 98.9896, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "a2a_strided", "device": 101.40099999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "gemm_rs", "device": 29.026, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "gemm_a2a", "device": 27.1719, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "comm_slots", "device": 73.3021, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "comm_strided", "device": 75.73440000000001, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "rs_push", "device": 287.8437, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "a2a_slots", "device": 122.64590000000001, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "a2a_strided", "device": 127.5104, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "gemm_rs", "device": 38.078199999999995, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "gemm_a2a", "device": 34.869800000000005, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "comm_slots", "device": 87.9323, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "comm_strided", "device": 93.77599999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "check": {"rs_push": 0.0, "a2a_slots": 0.0028621330857276917, "a2a_strided": 0.0028621330857276917, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "vllm", "per_iter": 219.99949999999998, "b2b": 139.19165999999998, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "rs_push", "per_iter": 415.1039999999999, "b2b": 118.9125, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "a2a_slots", "per_iter": 258.35999999999996, "b2b": 88.80834, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "a2a_strided", "per_iter": 200.911, "b2b": 88.93333999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "gemm_rs", "per_iter": 106.45849999999999, "b2b": 34.175, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "gemm_a2a", "per_iter": 104.74, "b2b": 33.496880000000004, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "comm_slots", "per_iter": 154.16649999999998, "b2b": 55.141679999999994, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "comm_strided", "per_iter": 113.8025, "b2b": 55.64999999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "check": {"rs_push": 0.0, "a2a_slots": 0.002861140063032508, "a2a_strided": 0.002861140063032508, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "vllm", "per_iter": 261.51, "b2b": 180.4698, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "rs_push", "per_iter": 410.10450000000003, "b2b": 153.24167999999997, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "a2a_slots", "per_iter": 260.312, "b2b": 127.52813999999998, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "a2a_strided", "per_iter": 203.7755, "b2b": 128.82604, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "gemm_rs", "per_iter": 107.005, "b2b": 49.44999999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "gemm_a2a", "per_iter": 104.9215, "b2b": 49.28126, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "comm_slots", "per_iter": 151.79649999999998, "b2b": 75.87396, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 3072, "path": "comm_strided", "per_iter": 130.9635, "b2b": 79.13436, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "check": {"rs_push": 0.0, "a2a_slots": 0.0028609123546630144, "a2a_strided": 0.0028609123546630144, "slots_vs_strided_maxdiff": 0.0}, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "vllm", "per_iter": 300.573, "b2b": 239.35834, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "rs_push", "per_iter": 418.177, "b2b": 201.47292000000002, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "a2a_slots", "per_iter": 259.84399999999994, "b2b": 167.9052, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "a2a_strided", "per_iter": 236.66649999999998, "b2b": 195.02292, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "gemm_rs", "per_iter": 110.416, "b2b": 64.87604, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "gemm_a2a", "per_iter": 110.417, "b2b": 63.44165999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "comm_slots", "per_iter": 150.59949999999998, "b2b": 95.43542000000001, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 4096, "path": "comm_strided", "per_iter": 163.307, "b2b": 102.1323, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "eager"}
+{"M": 2048, "path": "rs_push", "device": 111.4635, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "a2a_slots", "device": 94.8073, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "a2a_strided", "device": 96.16669999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "gemm_rs", "device": 35.1302, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "gemm_a2a", "device": 34.20309999999999, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "comm_slots", "device": 60.890699999999995, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "comm_strided", "device": 62.8177, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "rs_push", "device": 157.1563, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "a2a_slots", "device": 134.0781, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "a2a_strided", "device": 136.6041, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "gemm_rs", "device": 50.4895, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "gemm_a2a", "device": 50.416700000000006, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "comm_slots", "device": 81.8542, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "comm_strided", "device": 86.7135, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "rs_push", "device": 205.5781, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "a2a_slots", "device": 173.32289999999998, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "a2a_strided", "device": 182.4844, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "gemm_rs", "device": 65.92190000000001, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "gemm_a2a", "device": 64.8021, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "comm_slots", "device": 101.5938, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "comm_strided", "device": 111.0521, "tag": "v1", "tp": 2, "N": 2048, "K": 4096, "mode": "graph"}

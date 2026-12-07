@@ -1,0 +1,38 @@
+[rank2]:W1207 02:07:46.578000 9679 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank2]:W1207 02:07:46.578000 9679 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank2]:W1207 02:07:46.578000 9679 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank0]:W1207 02:07:46.636000 9677 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank0]:W1207 02:07:46.637000 9677 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank0]:W1207 02:07:46.637000 9677 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1207 02:07:46.647000 9678 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank3]:W1207 02:07:46.647000 9680 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+[rank1]:W1207 02:07:46.648000 9678 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1207 02:07:46.648000 9680 torch/_library/opaque_object.py:294] register_opaque_type is deprecated, use register_custom_class instead
+[rank3]:W1207 02:07:46.648000 9680 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+[rank1]:W1207 02:07:46.648000 9678 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+2026:12:07-02:07:46: 9677 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:47: 9679 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:47: 9678 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:47: 9680 |CCL_WARN| could not get local_idx/count from environment variables, trying to get them from ATL
+2026:12:07-02:07:48: 9677:[0] |CCL_WARN| topology recognition shows PCIe connection between devices. If this is not correct, you can disable topology recognition, with CCL_TOPO_FABRIC_VERTEX_CONNECTION_CHECK=0. This will assume XeLinks across devices
+{"M": 2048, "path": "rs_push", "device": 155.5365, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "a2a_slots", "device": 74.0573, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "a2a_strided", "device": 75.6563, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "gemm_rs", "device": 22.9427, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "gemm_a2a", "device": 19.593799999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "comm_slots", "device": 55.9011, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 2048, "path": "comm_strided", "device": 57.359300000000005, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "rs_push", "device": 219.97390000000001, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "a2a_slots", "device": 98.9896, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "a2a_strided", "device": 101.40099999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "gemm_rs", "device": 29.026, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "gemm_a2a", "device": 27.1719, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "comm_slots", "device": 73.3021, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 3072, "path": "comm_strided", "device": 75.73440000000001, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "rs_push", "device": 287.8437, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "a2a_slots", "device": 122.64590000000001, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "a2a_strided", "device": 127.5104, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "gemm_rs", "device": 38.078199999999995, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "gemm_a2a", "device": 34.869800000000005, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "comm_slots", "device": 87.9323, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
+{"M": 4096, "path": "comm_strided", "device": 93.77599999999998, "tag": "v1", "tp": 4, "N": 2048, "K": 4096, "mode": "graph"}
