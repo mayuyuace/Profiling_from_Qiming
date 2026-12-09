@@ -1,0 +1,19 @@
+device=3 (Intel(R) Graphics [0x674c]) peak=1310 TFLOPS fp8
+
+layer          M     K     N cache    avg us   min us  TFLOPS    MFU  model us
+qkv_proj    1024  2048  5120 warm       35.9     35.3     598  45.6%       nan
+qkv_proj    1024  2048  5120 clean      36.8     35.9     583  44.5%       nan
+qkv_proj    2048  2048  5120 warm       53.1     50.1     809  61.8%       nan
+qkv_proj    2048  2048  5120 clean      50.8     50.0     846  64.6%       nan
+qkv_proj    4096  2048  5120 warm      110.5    107.6     777  59.3%     111.9
+qkv_proj    4096  2048  5120 clean     111.5    105.6     770  58.8%     111.9
+qkv_proj    8192  2048  5120 warm      207.0    189.2     830  63.3%       nan
+qkv_proj    8192  2048  5120 clean     224.0    203.3     767  58.5%       nan
+o_proj      1024  4096  2048 warm       22.8     22.1     753  57.5%       nan
+o_proj      1024  4096  2048 clean      25.1     24.3     684  52.2%       nan
+o_proj      2048  4096  2048 warm       35.8     34.4     960  73.3%       nan
+o_proj      2048  4096  2048 clean      37.7     35.8     910  69.5%       nan
+o_proj      4096  4096  2048 warm       72.7     69.3     945  72.1%      87.9
+o_proj      4096  4096  2048 clean      82.3     75.6     835  63.7%      87.9
+o_proj      8192  4096  2048 warm      148.9    131.6     923  70.5%       nan
+o_proj      8192  4096  2048 clean     166.4    139.2     826  63.1%       nan

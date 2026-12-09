@@ -1,0 +1,10 @@
+device=3 (Intel(R) Graphics [0x674c]) q [4096, 4096] bf16 -> fp8, 50.3 MB minimal traffic
+
+layout      cache        us    GB/s    MBU  bench/model
+model                 63.26     796  51.8%   (5280 calls)
+strided     warm      41.18    1222  79.6%        65.1%
+strided     clean     34.71    1450  94.4%        54.9%
+strided     chain     60.51     832  54.2%        95.7%
+contiguous  warm      39.56    1272  82.8%        62.5%
+contiguous  clean     33.53    1501  97.7%        53.0%
+contiguous  chain     61.69     816  53.1%        97.5%

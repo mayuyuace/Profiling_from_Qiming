@@ -1,0 +1,21 @@
+### remap --fresh-alloc
+== remap: us per call, mean over 48 calls (model = same step/layer calls)
+assign   cache     total    GB/s    MBU  bench/model  per kernel
+model             108.08                              ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.1 Memset=0.8 RemapHiddenStates=83.6 RowsPerExpertCount=1.9 ScaleRemap=17.3
+random   warm     108.25     723  47.1%       100.2%  ExpertCumsum=1.6 Fill=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=85.1 RowsPerExpertCount=1.9 ScaleRemap=16.4
+random   clean     80.74     970  63.1%        74.7%  ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=57.2 RowsPerExpertCount=2.0 ScaleRemap=16.5
+random   chain    107.89     725  47.2%        99.8%  ExpertCumsum=1.6 Fill=0.7 FinalizeRowMapping=2.1 Memset=0.7 RemapHiddenStates=83.8 RowsPerExpertCount=2.1 ScaleRemap=16.8
+### remap --gap-ms 2
+== remap: us per call, mean over 48 calls (model = same step/layer calls)
+assign   cache     total    GB/s    MBU  bench/model  per kernel
+model             108.08                              ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.1 Memset=0.8 RemapHiddenStates=83.6 RowsPerExpertCount=1.9 ScaleRemap=17.3
+random   warm     100.99     775  50.5%        93.4%  ExpertCumsum=1.5 Fill=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=77.9 RowsPerExpertCount=1.9 ScaleRemap=16.5
+random   clean     80.68     970  63.2%        74.6%  ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.1 Memset=0.7 RemapHiddenStates=57.2 RowsPerExpertCount=1.9 ScaleRemap=16.5
+random   chain    108.39     722  47.0%       100.3%  ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.2 Memset=0.7 RemapHiddenStates=84.2 RowsPerExpertCount=2.1 ScaleRemap=16.8
+### remap --hold-gib 130
+== remap: us per call, mean over 48 calls (model = same step/layer calls)
+assign   cache     total    GB/s    MBU  bench/model  per kernel
+model             108.08                              ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.1 Memset=0.8 RemapHiddenStates=83.6 RowsPerExpertCount=1.9 ScaleRemap=17.3
+random   warm     100.88     776  50.5%        93.3%  ExpertCumsum=1.5 Fill=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=77.7 RowsPerExpertCount=1.9 ScaleRemap=16.5
+random   clean     80.66     970  63.2%        74.6%  ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.1 Memset=0.7 RemapHiddenStates=57.1 RowsPerExpertCount=1.9 ScaleRemap=16.5
+random   chain    108.42     722  47.0%       100.3%  ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.1 Memset=0.7 RemapHiddenStates=84.3 RowsPerExpertCount=2.1 ScaleRemap=16.8

@@ -1,0 +1,41 @@
+device=3 (Intel(R) Graphics [0x674c]) m=4096 calls=48 (steps [1555]) parts=['remap', 'act', 'gather'] L2=32 MB gap_ms=0.0 fresh_alloc=False hold_gib=0.0
+
+== remap: us per call, mean over 48 calls (model = same step/layer calls)
+assign   cache     total    GB/s    MBU  bench/model  per kernel
+model             108.08                              ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.1 Memset=0.8 RemapHiddenStates=83.6 RowsPerExpertCount=1.9 ScaleRemap=17.3
+strided  warm      99.11     790  51.4%        91.7%  ExpertCumsum=1.5 Fill=0.5 FinalizeRowMapping=1.5 Memset=0.7 RemapHiddenStates=76.4 RowsPerExpertCount=2.0 ScaleRemap=16.5
+strided  clean     77.28    1013  65.9%        71.5%  ExpertCumsum=1.6 Fill=0.7 FinalizeRowMapping=1.6 Memset=0.7 RemapHiddenStates=54.1 RowsPerExpertCount=2.0 ScaleRemap=16.5
+strided  dirty     83.30     940  61.2%        77.1%  ExpertCumsum=1.6 Fill=0.5 FinalizeRowMapping=1.5 Memset=0.7 RemapHiddenStates=60.4 RowsPerExpertCount=2.0 ScaleRemap=16.5
+strided  norm     101.34     772  50.3%        93.8%  ExpertCumsum=1.6 Fill=0.5 FinalizeRowMapping=1.5 Memset=0.7 RemapHiddenStates=78.5 RowsPerExpertCount=2.0 ScaleRemap=16.5
+strided  chain    104.34     750  48.8%        96.5%  ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=1.7 Memset=0.7 RemapHiddenStates=80.6 RowsPerExpertCount=2.1 ScaleRemap=16.9
+random   warm     100.91     776  50.5%        93.4%  ExpertCumsum=1.5 Fill=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=77.8 RowsPerExpertCount=1.9 ScaleRemap=16.5
+random   clean     80.76     969  63.1%        74.7%  ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.1 Memset=0.7 RemapHiddenStates=57.2 RowsPerExpertCount=1.9 ScaleRemap=16.5
+random   dirty     87.46     895  58.3%        80.9%  ExpertCumsum=1.6 Fill=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=64.2 RowsPerExpertCount=1.9 ScaleRemap=16.4
+random   norm     105.83     740  48.2%        97.9%  ExpertCumsum=1.6 Fill=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=82.6 RowsPerExpertCount=1.9 ScaleRemap=16.5
+random   chain    108.28     723  47.1%       100.2%  ExpertCumsum=1.7 Fill=0.7 FinalizeRowMapping=2.2 Memset=0.7 RemapHiddenStates=84.0 RowsPerExpertCount=2.1 ScaleRemap=16.9
+
+== act: us per call, mean over 48 calls (model = same step/layer calls)
+assign   cache     total    GB/s    MBU  bench/model  per kernel
+model             159.23                              silu_and_mul_mxfp8_quant=159.2
+strided  warm     159.98     791  51.5%       100.5%  silu_and_mul_mxfp8_quant=160.0
+strided  clean    157.75     803  52.3%        99.1%  silu_and_mul_mxfp8_quant=157.7
+strided  dirty    163.05     777  50.6%       102.4%  silu_and_mul_mxfp8_quant=163.0
+strided  chain    162.70     778  50.7%       102.2%  silu_and_mul_mxfp8_quant=162.7
+random   warm     160.08     791  51.5%       100.5%  silu_and_mul_mxfp8_quant=160.1
+random   clean    157.68     803  52.3%        99.0%  silu_and_mul_mxfp8_quant=157.7
+random   dirty    163.02     777  50.6%       102.4%  silu_and_mul_mxfp8_quant=163.0
+random   chain    162.51     779  50.7%       102.1%  silu_and_mul_mxfp8_quant=162.5
+
+== gather: us per call, mean over 48 calls (model = same step/layer calls)
+assign   cache     total    GB/s    MBU  bench/model  per kernel
+model             126.98                              MoeGather=127.0
+strided  warm     129.30    1170  76.2%       101.8%  MoeGather=129.3
+strided  clean    125.72    1203  78.3%        99.0%  MoeGather=125.7
+strided  dirty    140.48    1077  70.1%       110.6%  MoeGather=140.5
+strided  chain    138.96    1088  70.9%       109.4%  MoeGather=139.0
+random   warm     129.60    1167  76.0%       102.1%  MoeGather=129.6
+random   clean    126.00    1200  78.2%        99.2%  MoeGather=126.0
+random   dirty    141.24    1071  69.7%       111.2%  MoeGather=141.2
+random   chain    139.08    1088  70.8%       109.5%  MoeGather=139.1
+
+per-call csv -> /mnt/disk2/qiming/Profiling_from_Qiming/CRI/Qwen3-30B-A3B/SKU1/moe_kernels/results/moe_kernels.csv

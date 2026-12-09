@@ -1,0 +1,29 @@
+# model call (mxfp8, wei ba)
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 4096x2048:2048x5120 min    116.2 us   739 TF | avg    119.8 us   717 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 4096x4096:4096x2048 min     75.8 us   906 TF | avg     81.8 us   841 TF
+# same, cold cache
+--mode=P --mode-modifier=M --engine=gpu --cold-cache=all --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 4096x2048:2048x5120 min    118.1 us   727 TF | avg    122.0 us   704 TF
+--mode=P --mode-modifier=M --engine=gpu --cold-cache=all --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 4096x4096:4096x2048 min     78.6 us   874 TF | avg     83.7 us   821 TF
+# no mx scales (plain fp8)
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab 4096x2048:2048x5120 min    114.9 us   748 TF | avg    119.1 us   721 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab 4096x4096:4096x2048 min     74.5 us   923 TF | avg     79.7 us   862 TF
+# weights N-contiguous (wtag=ab)
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ab --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 4096x2048:2048x5120 min    478.6 us   179 TF | avg    479.9 us   179 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ab --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 4096x4096:4096x2048 min    299.9 us   229 TF | avg    300.8 us   228 TF
+# bf16 reference
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=bf16:bf16:bf16 --stag=ab --wtag=ba --dtag=ab 4096x2048:2048x5120   min    176.7 us   486 TF | avg    188.3 us   456 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=bf16:bf16:bf16 --stag=ab --wtag=ba --dtag=ab 4096x4096:4096x2048   min    137.3 us   501 TF | avg    145.3 us   473 TF
+# M sweep (mxfp8, wei ba)
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 1024x2048:2048x5120 min     34.0 us   632 TF | avg     35.8 us   600 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 1024x4096:4096x2048 min     25.4 us   676 TF | avg     26.2 us   655 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 2048x2048:2048x5120 min     56.0 us   766 TF | avg     58.1 us   740 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 2048x4096:4096x2048 min     38.9 us   884 TF | avg     42.0 us   818 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 4096x2048:2048x5120 min    116.4 us   738 TF | avg    120.0 us   716 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 4096x4096:4096x2048 min     75.0 us   916 TF | avg     80.6 us   852 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 8192x2048:2048x5120 min    217.5 us   790 TF | avg    223.9 us   767 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 8192x4096:4096x2048 min    146.4 us   939 TF | avg    158.2 us   869 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 16384x2048:2048x5120 min    388.6 us   884 TF | avg    422.0 us   814 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 16384x4096:4096x2048 min    304.1 us   904 TF | avg    322.4 us   853 TF
+# large square-ish shapes (upper bound of jit:gemm fp8)
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 8192x4096:4096x8192 min    603.4 us   911 TF | avg    641.2 us   857 TF
+--mode=P --mode-modifier=M --engine=gpu --matmul --dt=f8_e4m3:f8_e4m3:bf16 --stag=ab --wtag=ba --dtag=ab --attr-scales=src:per_ocic:e8m0:1x32+wei:per_ocic:e8m0:32x1 16384x8192:8192x8192 min   2566.0 us   857 TF | avg   2630.7 us   836 TF

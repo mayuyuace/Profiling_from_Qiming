@@ -1,0 +1,4 @@
+device 0 (Intel(R) Graphics [0x674c]): bf16 4096^3 GEMM min/max 364 / 365 TFLOPS
+device 1 (Intel(R) Graphics [0x674c]): bf16 4096^3 GEMM min/max 364 / 367 TFLOPS
+device 2 (Intel(R) Graphics [0x674c]): bf16 4096^3 GEMM min/max 365 / 367 TFLOPS
+device 3 (Intel(R) Graphics [0x674c]): bf16 4096^3 GEMM min/max 367 / 369 TFLOPS
