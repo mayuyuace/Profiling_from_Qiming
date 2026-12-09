@@ -1,0 +1,21 @@
+device=3 (Intel(R) Graphics [0x674c]) tp=1 heads=32 kv_heads=4 m=4096 steps=110 peak=1310 TFLOPS fp8 / 1536 GB/s order=decode-first chain=True
+
+summary: 110 steps, us per layer (mean), TFLOPS/BW = mean FLOPs or bytes / mean time  [8s]
+kernel                 steps    GFLOP       MB       us  TFLOPS    GB/s    MFU    MBU
+fmha_decode(+splitK)     110     3.69    231.2    210.3    17.5    1099   1.3%  71.6%
+fmha_prefill             110   115.47     55.5    291.3   396.4     190  30.3%  12.4%
+other kernels (us/layer): qk_norm_rope=61.9, kv_write=16.6, q_fp8_quant=61.7, reduce_splitk=0.6
+
+decode kernel by number of decode rows:
+  nD   0-31  steps= 27  GB/s=   800  MBU= 52.1%
+  nD  32-63  steps= 28  GB/s=  1082  MBU= 70.4%
+  nD  64-95  steps= 28  GB/s=  1137  MBU= 74.0%
+  nD  96-+   steps= 27  GB/s=  1115  MBU= 72.6%
+
+vs in-model (110 identical steps, us/layer mean):
+  fmha_decode(+splitK)   bench=   210.3 model=   212.2 bench/model=  99.1%
+  fmha_prefill           bench=   291.3 model=   281.1 bench/model= 103.6%
+  kv_write               bench=    16.6 model=    16.7 bench/model=  99.4%
+  q_fp8_quant            bench=    61.7 model=    63.3 bench/model=  97.5%
+
+per-step csv -> results/order_chainorderdecodefirst.csv

@@ -53,6 +53,14 @@ VENV=/path/to/venv DEVICE=3 bash run.sh         # ~1 min
 Outputs go to `results/`. Useful flags of `attn_mfu_bench.py`: `--num-steps N`,
 `--peak-tflops/--peak-gbs` (for other SKUs), `--iters`.
 
+- `--chain`: before every layer, run `fused_qk_norm_rope` (in place on qkv), then use
+  `Attention.forward`'s order (q quant → kv_write → FMHA). The kernels then start from the
+  model's L2 state. With it, all four attention kernels match the model within 4%; without it,
+  the q quant is too fast (49 vs 63 µs). See `../dirty_l2_analysis.md`.
+- `--order decode-first|prefill-first`: the order of the two FMHA calls. The backend runs
+  decode-first. prefill-first makes decode ~10 µs slower, because the prefill's 33.5 MB output
+  writeback then lands on it (`results/order_*.log`).
+
 **The card must be idle.** An idle SKU1 card gives ~365–370 TFLOPS in `gemm_probe.py`. In our
 first run, device 0 was shared with other users' `vLLM-Omni::DiffusionWorker` processes. On that
 card every kernel was inflated (`ReduceSplitK` took 126 µs instead of 3 µs, `kv_write` took

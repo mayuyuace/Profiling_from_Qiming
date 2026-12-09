@@ -60,6 +60,8 @@ COMPONENTS = ("kv_write", "q_fp8_quant", "fmha_decode", "reduce_splitk", "fmha_p
 
 
 def classify(kernel: str) -> str:
+    if "qk_norm_rope" in kernel:
+        return "qk_norm_rope"
     if "reshape_and_cache" in kernel:
         return "kv_write"
     if "scaled_fp8_quant" in kernel:
@@ -181,6 +183,7 @@ class StepInputs:
         qkv = torch.randn(self.num_tokens, (heads + 2 * kv_heads) * HEAD_DIM, dtype=bf16,
                           device=dev, generator=gen)
         q_size, kv_size = heads * HEAD_DIM, kv_heads * HEAD_DIM
+        self.qkv = qkv
         self.q2d = qkv[:, :q_size]
         self.key = qkv[:, q_size: q_size + kv_size].view(-1, kv_heads, HEAD_DIM)
         self.value = qkv[:, q_size + kv_size:].view(-1, kv_heads, HEAD_DIM)
@@ -204,21 +207,42 @@ class StepInputs:
                                 seq_lens=self.seq_lens[nd:], block_table=self.block_table[nd:],
                                 n=len(reqs) - nd)
         self.scale = torch.ones(1, dtype=torch.float32, device=dev)
+        # for --chain: fused_qk_norm_rope operands
+        self.norm_w = torch.ones(HEAD_DIM, dtype=bf16, device=dev)
+        self.cos_sin = torch.randn((max_model_len, HEAD_DIM), dtype=bf16, device=dev, generator=gen)
+        self.positions = torch.tensor([p for c, n in reqs for p in range(c, c + n)],
+                                      dtype=torch.int64, device=dev)
 
 
-def run_layer(s: StepInputs, ops, xpu_ops, canon, fp8_dtype):
-    """One decoder layer's attention, XPU_ATTN backend order."""
+def run_layer(s: StepInputs, ops, xpu_ops, canon, fp8_dtype, order="decode-first", chain=False):
+    """One decoder layer's attention, XPU_ATTN backend order.
+
+    chain=False: kv_write -> q quant -> FMHA (the original bench order).
+    chain=True:  fused_qk_norm_rope (in place on qkv, like the model) -> q quant
+                 -> kv_write -> FMHA, i.e. Attention.forward's order, so the FMHA
+                 kernels start from the model's L2 state.
+    order: which FMHA call runs first (the backend runs decode-first)."""
     kv_cache = s.kv_caches[s.layer % len(s.kv_caches)]
     s.layer += 1
     key_cache, value_cache = kv_cache.transpose(1, 2).split(HEAD_DIM, dim=-1)
-    ops.reshape_and_cache_flash(s.key, s.value, key_cache, value_cache, s.slot_mapping,
-                                "fp8", s.scale, s.scale)
-    q2d, _ = ops.scaled_fp8_quant(s.q2d, s.scale, group_shape=(-1, -1))
+    if chain:
+        ops.fused_qk_norm_rope(s.qkv, s.heads, s.kv_heads, s.kv_heads, HEAD_DIM, 1e-6,
+                               s.norm_w, s.norm_w, s.cos_sin, True, s.positions)
+        q2d, _ = ops.scaled_fp8_quant(s.q2d, s.scale, group_shape=(-1, -1))
+        ops.reshape_and_cache_flash(s.key, s.value, key_cache, value_cache, s.slot_mapping,
+                                    "fp8", s.scale, s.scale)
+    else:
+        ops.reshape_and_cache_flash(s.key, s.value, key_cache, value_cache, s.slot_mapping,
+                                    "fp8", s.scale, s.scale)
+        q2d, _ = ops.scaled_fp8_quant(s.q2d, s.scale, group_shape=(-1, -1))
     query = q2d.view(-1, s.heads, HEAD_DIM)
     key_cache = canon(key_cache.view(fp8_dtype))
     value_cache = canon(value_cache.view(fp8_dtype))
     nd = s.num_decodes
-    for part, sl in ((s.decode, slice(0, nd)), (s.prefill, slice(nd, None))):
+    calls = ((s.decode, slice(0, nd)), (s.prefill, slice(nd, None)))
+    if order == "prefill-first":
+        calls = calls[::-1]
+    for part, sl in calls:
         if part is None:
             continue
         shape = (part["n"], s.kv_heads)
@@ -305,6 +329,11 @@ def main():
     p.add_argument("--per-step", action="store_true")
     p.add_argument("--csv-out", default=None)
     p.add_argument("--max-model-len", type=int, default=8192)
+    p.add_argument("--order", choices=("decode-first", "prefill-first"), default="decode-first",
+                   help="which FMHA call runs first (XPU_ATTN backend: decode-first)")
+    p.add_argument("--chain", action="store_true",
+                   help="run fused_qk_norm_rope before every layer and use Attention.forward's "
+                   "order (q quant -> kv_write -> FMHA), so the kernels see the model's L2 state")
     p.add_argument("--min-kv-gib", type=float, default=2.0)
     args = p.parse_args()
 
@@ -323,7 +352,8 @@ def main():
     gen = torch.Generator(device=dev).manual_seed(0)
     print(f"device={args.device} ({torch.xpu.get_device_name(args.device)}) tp={args.tp} "
           f"heads={heads} kv_heads={kv_heads} m={args.m} steps={len(steps)} "
-          f"peak={args.peak_tflops:.0f} TFLOPS fp8 / {args.peak_gbs:.0f} GB/s")
+          f"peak={args.peak_tflops:.0f} TFLOPS fp8 / {args.peak_gbs:.0f} GB/s "
+          f"order={args.order} chain={args.chain}")
     hdr = f"{'us':>8} {'TFLOPS':>7} {'GB/s':>7} {'MFU':>6} {'MBU':>6}"
     if args.per_step:
         print(f"\n{'step':>5} {'nD':>4} {'nP':>3} {'P_tok':>5} | decode(+splitK) {hdr} {'model':>7}"
@@ -335,7 +365,8 @@ def main():
         reqs = [(c, n) for c, n, _ in rreqs]
         s = StepInputs(reqs, heads, kv_heads, gen, dev, args.min_kv_gib * 2**30,
                        [tables[sid][rid] for *_, rid in rreqs], 0, args.max_model_len)
-        per = profile_step(lambda: run_layer(s, ops, xpu_ops, canon, current_platform.fp8_dtype()),
+        per = profile_step(lambda: run_layer(s, ops, xpu_ops, canon, current_platform.fp8_dtype(),
+                                             args.order, args.chain),
                            args.warmup, args.iters)
         w = kernel_work(reqs, heads, kv_heads)
         t_dec = per.get("fmha_decode", 0.0) + per.get("reduce_splitk", 0.0)
@@ -371,7 +402,7 @@ def main():
         print(f"{name:22} {n:5d} {m['flops'] / 1e9:8.2f} {m['bytes'] / 1e6:8.1f} {fmt(m)}")
     print("other kernels (us/layer): " + ", ".join(
         f"{c}={statistics.fmean(r['per'].get(c, 0.0) for r in rows):.1f}"
-        for c in ("kv_write", "q_fp8_quant", "reduce_splitk")))
+        for c in ("qk_norm_rope", "kv_write", "q_fp8_quant", "reduce_splitk")))
 
     buckets = defaultdict(list)
     for r in rows:
