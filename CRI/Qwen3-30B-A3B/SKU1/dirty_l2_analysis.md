@@ -1,4 +1,73 @@
-# Dirty L2 on SKU1: can the two cases be fixed? (analysis, not yet prototyped)
+# Dirty L2 on SKU1: can the two cases be fixed?
+
+**Status (2026-12-10), details in [`fusions/`](fusions/README.md):**
+- **Case 1 (q quant into qk_norm_rope): done.** `fused_qk_norm_rope(..., q_out, q_scale)` in
+  vllm-xpu-kernels is used by vllm-xpu's Qwen3-MoE: ~62 µs/layer, TTFT −3.3%, as estimated below.
+- **Case 2 (post layernorm → remap): no gain found.**
+  - Option A is blocked: the router GEMM would need an mxfp8 input, there is no kernel for it, and
+    the checkpoint keeps the gate in bf16. (Main #715 adds a router GEMV for small M, not for m=4096.)
+  - Option C as one kernel (joint_matrix, cute) is correct but takes 75 µs vs 72 µs for the current
+    three kernels.
+  - Option C split into two kernels ([`fusions/post_norm_split/`](fusions/post_norm_split/README.md)):
+    a norm + mxfp8 kernel that writes `inv_rms` instead of the bf16 norm, and a cute router GEMM that
+    rebuilds the norm in its A prologue. It is bit-exact; logits differ from oneDNN only by
+    accumulation-order ties, and the top-8 set is unchanged. The chain saves the 16.8 MB norm
+    writeback (downstream −15.7 µs), but both kernels are slower than the ones they replace, so the
+    net is ≈ 0 (338.8 → 337.7 µs). Parked.
+  - Main #718 (RemapByteRowBlocks, uncached stores) moves the remap's own writeback out of L2. That
+    is the right choice in the model, but it is no saving, and the kernel is at the uncached-store
+    ceiling (section below).
+- Verified: dead dirty lines are written back (no discard). Rewriting a line while it is in L2
+  costs one writeback (`fusions/post_norm_mxfp8/l2_writeback.py`).
+- Hiding the writeback in a compute-bound kernel does not work at m=4096 without GEMM changes. After
+  the post norm the whole MoE segment is bandwidth bound: grouped GEMM 1 and 2 read ~400 / 200 MB
+  of weights at ~1.26 TB/s. The compute-bound kernels (qkv_proj, FMHA prefill, o_proj) all run
+  before the norm.
+
+The analysis below is the original one (before prototyping).
+
+## RemapByteRowBlocks (#718, on main): looks slower in isolation, is at its ceiling (2026-12-10)
+
+Main #718 replaces the fp8 RemapHiddenStates copy (no expert map, padded MX scales, rows ≥ 1024 B,
+top-k ≥ 8) with `RemapByteRowBlocks`, which stores past the device caches. Qwen3-30B-A3B, m=4096,
+8 layers of step 1555, µs (`moe_kernels/scale_remap_opt/patch/bench_patched_op.py`, one run):
+
+| | clean L2 | after post norm (model state) |
+|---|---|---|
+| old copy (RemapHiddenStates) | 57.5 | 82.5 |
+| RemapByteRowBlocks | 73.8 | 80.4 |
+
+- Its stores do not allocate in L2, so they barely evict the post norm's dirty lines: only +6.6 µs
+  after the norm (≈ 8.6 MB at 1.3 TB/s, about its own cached reads), against +25 µs for the old copy.
+  The remaining ~24 MB of dirty lines stay in L2 for the next cached kernel (GEMM1). They are moved,
+  not removed.
+- Clean L2: 75 MB in 73.8 µs ≈ 1.0 TB/s, against ~1.3 TB/s for a plain copy (~58 µs). This looked
+  like the kernel's own inefficiency; the probes below show it is the uncached-store path's ceiling.
+- **To do:** find why the streaming copy stays at ~1.0 TB/s (loads in flight per sub-group, the
+  1 load → 8 streaming stores fan-out, occupancy / work-group count, the store message form), and
+  whether it can reach ~1.3 TB/s without giving up the cache bypass. Kernel:
+  `csrc/moe/remap_row_blocks.cpp`.
+- **Result (`moe_kernels/remap_row_blocks_opt/`, 8 layers, µs):** the kernel is already at the
+  ceiling of uncached stores, so there is nothing worth taking at kernel level.
+
+  | | clean | warm | norm (model) |
+  |---|---|---|---|
+  | repo RemapByteRowBlocks (uncached stores) | 73.9 | 65.4 | 80.2 |
+  | stores only, no load, uncached (ceiling) | 64.2 | 63.5 | 64.0 |
+  | same kernel with cached stores | 56.2 | 84.5 | 81.5 |
+  | torch fill 67 MB, cached | 38.7 | 53.1 | 53.2 |
+
+  - Uncached stores top out at ~1.05–1.19 TB/s, against ~1.26 TB/s for sustained cached writes
+    (fill, warm). In the warm state the kernel is within 3% of that ceiling (65.4 vs 63.5).
+  - The clean-L2 "57.5 vs 73.8" was misleading. Cached stores look fast with a clean L2 only
+    because ~32 MB of their writeback is left for the next kernel. Back to back (warm) they are
+    slower (84.5), and after the post norm they are equal (81.5 vs 80.2) while still leaving their
+    own dirty lines behind. So uncached stores are the right choice in the model.
+  - What #718's kernel adds on top of the store-only ceiling is its 8.4 MB of reads: +10 µs clean,
+    +16 µs after the norm, where its cached loads also evict some of the norm's dirty lines.
+    Neither can be removed by the copy kernel.
+  - More tokens per work-group (2 / 4 / 8) is slower. `.st` store controls do not compile (IGC
+    internal error); `.uc.uc.wb` is the same as `.uc.uc.uc`.
 
 Two kernels are much slower in the model than in isolation, because the kernel before them leaves
 the 32 MB L2 full of dirty lines (`moe_kernels/README.md`, `q_fp8_quant/README.md`):

@@ -1,0 +1,15 @@
+device 0 Intel(R) Graphics [0x674f], 48 calls
+
+var cache        us    GB/s  vs v0 exact  description
+  0 clean     72.18    1082   1.00 yes    copy + repo ScaleRemap
+  1 clean     63.24    1236   0.88 yes    copy + quad ScaleRemap (v4)
+  2 clean     62.29    1254   0.86 yes    fused copy + quad scales (32 cols)
+  3 clean     62.21    1256   0.86 yes    fused copy + quad scales (16 cols)
+  0 norm      97.45     802   1.00 yes    copy + repo ScaleRemap
+  1 norm      88.28     885   0.91 yes    copy + quad ScaleRemap (v4)
+  2 norm      87.93     889   0.90 yes    fused copy + quad scales (32 cols)
+  3 norm      88.11     887   0.90 yes    fused copy + quad scales (16 cols)
+  0 warm      99.99     781   1.00 yes    copy + repo ScaleRemap
+  1 warm      90.91     859   0.91 yes    copy + quad ScaleRemap (v4)
+  2 warm      91.47     854   0.91 yes    fused copy + quad scales (32 cols)
+  3 warm      91.38     855   0.91 yes    fused copy + quad scales (16 cols)

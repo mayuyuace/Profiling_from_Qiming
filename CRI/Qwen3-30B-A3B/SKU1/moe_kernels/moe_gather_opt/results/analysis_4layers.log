@@ -1,0 +1,84 @@
+device 1 Intel(R) Graphics [0x674f]: swizzle rows=33 channels=20 is_cri=1; 4 layers, assign=random
+  layer 0 done
+  layer 1 done
+  layer 2 done
+  layer 3 done
+
+us per call, mean over 4 layers; GB/s and MBU use 151 MB (gather bytes)
+config                                                        clean   GB/s   MBU    chain   GB/s   MBU
+installed op                                                  134.7   1123   73%    132.9   1138   74%
+v0 repo launcher                                              134.7   1123   73%    133.3   1134   74%
+v1 = launcher pick (rg 320, 64B, sparse, swz auto)            134.9   1121   73%    133.3   1135   74%
+v2 ordered (p2u order)                                        193.2    783   51%    183.5    824   54%
+rg wg=  64 64B sparse swz                                     130.9   1156   75%    139.1   1087   71%
+rg wg= 128 64B sparse swz                                     131.0   1155   75%    137.4   1101   72%
+rg wg= 192 64B sparse swz                                     130.4   1160   76%    135.7   1115   73%
+rg wg= 256 64B sparse swz                                     133.2   1136   74%    133.3   1135   74%
+rg wg= 320 64B sparse swz                                     135.4   1117   73%    133.4   1134   74%
+rg wg= 512 64B sparse swz                                     149.6   1011   66%    144.9   1044   68%
+rg wg=1024 64B sparse swz                                     540.7    280   18%    526.2    287   19%
+lanes= 64 16B sparse=1 swz=auto                               142.6   1061   69%    140.1   1080   70%
+lanes= 64 32B sparse=1 swz=auto                               139.6   1083   71%    148.2   1020   66%
+lanes= 64 64B sparse=1 swz=auto                               132.8   1139   74%    136.1   1111   72%
+lanes=128 16B sparse=1 swz=auto                               146.2   1035   67%    142.6   1061   69%
+lanes=128 32B sparse=1 swz=auto                               130.5   1159   75%    137.9   1097   71%
+lanes=128 64B sparse=1 swz=auto                               132.0   1146   75%    133.5   1133   74%
+lanes=256 16B sparse=1 swz=auto                               146.0   1036   67%    142.1   1065   69%
+lanes=256 32B sparse=1 swz=auto                               128.3   1179   77%    133.5   1133   74%
+lanes=256 64B sparse=1 swz=auto                               133.4   1134   74%    132.9   1138   74%
+rg320 64B sparse=1 swz=auto                                   135.0   1120   73%    134.1   1128   73%
+lanes= 64 16B sparse=0 swz=auto                               142.1   1064   69%    141.0   1072   70%
+lanes= 64 32B sparse=0 swz=auto                               139.3   1086   71%    147.9   1023   67%
+lanes= 64 64B sparse=0 swz=auto                               131.7   1148   75%    135.8   1114   73%
+lanes=128 16B sparse=0 swz=auto                               144.1   1050   68%    141.6   1068   70%
+lanes=128 32B sparse=0 swz=auto                               127.5   1186   77%    137.2   1103   72%
+lanes=128 64B sparse=0 swz=auto                               131.9   1147   75%    134.2   1127   73%
+lanes=256 16B sparse=0 swz=auto                               145.2   1042   68%    141.5   1069   70%
+lanes=256 32B sparse=0 swz=auto                               127.2   1189   77%    134.3   1126   73%
+lanes=256 64B sparse=0 swz=auto                               133.0   1137   74%    133.7   1131   74%
+rg320 64B sparse=0 swz=auto                                   134.6   1123   73%    132.8   1139   74%
+lanes= 64 16B sparse=1 swz=off                                141.9   1066   69%    139.5   1084   71%
+lanes= 64 32B sparse=1 swz=off                                134.5   1125   73%    143.8   1052   68%
+lanes= 64 64B sparse=1 swz=off                                129.7   1167   76%    131.7   1149   75%
+lanes=128 16B sparse=1 swz=off                                144.5   1047   68%    141.4   1070   70%
+lanes=128 32B sparse=1 swz=off                                123.8   1222   80%    126.8   1193   78%
+lanes=128 64B sparse=1 swz=off                                129.7   1166   76%    129.3   1170   76%
+lanes=256 16B sparse=1 swz=off                                146.6   1032   67%    141.8   1067   69%
+lanes=256 32B sparse=1 swz=off                                123.1   1229   80%    123.5   1225   80%
+lanes=256 64B sparse=1 swz=off                                131.0   1155   75%    130.0   1164   76%
+rg320 64B sparse=1 swz=off                                    134.6   1123   73%    131.2   1153   75%
+lanes= 64 16B sparse=0 swz=off                                142.4   1062   69%    139.6   1084   71%
+lanes= 64 32B sparse=0 swz=off                                135.6   1116   73%    145.5   1040   68%
+lanes= 64 64B sparse=0 swz=off                                130.2   1162   76%    131.6   1150   75%
+lanes=128 16B sparse=0 swz=off                                144.0   1050   68%    140.6   1076   70%
+lanes=128 32B sparse=0 swz=off                                123.8   1222   80%    127.4   1187   77%
+lanes=128 64B sparse=0 swz=off                                129.1   1172   76%    129.3   1170   76%
+lanes=256 16B sparse=0 swz=off                                145.5   1039   68%    141.4   1070   70%
+lanes=256 32B sparse=0 swz=off                                123.1   1229   80%    124.5   1215   79%
+lanes=256 64B sparse=0 swz=off                                130.4   1160   76%    130.2   1162   76%
+rg320 64B sparse=0 swz=off                                    132.8   1139   74%    130.5   1159   75%
+iso full      lanes=64 64B wg=64                              130.4   1160   75%    141.2   1071   70%
+iso read-only lanes=64 64B wg=64                              117.6   1286   84%    129.2   1171   76%
+iso write-onlylanes=64 64B wg=64                               26.2   5775  376%     16.8   9022  587%
+iso full CONTIG src lanes=64 64B wg=64                        123.7   1222   80%    128.7   1175   77%
+iso rd-only CONTIG lanes=64 64B wg=64                         101.1   1496   97%    106.2   1425   93%
+iso full      lanes=64 64B wg=256                             129.2   1171   76%    138.5   1092   71%
+iso read-only lanes=64 64B wg=256                             115.8   1306   85%    128.1   1180   77%
+iso write-onlylanes=64 64B wg=256                              26.5   5708  372%     17.5   8659  564%
+iso full CONTIG src lanes=64 64B wg=256                       124.3   1217   79%    126.5   1196   78%
+iso rd-only CONTIG lanes=64 64B wg=256                         98.2   1540  100%    105.2   1438   94%
+iso full      lanes=128 32B wg=256                            131.2   1153   75%    138.1   1096   71%
+iso read-only lanes=128 32B wg=256                            110.4   1370   89%    120.6   1255   82%
+iso write-onlylanes=128 32B wg=256                             26.6   5679  370%     18.6   8145  530%
+iso full CONTIG src lanes=128 32B wg=256                      118.1   1281   83%    119.4   1267   82%
+iso rd-only CONTIG lanes=128 32B wg=256                        98.3   1539  100%    100.3   1508   98%
+iso full      lanes=256 16B wg=256                            125.4   1206   79%    130.9   1155   75%
+iso read-only lanes=256 16B wg=256                            101.6   1489   97%    112.0   1350   88%
+iso write-onlylanes=256 16B wg=256                             32.3   4677  304%     23.0   6564  427%
+iso full CONTIG src lanes=256 16B wg=256                      113.0   1339   87%    111.2   1360   89%
+iso rd-only CONTIG lanes=256 16B wg=256                        97.1   1558  101%     98.8   1531  100%
+repo pick, CONTIG src (identity u2p)                          133.5   1133   74%    128.5   1177   77%
+repo pick, swz off, CONTIG src                                130.6   1158   75%    127.8   1183   77%
+torch sum(view[m,8,h]) contiguous                             286.9    527   34%    282.7    535   35%
+torch copy 75.5 MB (151 MB moved)                             120.1   1259   82%    115.3   1312   85%
+torch fill 16.8 MB (write)                                     25.1   6020  392%     15.5   9770  636%

@@ -1,0 +1,25 @@
++ icpx -fsycl -fsycl-targets=intel_gpu_cri -O3 -DNDEBUG -fPIC -shared -std=c++20 -Wno-unused-command-line-argument -Wno-sycl-target -DVLLM_XPU_ENABLE_XE3=1 -D_GLIBCXX_USE_CXX11_ABI=1 -include /mnt/cached_oses/qiming/vllm-xpu-kernels/csrc/sycl_first.h -I /mnt/cached_oses/qiming/vllm-xpu-kernels -I /mnt/cached_oses/qiming/vllm-xpu-kernels/csrc -I /mnt/cached_oses/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/torch/include -I /mnt/cached_oses/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/torch/include/torch/csrc/api/include /mnt/cached_oses/qiming/Profiling_from_Qiming/CRI/Qwen3-30B-A3B/SKU1/moe_kernels/moe_gather_opt/gather_probe.cpp -o /mnt/cached_oses/qiming/Profiling_from_Qiming/CRI/Qwen3-30B-A3B/SKU1/moe_kernels/moe_gather_opt/libgather_probe.so -L /mnt/cached_oses/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/torch/lib -ltorch -ltorch_cpu -ltorch_xpu -lc10 -lc10_xpu -lze_loader -Wl,-rpath,/mnt/cached_oses/qiming/uv_envs/qiming_2969/lib/python3.12/site-packages/torch/lib -Xspirv-translator -spirv-ext=+SPV_INTEL_split_barrier,+SPV_INTEL_2d_block_io,+SPV_INTEL_subgroup_matrix_multiply_accumulate
+Compilation from IR - skipping loading of FCL
+
+[cri] warning: in kernel 'void __sycl_kernel_vllm::moe::MoeGather<sycl::_V1::detail::half_impl::half, 16, 16, 2, 64, true, true, false>(sycl::_V1::detail::half_impl::half*, sycl::_V1::detail::half_impl::half const*, float const*, int const*, int, int, int, int, __sycl_kernel_vllm::moe::TokenSwizzle, __sycl_kernel_vllm::moe::SplitInfo<true>)': compiled SIMD32 allocated 256 regs and spilled around 13
+
+[cri] warning: in kernel 'void __sycl_kernel_vllm::moe::MoeGather<sycl::_V1::detail::half_impl::half, 16, 16, 2, 64, true, false, false>(sycl::_V1::detail::half_impl::half*, sycl::_V1::detail::half_impl::half const*, float const*, int const*, int, int, int, int, __sycl_kernel_vllm::moe::TokenSwizzle, __sycl_kernel_vllm::moe::SplitInfo<false>)': compiled SIMD32 allocated 256 regs and spilled around 12
+
+Build succeeded.
+Compilation from IR - skipping loading of FCL
+Build succeeded.
+Compilation from IR - skipping loading of FCL
+
+[cri] warning: in kernel 'void __sycl_kernel_vllm::moe::MoeGather<sycl::_V1::ext::oneapi::bfloat16, 16, 16, 2, 64, true, false, true>(sycl::_V1::ext::oneapi::bfloat16*, sycl::_V1::ext::oneapi::bfloat16 const*, float const*, int const*, int, int, int, int, __sycl_kernel_vllm::moe::TokenSwizzle, __sycl_kernel_vllm::moe::SplitInfo<false>)': compiled SIMD32 allocated 256 regs and spilled around 12
+
+[cri] warning: in kernel 'void __sycl_kernel_vllm::moe::MoeGather<sycl::_V1::ext::oneapi::bfloat16, 16, 16, 2, 64, true, true, false>(sycl::_V1::ext::oneapi::bfloat16*, sycl::_V1::ext::oneapi::bfloat16 const*, float const*, int const*, int, int, int, int, __sycl_kernel_vllm::moe::TokenSwizzle, __sycl_kernel_vllm::moe::SplitInfo<true>)': compiled SIMD32 allocated 256 regs and spilled around 14
+
+[cri] warning: in kernel 'void __sycl_kernel_gather_probe::DenseGatherPipe<16, 128>(sycl::_V1::ext::oneapi::bfloat16*, sycl::_V1::ext::oneapi::bfloat16 const*, float const*, int const*, int, int)': [RetryManager] Start recompilation of the kernel
+
+[cri] warning: in kernel 'void __sycl_kernel_gather_probe::DenseGatherPipe<16, 128>(sycl::_V1::ext::oneapi::bfloat16*, sycl::_V1::ext::oneapi::bfloat16 const*, float const*, int const*, int, int)': compiled SIMD32 allocated 256 regs and spilled around 64
+
+[cri] warning: in kernel 'void __sycl_kernel_gather_probe::IsoGather<16, 4, 16, 1>(sycl::_V1::ext::oneapi::bfloat16*, sycl::_V1::ext::oneapi::bfloat16 const*, float const*, int const*, int, int)': compiled SIMD32 allocated 256 regs and spilled around 134
+
+Build succeeded.
+Compilation from IR - skipping loading of FCL
+Build succeeded.

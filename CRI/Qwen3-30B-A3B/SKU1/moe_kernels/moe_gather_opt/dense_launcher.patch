@@ -1,0 +1,38 @@
+--- a/csrc/moe/moe_gather.cpp	2026-12-10 08:48:38.349861334 +0000
++++ b/csrc/moe/moe_gather.cpp	2026-12-10 08:48:38.363538439 +0000
+@@ -861,6 +861,7 @@
+   int tuned_bytes = kMinRowBytesPerItem;
+   int tuned_lanes = kWorkGroupSize;
+   bool tuned_sparse = false;
++  bool dense_unswizzled = false;
+ 
+   if (num_tokens < kSaturationTokens) {
+     // Too few rows to fill the device: each row owns a work-group and the only
+@@ -920,6 +921,13 @@
+       } else if (num_experts < kDenseExpertsMin) {
+         tuned_bytes = 2 * kMinRowBytesPerItem;
+         tuned_lanes = kMinLanesPerRow;
++      } else if (row_bytes <= kWideBlockRowBytes) {
++        // Dense routing, rows up to 4 KiB: 32 B per item over a 256 wide
++        // group keeps one source row's load in flight per item, which is
++        // what DRAM sustains best across eight scattered rows; the token
++        // swizzle only spreads EP-sparse rows and costs here.
++        tuned_bytes = 2 * kMinRowBytesPerItem;
++        dense_unswizzled = true;
+       } else {
+         tuned_bytes = kMaxRowBytesPerItem;
+         tuned_lanes = kRowGroupLanes;
+@@ -1016,8 +1024,11 @@
+ #undef LAUNCH_ORDERED
+   }
+ 
+-  const TokenSwizzle swizzle = direct_gather_swizzle(
+-      queue, num_tokens, static_cast<size_t>(hidden_size) * sizeof(T));
++  const TokenSwizzle swizzle =
++      dense_unswizzled
++          ? TokenSwizzle{0}
++          : direct_gather_swizzle(
++                queue, num_tokens, static_cast<size_t>(hidden_size) * sizeof(T));
+ 
+   // Under expert parallelism a rank gathers every token of the batch and most
+   // of them have no expert on it, so most output rows are zeros. Stored

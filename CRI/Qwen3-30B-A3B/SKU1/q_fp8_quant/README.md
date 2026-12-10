@@ -30,7 +30,9 @@ The minimal traffic is 33.6 MB read + 16.8 MB written = 50.3 MB.
 - This is the same effect as remap after the post layernorm (`../moe_kernels/README.md`). The
   cost belongs to the producer (`qk_norm_rope`, which looks fast in the model: 59.6 µs ≈ 1.27 TB/s).
 - **There is no kernel-level gain to get here.** The fix is fusion: quantize q inside
-  `fused_qk_norm_rope`, which would also save the second pass over q.
+  `fused_qk_norm_rope`, which would also save the second pass over q. **Done**:
+  `fused_qk_norm_rope(..., q_out, q_scale)` removes this kernel, ~62 µs/layer
+  ([`../fusions/`](../fusions/README.md)).
 
 ## Reproduce
 

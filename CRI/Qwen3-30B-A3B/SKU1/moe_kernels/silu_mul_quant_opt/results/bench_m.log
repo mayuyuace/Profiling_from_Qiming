@@ -1,0 +1,26 @@
+device 0 Intel(R) Graphics [0x674f]
+    m   rows routing cache   old us   new us new/old  exact
+    1      8 random  clean     3.59     3.18    0.89  yes
+    1      8 random  warm      3.02     2.30    0.76  yes
+    4     32 random  clean     3.58     4.52    1.26  yes
+    4     32 random  warm      2.99     3.35    1.12  yes
+   16    128 random  clean     3.64     7.12    1.95  yes
+   16    128 random  warm      3.07     5.43    1.77  yes
+   64    512 random  clean     4.49     7.96    1.77  yes
+   64    512 random  warm      3.56     5.79    1.63  yes
+  128   1024 real    clean     8.19     9.13    1.11  yes
+  128   1024 real    warm      6.46     6.15    0.95  yes
+  256   2048 random  clean    12.12    10.28    0.85  yes
+  256   2048 random  warm     10.01     7.02    0.70  yes
+  512   4096 random  clean    21.71    17.07    0.79  yes
+  512   4096 random  warm     18.82    13.53    0.72  yes
+ 1023   8184 random  clean    43.59    31.13    0.71  yes
+ 1023   8184 random  warm     35.95    25.13    0.70  yes
+ 1066   8528 real    clean    46.65    31.48    0.67  yes
+ 1066   8528 real    warm     37.68    26.40    0.70  yes
+ 2048  16384 random  clean    85.64    55.32    0.65  yes
+ 2048  16384 random  warm     83.87    57.22    0.68  yes
+ 3500  28000 real    clean   138.23    88.94    0.64  yes
+ 3500  28000 real    warm    140.82    92.96    0.66  yes
+ 4096  32768 real    clean   159.09   103.56    0.65  yes
+ 4096  32768 real    warm    161.60   107.76    0.67  yes

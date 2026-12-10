@@ -12,6 +12,21 @@ the **real per-layer routing** of the profiled run and compares every call with 
 
 Shapes: m=4096 tokens, top-8 → 32768 routed rows, hidden 2048, inter 768, 128 experts, mxfp8.
 
+## Current state (2026-12-10)
+
+The model times above are from the profiled run. Since then:
+
+| kernel | now | where |
+|---|---|---|
+| silu_and_mul_mxfp8_quant | 159 → ~104 µs (quad kernel, bit-exact), PR ready | [`silu_mul_quant_opt/`](silu_mul_quant_opt/README.md) |
+| ScaleRemap | 16.5 → 6.9 µs in the op (ScaleRemapQuad, bit-exact), PR ready on branch `qiming/faster_ScaleRemap` (rebased on main `78210311`, ahead of main's ScaleRemapWide everywhere) | [`scale_remap_opt/`](scale_remap_opt/README.md) |
+| RemapHiddenStates copy | replaced on main by RemapByteRowBlocks (#718, uncached stores): 73.8 µs clean / 80.4 µs after the norm (old: 57.5 / 82.5); at the uncached-store ceiling, nothing to take | [`remap_row_blocks_opt/`](remap_row_blocks_opt/README.md) |
+| remap's 5 small kernels | ~7 µs, untouched (merging them would save ~3–4 µs) | |
+| MoeGather | 127 µs at 78% MBU, untouched | |
+
+Whole `remap_hidden_states` on the branch, 8 real layers: 85.5 µs with a clean L2 and 92.6 µs after
+the norm (installed build before #718: 81.3 / 105.9). See `scale_remap_opt/patch/bench_patched_op.py`.
+
 ## Key finding: remap only reproduces with the model's L2 state
 
 **Isolated, RemapHiddenStates is 54–57 µs. In the model it is 83.6 µs.** This is the gap you saw
@@ -45,12 +60,16 @@ RemapHiddenStates, µs per call, mean of the 48 layers of step 1555 (`results/mo
 - Idle gaps (the per-op profiler) and memory held do not matter. Allocating the output every call
   only matters in `warm` mode, because then the previous remap's output is the dirty data.
 - **ScaleRemap is ~17 µs in every mode** (model 17.3): only ~2.4 MB moves (0.14 TB/s). It is
-  latency-bound and a real kernel problem, independent of the cache.
+  latency-bound and a real kernel problem, independent of the cache. **Prototyped** in
+  [`scale_remap_opt/`](scale_remap_opt/README.md): a padded-quad kernel with one dword store per
+  4 scales, 16.5 → 6.9 µs in the whole op (−9.7 µs/layer), bit-exact; PR ready (`PR.md`, patch
+  in `scale_remap_opt/patch/`).
 
 So the remap *kernel* runs at ~63% MBU with a clean L2 (57 µs for 75 MB). Its extra ~27 µs in the
 model is **write-back of the post layernorm's output**: that traffic belongs to the norm (which
 in turn looks faster than it is, 1.76 TB/s). Optimizing remap alone can recover at most
-57 → ~45 µs; the writeback needs norm/remap fusion or a different producer.
+57 → ~45 µs; the writeback needs norm/remap fusion or a different producer (both tried, no gain
+yet: [`../dirty_l2_analysis.md`](../dirty_l2_analysis.md)).
 
 ## act and gather reproduce in every mode
 
@@ -62,9 +81,12 @@ in turn looks faster than it is, 1.76 TB/s). Optimizing remap alone can recover 
 \* For act and gather, `chain` emulates the grouped GEMM output with a torch copy, which is
 pessimistic for gather. clean / warm already match the model, and assign does not matter.
 
-- **silu_and_mul_mxfp8_quant is slow in the kernel itself**: 52% MBU in every L2 state. It reads
-  32768×1536 bf16 and writes 32768×768 fp8 + e8m0 scales, so at ~85% MBU it would take ~97 µs
-  (−62 µs/layer, ~3 ms per step). This is the clearest kernel-level target.
+- **silu_and_mul_mxfp8_quant was slow in the kernel itself**: 52% MBU in every L2 state. It reads
+  32768×1536 bf16 and writes 32768×768 fp8 + e8m0 scales. **Done** in
+  [`silu_mul_quant_opt/`](silu_mul_quant_opt/README.md): the cause was multi-lane byte stores of
+  the e8m0 scales; a 4-padded-row "quad" kernel with one dword store per 4 scales runs
+  158.9 → 103.9 µs clean, 162.5 → 114.9 µs chain (−35%, bit-exact, PR in `PR.md`). Note: with the
+  default `VLLM_XPU_FUSED_MOE_USE_GATE_UP=1`, prefill ≥ 1024 tokens does not call this op.
 - **MoeGather is reasonable** at 78% MBU; ~85% would save ~11 µs/layer.
 
 ## Reproduce

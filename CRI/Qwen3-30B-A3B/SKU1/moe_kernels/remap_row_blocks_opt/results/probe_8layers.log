@@ -1,0 +1,36 @@
+clean     73.9 us   1022 GB/s  v0  repo RemapByteRowBlocks (uncached stores)
+warm      65.4 us   1154 GB/s  v0  repo RemapByteRowBlocks (uncached stores)
+norm      80.2 us    941 GB/s  v0  repo RemapByteRowBlocks (uncached stores)
+clean     56.2 us   1344 GB/s  v1  same, cached stores
+warm      84.5 us    893 GB/s  v1  same, cached stores
+norm      81.5 us    926 GB/s  v1  same, cached stores
+clean     73.9 us   1022 GB/s  v9  same, .uc.uc.wb stores
+warm      65.3 us   1155 GB/s  v9  same, .uc.uc.wb stores
+norm      80.3 us    941 GB/s  v9  same, .uc.uc.wb stores
+clean     76.4 us    988 GB/s  v4  2 tokens a work-group
+warm      66.3 us   1139 GB/s  v4  2 tokens a work-group
+norm      83.3 us    906 GB/s  v4  2 tokens a work-group
+clean     79.0 us    956 GB/s  v5  4 tokens a work-group
+warm      68.7 us   1099 GB/s  v5  4 tokens a work-group
+norm      86.1 us    877 GB/s  v5  4 tokens a work-group
+clean     80.1 us    943 GB/s  v6  8 tokens a work-group
+warm      69.0 us   1095 GB/s  v6  8 tokens a work-group
+norm      87.0 us    867 GB/s  v6  8 tokens a work-group
+clean     64.2 us   1176 GB/s  v2  stores only (no load), uncached
+warm      63.5 us   1189 GB/s  v2  stores only (no load), uncached
+norm      64.0 us   1180 GB/s  v2  stores only (no load), uncached
+clean     48.2 us   1567 GB/s  v10 stores only (no load), cached
+warm      73.6 us   1026 GB/s  v10 stores only (no load), cached
+norm      67.9 us   1113 GB/s  v10 stores only (no load), cached
+clean     66.8 us   1130 GB/s  v3  contiguous destination, uncached
+warm      63.6 us   1188 GB/s  v3  contiguous destination, uncached
+norm      72.3 us   1044 GB/s  v3  contiguous destination, uncached
+clean     47.3 us   1597 GB/s  v11 contiguous destination, cached
+warm      68.7 us   1099 GB/s  v11 contiguous destination, cached
+norm      68.3 us   1105 GB/s  v11 contiguous destination, cached
+clean     45.2 us   1671 GB/s  torch copy 37.7 -> 37.7 MB (cached)
+clean     38.7 us   1732 GB/s  torch fill 67.1 MB (cached, write only)
+warm      57.0 us   1324 GB/s  torch copy 37.7 -> 37.7 MB (cached)
+warm      53.1 us   1264 GB/s  torch fill 67.1 MB (cached, write only)
+norm      72.5 us   1041 GB/s  torch copy 37.7 -> 37.7 MB (cached)
+norm      53.2 us   1261 GB/s  torch fill 67.1 MB (cached, write only)

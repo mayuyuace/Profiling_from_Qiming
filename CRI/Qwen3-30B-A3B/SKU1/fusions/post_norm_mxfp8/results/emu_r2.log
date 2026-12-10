@@ -1,0 +1,40 @@
+device=0 calls=48 gate=scaled assign=random
+   [base]    46.41  Memcpy D2D (Device -> Device)
+   [base]    34.97  void __sycl_kernel_vllm::fused_add_rms_norm_kernel<sycl::_V1::ext::oneapi::bfloat16, 8, true, 1>(sycl::_V1::ex
+   [base]    18.45  void __sycl_kernel_vllm::quant_kernels_asm::per_token_group_quant_mxfp8_kernel<c10::BFloat16, c10::Float8_e4m3
+   [base]    11.22  gemm_kernel
+   [base]    41.69  at::native::xpu::SubgroupTopKFunctor<c10::BFloat16, 8, 4, true, int>
+   [base]     0.74  void __sycl_kernel_at::native::xpu::vectorized_elementwise_kernel<4, __sycl_kernel_at::native::xpu::FillFuncto
+   [base]     0.53  Memset (0 -> Device)
+   [base]     2.08  __sycl_kernel_vllm::moe::RowsPerExpertCount(int*, int*, void*, bool, int*, int, int, int)
+   [base]     1.72  __sycl_kernel_vllm::moe::ExpertCumsum(int*, int*, int, int*, int*)
+   [base]     2.09  __sycl_kernel_vllm::moe::FinalizeRowMapping(int*, int*, int*, int const*, void const*, bool, int, int)
+   [base]    83.61  void __sycl_kernel_vllm::moe::RemapHiddenStates<unsigned char, unsigned char, 8, false, false>(unsigned char*,
+   [base]    17.10  void __sycl_kernel_vllm::moe::ScaleRemap<unsigned char>(unsigned char*, unsigned char*, int*, int*, int*, long
+   [A]    50.25  Memcpy D2D (Device -> Device)
+   [A]    45.69  void __sycl_kernel_vllm::quant_kernels_asm::rms_norm_mx_quant_kernel<sycl::_V1::ext::oneapi::bfloat16, c10::Fl
+   [A]    10.98  gemm_kernel
+   [A]    41.72  at::native::xpu::SubgroupTopKFunctor<c10::BFloat16, 8, 4, true, int>
+   [A]     0.72  void __sycl_kernel_at::native::xpu::vectorized_elementwise_kernel<4, __sycl_kernel_at::native::xpu::FillFuncto
+   [A]     0.51  Memset (0 -> Device)
+   [A]     2.09  __sycl_kernel_vllm::moe::RowsPerExpertCount(int*, int*, void*, bool, int*, int, int, int)
+   [A]     1.70  __sycl_kernel_vllm::moe::ExpertCumsum(int*, int*, int, int*, int*)
+   [A]     2.15  __sycl_kernel_vllm::moe::FinalizeRowMapping(int*, int*, int*, int const*, void const*, bool, int, int)
+   [A]    67.90  void __sycl_kernel_vllm::moe::RemapHiddenStates<unsigned char, unsigned char, 8, false, false>(unsigned char*,
+   [A]    17.38  void __sycl_kernel_vllm::moe::ScaleRemap<unsigned char>(unsigned char*, unsigned char*, int*, int*, int*, long
+   [A0]    49.81  Memcpy D2D (Device -> Device)
+   [A0]    45.65  void __sycl_kernel_vllm::quant_kernels_asm::rms_norm_mx_quant_kernel<sycl::_V1::ext::oneapi::bfloat16, c10::Fl
+   [A0]    42.90  at::native::xpu::SubgroupTopKFunctor<c10::BFloat16, 8, 4, true, int>
+   [A0]     0.72  void __sycl_kernel_at::native::xpu::vectorized_elementwise_kernel<4, __sycl_kernel_at::native::xpu::FillFuncto
+   [A0]     0.48  Memset (0 -> Device)
+   [A0]     2.09  __sycl_kernel_vllm::moe::RowsPerExpertCount(int*, int*, void*, bool, int*, int, int, int)
+   [A0]     1.71  __sycl_kernel_vllm::moe::ExpertCumsum(int*, int*, int, int*, int*)
+   [A0]     2.08  __sycl_kernel_vllm::moe::FinalizeRowMapping(int*, int*, int*, int const*, void const*, bool, int, int)
+   [A0]    69.12  void __sycl_kernel_vllm::moe::RemapHiddenStates<unsigned char, unsigned char, 8, false, false>(unsigned char*,
+   [A0]    17.03  void __sycl_kernel_vllm::moe::ScaleRemap<unsigned char>(unsigned char*, unsigned char*, int*, int*, int*, long
+
+us per call, mean over 48 calls ('other' includes the o_proj-output restore copy)
+mode        norm  w13_quant       gate       topk      remap       sum  others
+base        35.1       18.4       11.2       41.9      108.7     215.3  other:Memcpy D2D (Device -> Device)=50.0
+A           45.6        0.0       11.1       41.8       91.8     190.3  other:Memcpy D2D (Device -> Device)=50.4
+A0          45.7        0.0        0.0       43.1       93.5     182.3  other:Memcpy D2D (Device -> Device)=50.0

@@ -1,0 +1,12 @@
+device 0 Intel(R) Graphics [0x674f], 48 calls
+
+var cache        us    GB/s  vs v0 exact  description
+  0 clean     15.75     159   1.00 yes    repo ScaleRemap (copy)
+  4 clean      5.18     483   0.33 yes    quad 32 cols, SG16
+Traceback (most recent call last):
+  File "/mnt/cached_oses/qiming/Profiling_from_Qiming/CRI/Qwen3-30B-A3B/SKU1/moe_kernels/scale_remap_opt/bench.py", line 144, in <module>
+    main()
+  File "/mnt/cached_oses/qiming/Profiling_from_Qiming/CRI/Qwen3-30B-A3B/SKU1/moe_kernels/scale_remap_opt/bench.py", line 137, in main
+    gbs = statistics.fmean(x[1] for x in r) / us / 1e3
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+ZeroDivisionError: float division by zero

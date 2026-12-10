@@ -1,0 +1,7 @@
+48 calls, us per call
+clean  installed total   80.8  ExpertCumsum=1.7 FillFunctor=0.7 FinalizeRowMapping=2.1 Memset=0.7 RemapHiddenStates=57.2 RowsPerExpertCount=2.0 ScaleRemap=16.5
+clean  patched   total   71.1  ExpertCumsum=1.6 FillFunctor=0.7 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=57.3 RowsPerExpertCount=1.9 ScaleRemapQuad=6.9
+norm   installed total  105.7  ExpertCumsum=1.6 FillFunctor=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=82.4 RowsPerExpertCount=2.0 ScaleRemap=16.6
+norm   patched   total   95.9  ExpertCumsum=1.6 FillFunctor=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=82.3 RowsPerExpertCount=2.0 ScaleRemapQuad=6.9
+warm   installed total  101.2  ExpertCumsum=1.5 FillFunctor=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=77.9 RowsPerExpertCount=2.0 ScaleRemap=16.6
+warm   patched   total   91.5  ExpertCumsum=1.5 FillFunctor=0.5 FinalizeRowMapping=2.0 Memset=0.7 RemapHiddenStates=78.0 RowsPerExpertCount=1.9 ScaleRemapQuad=6.9

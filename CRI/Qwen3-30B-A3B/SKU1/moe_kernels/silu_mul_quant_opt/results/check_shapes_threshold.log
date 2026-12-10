@@ -1,0 +1,43 @@
+inter=  128 experts=  8 rows=   30  out ok  scales ok
+inter=  128 experts=  4 rows=  149  out ok  scales ok
+inter=  128 experts=  1 rows=    1  out ok  scales ok
+inter=  128 experts=  3 rows=    0  out ok  scales ok
+inter=  128 experts=  4 rows=  225  out ok  scales ok
+inter=  128 experts=  6 rows= 4101  out ok  scales ok
+inter=  128 experts=128 rows=  640  out ok  scales ok
+inter=  256 experts=  8 rows=   30  out ok  scales ok
+inter=  256 experts=  4 rows=  149  out ok  scales ok
+inter=  256 experts=  1 rows=    1  out ok  scales ok
+inter=  256 experts=  3 rows=    0  out ok  scales ok
+inter=  256 experts=  4 rows=  225  out ok  scales ok
+inter=  256 experts=  6 rows= 4101  out ok  scales ok
+inter=  256 experts=128 rows=  640  out ok  scales ok
+inter=  768 experts=  8 rows=   30  out ok  scales ok
+inter=  768 experts=  4 rows=  149  out ok  scales ok
+inter=  768 experts=  1 rows=    1  out ok  scales ok
+inter=  768 experts=  3 rows=    0  out ok  scales ok
+inter=  768 experts=  4 rows=  225  out ok  scales ok
+inter=  768 experts=  6 rows= 4101  out ok  scales ok
+inter=  768 experts=128 rows=  640  out ok  scales ok
+inter= 1024 experts=  8 rows=   30  out ok  scales ok
+inter= 1024 experts=  4 rows=  149  out ok  scales ok
+inter= 1024 experts=  1 rows=    1  out ok  scales ok
+inter= 1024 experts=  3 rows=    0  out ok  scales ok
+inter= 1024 experts=  4 rows=  225  out ok  scales ok
+inter= 1024 experts=  6 rows= 4101  out ok  scales ok
+inter= 1024 experts=128 rows=  640  out ok  scales ok
+inter= 1408 experts=  8 rows=   30  out ok  scales ok
+inter= 1408 experts=  4 rows=  149  out ok  scales ok
+inter= 1408 experts=  1 rows=    1  out ok  scales ok
+inter= 1408 experts=  3 rows=    0  out ok  scales ok
+inter= 1408 experts=  4 rows=  225  out ok  scales ok
+inter= 1408 experts=  6 rows= 4101  out ok  scales ok
+inter= 1408 experts=128 rows=  640  out ok  scales ok
+inter= 2880 experts=  8 rows=   30  out ok  scales ok
+inter= 2880 experts=  4 rows=  149  out ok  scales ok
+inter= 2880 experts=  1 rows=    1  out ok  scales ok
+inter= 2880 experts=  3 rows=    0  out ok  scales ok
+inter= 2880 experts=  4 rows=  225  out ok  scales ok
+inter= 2880 experts=  6 rows= 4101  out ok  scales ok
+inter= 2880 experts=128 rows=  640  out ok  scales ok
+ALL OK

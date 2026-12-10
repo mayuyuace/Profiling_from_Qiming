@@ -1,0 +1,19 @@
+device 0 Intel(R) Graphics [0x674f], 48 calls
+
+var  wpe cache        us    GB/s    MBU  vs v0 exact  description
+  0    0 clean    157.87     802      -   1.00 yes    repo kernel (baseline)
+  0    1 clean    157.44     804      -   1.00 yes    repo kernel (baseline)
+  2    0 clean    143.62     882      -   0.91 yes    U=1 precise, sub-group expert lookup
+  2    1 clean    128.39     986      -   0.81 yes    U=1 precise, sub-group expert lookup
+  5    0 clean    130.25     972      -   0.83 yes    U=1 fast-exp, sub-group lookup
+  5    1 clean    115.57    1096      -   0.73 yes    U=1 fast-exp, sub-group lookup
+ 24    0 clean    130.57     970      -   0.83 yes    U=1 fast-exp, batched per-lane lookup (32 iters)
+ 24    1 clean    115.82    1093      -   0.73 yes    U=1 fast-exp, batched per-lane lookup (32 iters)
+  0    0 warm     159.80     792      -   1.00 yes    repo kernel (baseline)
+  0    1 warm     159.63     793      -   1.00 yes    repo kernel (baseline)
+  2    0 warm     145.37     871      -   0.91 yes    U=1 precise, sub-group expert lookup
+  2    1 warm     130.68     969      -   0.82 yes    U=1 precise, sub-group expert lookup
+  5    0 warm     132.26     957      -   0.83 yes    U=1 fast-exp, sub-group lookup
+  5    1 warm     119.49    1060      -   0.75 yes    U=1 fast-exp, sub-group lookup
+ 24    0 warm     132.80     953      -   0.83 yes    U=1 fast-exp, batched per-lane lookup (32 iters)
+ 24    1 warm     120.23    1053      -   0.75 yes    U=1 fast-exp, batched per-lane lookup (32 iters)

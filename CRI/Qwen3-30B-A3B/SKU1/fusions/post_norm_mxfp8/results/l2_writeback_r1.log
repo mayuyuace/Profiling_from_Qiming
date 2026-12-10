@@ -1,0 +1,18 @@
+L2=32 MB  consumer (256 MB read, clean L2) = 242.4 us  -> 1108 GB/s read BW
+case                    W MB  prod us prod GB/s     C us  C extra extra MB @BW
+dirty                      4     58.9        71    243.9      1.6          1.7
+dirty                      8     59.2       142    247.8      5.4          5.7
+dirty                     16     58.8       286    253.9     11.5         12.2
+dirty                     24     59.0       427    263.9     21.5         22.7
+dirty                     32     58.2       577    269.7     27.4         28.9
+dirty                     48     58.9       855    271.2     28.8         30.4
+dirty                     64     58.8      1141    273.1     30.7         32.4
+
+overwrite x2 (same)        8     64.7       259    249.6      7.2          7.7
+overwrite x4 (same)        8     74.4       451    247.0      4.6          4.9
+distinct x2                8     64.8       259    254.9     12.5         13.2
+distinct x4                8     74.2       452    270.7     28.3         29.9
+overwrite x2 (same)       16     65.0       516    255.4     13.1         13.8
+overwrite x4 (same)       16     75.2       893    281.1     38.7         40.9
+distinct x2               16     65.5       512    270.0     27.7         29.2
+distinct x4               16     80.6       832    272.3     29.9         31.6

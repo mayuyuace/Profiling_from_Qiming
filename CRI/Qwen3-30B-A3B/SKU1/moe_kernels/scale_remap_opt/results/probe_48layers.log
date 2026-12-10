@@ -1,0 +1,29 @@
+device 0 Intel(R) Graphics [0x674f], 48 calls
+clean     5.13 us  6 real kernel (v4)
+clean     2.83 us  0 store only (host table, no loads)
+clean     2.38 us  7 store only, 64 B aligned runs (table load kept)
+clean     2.01 us  8 store only, 64 B aligned runs, no table
+clean     4.64 us  1 + src loads, rows without p2u
+clean     4.66 us  2 + p2u (host table, no desc/SLM/search)
+clean     5.56 us  3 search on global desc (no SLM/barrier)
+clean     3.11 us  5 real loads, no stores
+clean     5.43 us  4 persistent, 128 WGs
+clean     5.44 us  4 persistent, 256 WGs
+clean     5.46 us  4 persistent, 512 WGs
+clean     5.62 us  4 persistent, 1024 WGs
+clean     2.82 us  torch copy 2.50 MB
+clean     1.44 us  torch fill 2.11 MB
+warm      3.86 us  6 real kernel (v4)
+warm      1.93 us  0 store only (host table, no loads)
+warm      1.83 us  7 store only, 64 B aligned runs (table load kept)
+warm      1.82 us  8 store only, 64 B aligned runs, no table
+warm      3.48 us  1 + src loads, rows without p2u
+warm      3.30 us  2 + p2u (host table, no desc/SLM/search)
+warm      3.94 us  3 search on global desc (no SLM/barrier)
+warm      2.35 us  5 real loads, no stores
+warm      4.06 us  4 persistent, 128 WGs
+warm      4.12 us  4 persistent, 256 WGs
+warm      4.10 us  4 persistent, 512 WGs
+warm      4.40 us  4 persistent, 1024 WGs
+warm      1.63 us  torch copy 2.50 MB
+warm      1.44 us  torch fill 2.11 MB

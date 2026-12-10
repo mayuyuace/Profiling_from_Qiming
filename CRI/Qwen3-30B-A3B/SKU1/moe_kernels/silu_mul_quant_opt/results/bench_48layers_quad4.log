@@ -1,0 +1,27 @@
+device 0 Intel(R) Graphics [0x674f], 48 calls
+
+var  wpe cache        us    GB/s    MBU  vs v0 exact  description
+  0    1 clean    157.17     806      -   1.00 yes    repo kernel (baseline)
+  0   16 clean    157.64     803      -   1.00 yes    repo kernel (baseline)
+  0   64 clean    157.35     805      -   1.00 yes    repo kernel (baseline)
+  5    1 clean    116.91    1083      -   0.74 yes    U=1 fast-exp, sub-group lookup
+  5   16 clean    134.29     943      -   0.85 yes    U=1 fast-exp, sub-group lookup
+  5   64 clean    153.79     823      -   0.98 yes    U=1 fast-exp, sub-group lookup
+ 80    1 clean    115.64    1095      -   0.74 yes    quad4: 4 padded rows per sub-group, dword scale stores, fast-exp
+ 80   16 clean    101.54    1247      -   0.65 yes    quad4: 4 padded rows per sub-group, dword scale stores, fast-exp
+ 80   64 clean    101.43    1248      -   0.65 yes    quad4: 4 padded rows per sub-group, dword scale stores, fast-exp
+ 81    1 clean    115.42    1097      -   0.73 yes    quad4, precise exp
+ 81   16 clean    101.41    1249      -   0.65 yes    quad4, precise exp
+ 81   64 clean    101.52    1247      -   0.65 yes    quad4, precise exp
+  0    1 warm     159.18     795      -   1.00 yes    repo kernel (baseline)
+  0   16 warm     159.82     792      -   1.00 yes    repo kernel (baseline)
+  0   64 warm     159.32     795      -   1.00 yes    repo kernel (baseline)
+  5    1 warm     120.43    1051      -   0.76 yes    U=1 fast-exp, sub-group lookup
+  5   16 warm     136.50     928      -   0.86 yes    U=1 fast-exp, sub-group lookup
+  5   64 warm     156.30     810      -   0.98 yes    U=1 fast-exp, sub-group lookup
+ 80    1 warm     130.21     972      -   0.82 yes    quad4: 4 padded rows per sub-group, dword scale stores, fast-exp
+ 80   16 warm     110.52    1146      -   0.69 yes    quad4: 4 padded rows per sub-group, dword scale stores, fast-exp
+ 80   64 warm     110.38    1147      -   0.69 yes    quad4: 4 padded rows per sub-group, dword scale stores, fast-exp
+ 81    1 warm     131.64     962      -   0.83 yes    quad4, precise exp
+ 81   16 warm     109.30    1159      -   0.69 yes    quad4, precise exp
+ 81   64 warm     109.30    1158      -   0.69 yes    quad4, precise exp

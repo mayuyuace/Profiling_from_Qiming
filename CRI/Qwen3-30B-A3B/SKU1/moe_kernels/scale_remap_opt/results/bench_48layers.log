@@ -1,0 +1,24 @@
+device 0 Intel(R) Graphics [0x674f], 48 calls
+
+var cache        us    GB/s  vs v0 exact  description
+  0 clean     15.77     159   1.00 yes    repo ScaleRemap (copy)
+  1 clean      6.66     376   0.42 yes    quad: 4 padded rows x 16 cols per lane, dword stores, SG16
+  2 clean      5.44     460   0.34 yes    quad 16 cols, SG32
+  4 clean      5.17     483   0.33 yes    quad 32 cols, SG16
+  7 clean      5.74     436   0.36 yes    quad 32 cols, SG32
+  8 clean      5.91     423   0.37 yes    quad 64 cols (whole row), SG16
+ 14 clean      5.31     471   0.34 yes    quad 32 cols, SG16, WG128
+  0 remap     15.39     162   1.00 yes    repo ScaleRemap (copy)
+  1 remap      7.51     333   0.49 yes    quad: 4 padded rows x 16 cols per lane, dword stores, SG16
+  2 remap      6.30     397   0.41 yes    quad 16 cols, SG32
+  4 remap      6.09     411   0.40 yes    quad 32 cols, SG16
+  7 remap      6.40     391   0.42 yes    quad 32 cols, SG32
+  8 remap      6.51     384   0.42 yes    quad 64 cols (whole row), SG16
+ 14 remap      6.48     386   0.42 yes    quad 32 cols, SG16, WG128
+  0 warm      12.90     194   1.00 yes    repo ScaleRemap (copy)
+  1 warm       5.25     477   0.41 yes    quad: 4 padded rows x 16 cols per lane, dword stores, SG16
+  2 warm       4.03     621   0.31 yes    quad 16 cols, SG32
+  4 warm       3.83     653   0.30 yes    quad 32 cols, SG16
+  7 warm       4.36     574   0.34 yes    quad 32 cols, SG32
+  8 warm       4.52     554   0.35 yes    quad 64 cols (whole row), SG16
+ 14 warm       3.89     643   0.30 yes    quad 32 cols, SG16, WG128

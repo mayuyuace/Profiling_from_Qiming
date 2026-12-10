@@ -1,0 +1,41 @@
+device 1 Intel(R) Graphics [0x674f]: swizzle rows=33 channels=20 is_cri=1; 8 layers, assign=random
+  layer 0 done
+  layer 1 done
+  layer 2 done
+  layer 3 done
+  layer 4 done
+  layer 5 done
+  layer 6 done
+  layer 7 done
+
+us per call, mean over 8 layers; GB/s and MBU use 151 MB (gather bytes)
+config                                                        clean   GB/s   MBU    chain   GB/s   MBU
+installed op                                                  135.8   1114   73%    133.3   1135   74%
+v0 repo launcher                                              135.6   1116   73%    133.3   1134   74%
+v1 = launcher pick (rg 320, 64B, sparse, swz auto)            136.2   1110   72%    133.6   1132   74%
+v2 ordered (p2u order)                                        194.1    779   51%    184.2    821   53%
+dense 16B lanes=256 KB=1                                      146.8   1030   67%    142.3   1063   69%
+dense 16B lanes=256 KB=2                                      125.7   1203   78%    124.0   1220   79%
+dense 16B lanes=256 KB=4                                      123.2   1227   80%    126.6   1195   78%
+dense 16B lanes=256 KB=8                                      126.7   1194   78%    130.5   1159   75%
+dense 32B lanes=128 KB=1                                      124.7   1213   79%    131.4   1151   75%
+dense 32B lanes=128 KB=2                                      131.0   1155   75%    135.0   1121   73%
+dense 32B lanes=128 KB=4                                      134.0   1129   74%    137.6   1099   72%
+dense 32B lanes=128 KB=8                                      135.7   1115   73%    138.6   1092   71%
+dense 32B lanes=256 KB=1                                      123.2   1227   80%    128.7   1176   77%
+dense 32B lanes=256 KB=2                                      131.0   1154   75%    135.2   1119   73%
+dense 32B lanes=256 KB=4                                      134.5   1124   73%    137.6   1099   72%
+dense 32B lanes=256 KB=8                                      135.3   1118   73%    138.6   1092   71%
+pipe  16B persistent wgs=64                                   135.0   1120   73%    130.1   1163   76%
+pipe  16B persistent wgs=128                                  141.8   1066   69%    150.9   1003   65%
+pipe  16B persistent wgs=256                                  141.9   1066   69%    148.3   1020   66%
+pipe  16B persistent wgs=512                                  138.2   1095   71%    145.1   1042   68%
+pipe  16B persistent wgs=1024                                 135.8   1114   73%    142.1   1064   69%
+pipe  16B persistent wgs=2048                                 129.9   1164   76%    134.6   1123   73%
+pipe  32B persistent wgs=64                                   141.6   1068   70%    134.7   1123   73%
+pipe  32B persistent wgs=128                                  159.2    950   62%    166.2    910   59%
+pipe  32B persistent wgs=256                                  158.7    953   62%    164.8    918   60%
+pipe  32B persistent wgs=512                                  157.3    962   63%    161.4    937   61%
+pipe  32B persistent wgs=1024                                 152.2    994   65%    157.3    962   63%
+pipe  32B persistent wgs=2048                                 136.9   1104   72%    142.1   1065   69%
+repo lanes=256 32B swz off                                    123.6   1223   80%    124.9   1211   79%

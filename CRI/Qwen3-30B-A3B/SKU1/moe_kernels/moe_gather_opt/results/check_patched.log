@@ -1,0 +1,26 @@
+device 1 Intel(R) Graphics [0x674f], clean L2
+real routing m=4096 h=2048 (8 layers): installed 128.1  patched 117.2  -8.5%  bit-exact=True
+random m=  256 h=2048: installed    12.2  patched    12.5   +2.0%  bit-exact=True
+random m= 1024 h=2048: installed    33.1  patched    33.1   +0.2%  bit-exact=True
+random m= 2048 h=2048: installed    64.8  patched    58.4  -10.0%  bit-exact=True
+random m= 4096 h=2048: installed   128.7  patched   116.2   -9.7%  bit-exact=True
+random m= 8192 h=2048: installed   255.8  patched   233.4   -8.8%  bit-exact=True
+random m=16384 h=2048: installed   504.6  patched   466.7   -7.5%  bit-exact=True
+random m=  256 h=3072: installed    14.3  patched    14.2   -0.4%  bit-exact=True
+random m= 1024 h=3072: installed    47.3  patched    47.3   -0.1%  bit-exact=True
+random m= 2048 h=3072: installed    95.8  patched    95.8   -0.1%  bit-exact=True
+random m= 4096 h=3072: installed   190.9  patched   191.2   +0.2%  bit-exact=True
+random m= 8192 h=3072: installed   382.5  patched   381.6   -0.3%  bit-exact=True
+random m=16384 h=3072: installed   753.0  patched   751.0   -0.3%  bit-exact=True
+random m=  256 h=4096: installed    17.8  patched    17.5   -1.3%  bit-exact=True
+random m= 1024 h=4096: installed    60.5  patched    60.7   +0.3%  bit-exact=True
+random m= 2048 h=4096: installed   126.3  patched   126.4   +0.1%  bit-exact=True
+random m= 4096 h=4096: installed   252.0  patched   251.5   -0.2%  bit-exact=True
+random m= 8192 h=4096: installed   503.5  patched   503.5   -0.0%  bit-exact=True
+random m=16384 h=4096: installed   991.7  patched   990.7   -0.1%  bit-exact=True
+random m=  256 h=7168: installed    27.7  patched    27.4   -0.9%  bit-exact=True
+random m= 1024 h=7168: installed   105.9  patched   106.3   +0.3%  bit-exact=True
+random m= 2048 h=7168: installed   246.2  patched   245.2   -0.4%  bit-exact=True
+random m= 4096 h=7168: installed   481.4  patched   481.5   +0.0%  bit-exact=True
+random m= 8192 h=7168: installed   953.4  patched   951.9   -0.2%  bit-exact=True
+random m=16384 h=7168: installed  1899.3  patched  1900.3   +0.1%  bit-exact=True

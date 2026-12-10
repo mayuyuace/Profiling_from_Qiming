@@ -1,0 +1,2 @@
+282 / 288 (layer, m, cfg) cases: K1 outputs bit-identical, K2 == plain
+K2 logits != oneDNN F.linear: max 2.3438% of values per case

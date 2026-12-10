@@ -1,0 +1,34 @@
+device 1 Intel(R) Graphics [0x674f]: swizzle rows=33 channels=20 is_cri=1; 8 layers, assign=random
+  layer 0 done
+  layer 1 done
+  layer 2 done
+  layer 3 done
+  layer 4 done
+  layer 5 done
+  layer 6 done
+  layer 7 done
+
+us per call, mean over 8 layers; GB/s and MBU use 151 MB (gather bytes)
+config                                                        clean   GB/s   MBU    chain   GB/s   MBU
+installed op                                                  135.7   1115   73%    133.1   1136   74%
+v0 repo launcher                                              135.1   1120   73%    133.2   1135   74%
+v1 = launcher pick (rg 320, 64B, sparse, swz auto)            135.3   1118   73%    133.1   1136   74%
+v2 ordered (p2u order)                                        194.2    779   51%    184.9    818   53%
+iso full       lanes=256 16B wg=256                           125.4   1206   79%    131.0   1155   75%
+iso full+GUARD lanes=256 16B wg=256                           146.3   1034   67%    142.3   1063   69%
+repo lanes=256 16B swz off                                    147.0   1029   67%    141.6   1068   70%
+iso full       lanes=256 32B wg=256                           133.1   1136   74%    137.8   1098   71%
+iso full+GUARD lanes=256 32B wg=256                           122.4   1235   80%    130.0   1164   76%
+repo lanes=256 32B swz off                                    122.7   1232   80%    124.6   1213   79%
+iso full       lanes=128 32B wg=256                           133.0   1137   74%    137.7   1098   71%
+iso full+GUARD lanes=128 32B wg=256                           123.8   1222   80%    131.1   1154   75%
+repo lanes=128 32B swz off                                    123.7   1222   80%    128.0   1182   77%
+iso full       lanes=64 64B wg=256                            130.5   1159   75%    139.5   1085   71%
+iso full+GUARD lanes=64 64B wg=256                            129.3   1170   76%    132.2   1144   74%
+repo lanes=64 64B swz off                                     131.2   1153   75%    132.5   1142   74%
+iso full       lanes=128 64B wg=256                           129.8   1165   76%    139.0   1088   71%
+iso full+GUARD lanes=128 64B wg=256                           127.9   1182   77%    131.6   1149   75%
+repo lanes=128 64B swz off                                    129.6   1167   76%    129.5   1168   76%
+iso full       lanes=256 64B wg=256                           127.5   1186   77%    137.4   1100   72%
+iso full+GUARD lanes=256 64B wg=256                           129.2   1170   76%    131.1   1154   75%
+repo lanes=256 64B swz off                                    131.3   1152   75%    130.2   1161   76%
