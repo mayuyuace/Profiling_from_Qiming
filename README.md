@@ -15,3 +15,4 @@ Kernel and model profiling on Intel CRI (Xe3p).
 | [`CRI/alu_bench/`](CRI/alu_bench/README.md) | ALU vs bandwidth: XPU vs NV |
 | [`CRI/kernel_overhead_bench/`](CRI/kernel_overhead_bench/CONCLUSIONS.md) | kernel fixed overhead / per-row parallelism: XPU vs NVIDIA |
 | [`CRI/slm_atomic_bench/`](CRI/slm_atomic_bench/CONCLUSIONS.md) | SLM atomics: XPU vs NVIDIA |
+| [`CRI/moe_gather_bench/`](CRI/moe_gather_bench/IN_FLIGHT_BYTES.md) | moe_gather: in-flight bytes needed to saturate DRAM (~0.6 MB, bandwidth × latency), how pad lanes / SLM set it, and the chunked + SLM-cap launch that shipped (−3.9 to −7.6% vs main) |
