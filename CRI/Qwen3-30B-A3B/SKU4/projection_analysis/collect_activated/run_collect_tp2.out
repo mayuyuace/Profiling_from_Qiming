@@ -1,0 +1,12 @@
+[collect] bf16_tp2_c64
+count: 276960
+skipped_zero: 0
+min: 40.0
+max: 105.0
+average: 66.6966
+[collect] mxfp8_tp2_c70
+count: 276000
+skipped_zero: 0
+min: 30.0
+max: 102.0
+average: 56.8912

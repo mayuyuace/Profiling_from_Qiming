@@ -1,0 +1,19 @@
+[collect] bf16_tp1_c54
+count: 139440
+skipped_zero: 0
+min: 33.0
+max: 99.0
+average: 58.3857
+[collect] bf16_tp2_c64
+[collect] bf16_tp2_c64 server failed, see /mnt/disk1/qiming/proj_analysis/collect_activated/logs/bf16_tp2_c64.server.log
+No nonzero activated_experts entries found.
+[collect] bf16_tp4_c70
+[collect] bf16_tp4_c70 server failed, see /mnt/disk1/qiming/proj_analysis/collect_activated/logs/bf16_tp4_c70.server.log
+No nonzero activated_experts entries found.
+[collect] mxfp8_tp1_c74
+count: 137760
+skipped_zero: 0
+min: 30.0
+max: 96.0
+average: 53.3035
+[collect] mxfp8_tp2_c70

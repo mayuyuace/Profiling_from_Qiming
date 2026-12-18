@@ -1,0 +1,134 @@
+Config	Model	Weight / Attn dtype	TP	GPU mem util	Max model len	Max num batched tokens	Max num seqs	Eager-SP threshold	Input / Output len	Concurrency	Num prompts
+MXFP8	
+intel-ai/Qwen3-30B-A3B-Instruct-2507-MXFP8-FP8ATTN-CT-AutoRound
+
+MXFP8/FP8	1	0.9	8192	4096	128	512	3500/1500	74	400
+2	74	400
+4	74	400
+BF16	Qwen/Qwen3-30B-A3B	BF16/BF16	1	52	400
+2	64	400
+4	70	400
+
+
+
+
+MXFP8 TP=1
+server
+
+
+model=intel-ai/Qwen3-30B-A3B-Instruct-2507-MXFP8-FP8ATTN-CT-AutoRound
+VLLM_XPU_SUPPORT_FP8_QUERY=1 \
+VLLM_XPU_ENABLE_XPU_GRAPH=1 VLLM_USE_BREAKABLE_CUDAGRAPH=1 \
+VLLM_XPU_USE_CUSTOM_MODEL=1 VLLM_USE_V2_MODEL_RUNNER=1 VLLM_ALLOW_LONG_MAX_MODEL_LEN=1 python3 -m vllm.entrypoints.openai.api_server --model $model --port 8294 --host 0.0.0.0 --trust-remote-code --gpu-memory-util=0.9 --no-enable-prefix-caching --max-num-batched-tokens=4096 --max-model-len=8192 --block-size 64 --max-num-seqs 128 \
+--kv-cache-dtype fp8 \
+--attention-backend XPU_ATTN
+client
+
+
+model=intel-ai/Qwen3-30B-A3B-Instruct-2507-MXFP8-FP8ATTN-CT-AutoRound
+input_len=3500
+output_len=1500
+max_concurrency=$max_concurrency
+num_prompts=400
+timeout -s KILL 6000000s python3 -m vllm.entrypoints.cli.main bench serve --model $model --ready-check-timeout-sec 1 --temperature=0 --num-warmups $max_concurrency --dataset-name random --random-input-len=$input_len --random-output-len=$output_len --ignore-eos --port=8294 --host 0.0.0.0 --request-rate inf --backend vllm --trust-remote-code --max-concurrency $max_concurrency --num-prompts $num_prompts
+MXFP8 TP=2
+server
+
+
+model=intel-ai/Qwen3-30B-A3B-Instruct-2507-MXFP8-FP8ATTN-CT-AutoRound
+VLLM_XPU_SUPPORT_FP8_QUERY=1 \
+VLLM_XPU_ENABLE_XPU_GRAPH=1 VLLM_USE_BREAKABLE_CUDAGRAPH=1 \
+VLLM_XPU_USE_CUSTOM_MODEL=1 VLLM_USE_V2_MODEL_RUNNER=1 VLLM_ALLOW_LONG_MAX_MODEL_LEN=1 python3 -m vllm.entrypoints.openai.api_server --model $model --port 8294 --host 0.0.0.0 --trust-remote-code --gpu-memory-util=0.9 --no-enable-prefix-caching --max-num-batched-tokens=4096 --max-model-len=8192 --block-size 64 --max-num-seqs 128 \
+--kv-cache-dtype fp8 \
+--attention-backend XPU_ATTN \
+--enable-eager-sp --eager-sp-threshold 512 --enable-eager-sp-fuse-gemm-comms --compilation-config '{"mode":0, "cudagraph_mode": "FULL_DECODE_ONLY"}' -tp 2
+client
+
+
+model=intel-ai/Qwen3-30B-A3B-Instruct-2507-MXFP8-FP8ATTN-CT-AutoRound
+input_len=3500
+output_len=1500
+max_concurrency=$max_concurrency
+num_prompts=400
+timeout -s KILL 6000000s python3 -m vllm.entrypoints.cli.main bench serve --model $model --ready-check-timeout-sec 1 --temperature=0 --num-warmups $max_concurrency --dataset-name random --random-input-len=$input_len --random-output-len=$output_len --ignore-eos --port=8294 --host 0.0.0.0 --request-rate inf --backend vllm --trust-remote-code --max-concurrency $max_concurrency --num-prompts $num_prompts
+MXFP8 TP=4
+server
+
+
+model=intel-ai/Qwen3-30B-A3B-Instruct-2507-MXFP8-FP8ATTN-CT-AutoRound
+FUSION_RING_COMBINE=push \
+VLLM_XPU_SUPPORT_FP8_QUERY=1 \
+VLLM_XPU_ENABLE_XPU_GRAPH=1 VLLM_USE_BREAKABLE_CUDAGRAPH=1 \
+VLLM_XPU_USE_CUSTOM_MODEL=1 VLLM_USE_V2_MODEL_RUNNER=1 VLLM_ALLOW_LONG_MAX_MODEL_LEN=1 python3 -m vllm.entrypoints.openai.api_server --model $model --port 8294 --host 0.0.0.0 --trust-remote-code --gpu-memory-util=0.9 --no-enable-prefix-caching --max-num-batched-tokens=4096 --max-model-len=8192 --block-size 64 --max-num-seqs 128 \
+--kv-cache-dtype fp8 \
+--attention-backend XPU_ATTN \
+--enable-eager-sp --eager-sp-threshold 512 --compilation-config '{"mode":0, "cudagraph_mode": "FULL_DECODE_ONLY"}' -tp 4
+client
+
+
+model=intel-ai/Qwen3-30B-A3B-Instruct-2507-MXFP8-FP8ATTN-CT-AutoRound
+input_len=3500
+output_len=1500
+max_concurrency=$max_concurrency
+num_prompts=400
+timeout -s KILL 6000000s python3 -m vllm.entrypoints.cli.main bench serve --model $model --ready-check-timeout-sec 1 --temperature=0 --num-warmups $max_concurrency --dataset-name random --random-input-len=$input_len --random-output-len=$output_len --ignore-eos --port=8294 --host 0.0.0.0 --request-rate inf --backend vllm --trust-remote-code --max-concurrency $max_concurrency --num-prompts $num_prompts
+
+
+BF16 TP=1
+server
+
+
+model=Qwen/Qwen3-30B-A3B
+VLLM_XPU_ENABLE_XPU_GRAPH=1 VLLM_USE_BREAKABLE_CUDAGRAPH=1 \
+VLLM_XPU_USE_CUSTOM_MODEL=1 VLLM_USE_V2_MODEL_RUNNER=1 VLLM_ALLOW_LONG_MAX_MODEL_LEN=1 python3 -m vllm.entrypoints.openai.api_server --model $model --port 8294 --host 0.0.0.0 --trust-remote-code --gpu-memory-util=0.9 --no-enable-prefix-caching --max-num-batched-tokens=4096 --max-model-len=8192 --block-size 64 --max-num-seqs 128 \
+--attention-backend XPU_ATTN
+client
+
+
+model=Qwen/Qwen3-30B-A3B
+input_len=3500
+output_len=1500
+max_concurrency=$max_concurrency
+num_prompts=400
+timeout -s KILL 6000000s python3 -m vllm.entrypoints.cli.main bench serve --model $model --ready-check-timeout-sec 1 --temperature=0 --num-warmups $max_concurrency --dataset-name random --random-input-len=$input_len --random-output-len=$output_len --ignore-eos --port=8294 --host 0.0.0.0 --request-rate inf --backend vllm --trust-remote-code --max-concurrency $max_concurrency --num-prompts $num_prompts
+
+
+BF16 TP=2
+server
+
+
+model=Qwen/Qwen3-30B-A3B
+VLLM_XPU_ENABLE_XPU_GRAPH=1 VLLM_USE_BREAKABLE_CUDAGRAPH=1 \
+VLLM_XPU_USE_CUSTOM_MODEL=1 VLLM_USE_V2_MODEL_RUNNER=1 VLLM_ALLOW_LONG_MAX_MODEL_LEN=1 python3 -m vllm.entrypoints.openai.api_server --model $model --port 8294 --host 0.0.0.0 --trust-remote-code --gpu-memory-util=0.9 --no-enable-prefix-caching --max-num-batched-tokens=4096 --max-model-len=8192 --block-size 64 --max-num-seqs 128 \
+--attention-backend XPU_ATTN \
+--enable-eager-sp --eager-sp-threshold 512 --enable-eager-sp-fuse-gemm-comms --compilation-config '{"mode":0, "cudagraph_mode": "FULL_DECODE_ONLY"}' -tp 2
+client
+
+
+model=Qwen/Qwen3-30B-A3B
+input_len=3500
+output_len=1500
+max_concurrency=$max_concurrency
+num_prompts=400
+timeout -s KILL 6000000s python3 -m vllm.entrypoints.cli.main bench serve --model $model --ready-check-timeout-sec 1 --temperature=0 --num-warmups $max_concurrency --dataset-name random --random-input-len=$input_len --random-output-len=$output_len --ignore-eos --port=8294 --host 0.0.0.0 --request-rate inf --backend vllm --trust-remote-code --max-concurrency $max_concurrency --num-prompts $num_prompts
+
+
+BF16 TP=4
+server
+
+
+model=Qwen/Qwen3-30B-A3B
+FUSION_RING_COMBINE=push \
+VLLM_XPU_ENABLE_XPU_GRAPH=1 VLLM_USE_BREAKABLE_CUDAGRAPH=1 \
+VLLM_XPU_USE_CUSTOM_MODEL=1 VLLM_USE_V2_MODEL_RUNNER=1 VLLM_ALLOW_LONG_MAX_MODEL_LEN=1 python3 -m vllm.entrypoints.openai.api_server --model $model --port 8294 --host 0.0.0.0 --trust-remote-code --gpu-memory-util=0.9 --no-enable-prefix-caching --max-num-batched-tokens=4096 --max-model-len=8192 --block-size 64 --max-num-seqs 128 \
+--attention-backend XPU_ATTN \
+--enable-eager-sp --eager-sp-threshold 512 --enable-eager-sp-fuse-gemm-comms --compilation-config '{"mode":0, "cudagraph_mode": "FULL_DECODE_ONLY"}' -tp 4
+client
+
+
+model=Qwen/Qwen3-30B-A3B
+input_len=3500
+output_len=1500
+max_concurrency=$max_concurrency
+num_prompts=400
+timeout -s KILL 6000000s python3 -m vllm.entrypoints.cli.main bench serve --model $model --ready-check-timeout-sec 1 --temperature=0 --num-warmups $max_concurrency --dataset-name random --random-input-len=$input_len --random-output-len=$output_len --ignore-eos --port=8294 --host 0.0.0.0 --request-rate inf --backend vllm --trust-remote-code --max-concurrency $max_concurrency --num-prompts $num_prompts
