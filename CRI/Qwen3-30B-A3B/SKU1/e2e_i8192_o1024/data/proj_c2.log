@@ -1,0 +1,60 @@
+================== Median prefill step ==================
+To process tokens:  [8192, 1]
+Context:  [0, 8704]
+Go for special efficiency adjustment
+Before adjustment: 0.11305099293021471
+Provided efficiency: 0.8
+total weights in GB:  29.896484375
+KV cache size in GB:  0.7734832763671875
+total time:  0.14131374116276837
+------------------
+Embedding time: 21.85us
+QKV projection time: 190.54us x 48
+Output projection time: 149.02us x 48
+RoPE time: 49.16us x 48
+QK normalization time: 49.16us x 48
+Save cache time: 5.46us x 48
+MHA time: 899.94us x 48
+MoE time: 915.64us x 48
+MoE gate time: 9.10us x 48
+MoE shuffle time: 90.12us x 48
+MoE unshuffle time: 21.85us x 48
+MoE up projection time: 457.31us x 48
+MoE down projection time: 337.26us x 48
+Normalization & residual time: 87.39us x 48
+Communication time: 0.00us x 48
+LM head time: 405.56us
+LM head communication time: 0.00us
+================== Median decoding step ==================
+To process tokens:  [1, 1]
+Context:  [8448, 8960]
+Go for special efficiency adjustment
+Before adjustment: 0.0038776234339887015
+Adjusted efficiency: 0.6
+total weights in GB:  29.896484375
+KV cache size in GB:  0.796966552734375
+total time:  0.006462705723314503
+------------------
+Embedding time: 0.01us
+QKV projection time: 7.06us x 48
+Output projection time: 5.64us x 48
+RoPE time: 0.01us x 48
+QK normalization time: 0.01us x 48
+Save cache time: 0.00us x 48
+MHA time: 11.62us x 48
+MoE time: 47.98us x 48
+MoE gate time: 0.34us x 48
+MoE shuffle time: 0.02us x 48
+MoE unshuffle time: 0.01us x 48
+MoE up projection time: 31.72us x 48
+MoE down projection time: 15.89us x 48
+Normalization & residual time: 0.02us x 48
+Communication time: 0.00us x 48
+LM head time: 405.56us
+LM head communication time: 0.00us
+------------------
+Stationary requests: 2
+TPOT: 6.59ms
+TTFT (1 iterations): 0.14s
+Output tokens per second: 297.35
+Output tokens per second per accelerator: 297.35

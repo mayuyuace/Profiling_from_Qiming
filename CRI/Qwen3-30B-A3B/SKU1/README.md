@@ -19,6 +19,14 @@ instead of a full repo build.
 | [`q_fp8_quant/`](q_fp8_quant/README.md) | attention `scaled_fp8_quant` | 63 | 96% | kernel is at 94% MBU; the model's time is `qk_norm_rope`'s writeback |
 | [`fusions/`](fusions/README.md) | qk_norm_rope + q fp8 quant; post norm + mxfp8 + router | – | – | q quant fused into `fused_qk_norm_rope` (**done**, ~62 µs/layer, TTFT −3.3%). Post norm: the one-kernel fusion was not faster; the two-kernel split ([`post_norm_split/`](fusions/post_norm_split/README.md)) is bit-exact but nets ≈ 0 so far |
 
+## End-to-end: ISL 8192 / OSL 1024, c = 2/8/32/128
+
+[`e2e_i8192_o1024/`](e2e_i8192_o1024/README.md): graph-mode aiperf vs proj (97% / 119% / 106% /
+94% of proj tok/s), per-kernel breakdown, and how to beat proj at c=2 (decode small-kernel
+fusion, split-KV decode attention) and c=128 (decode attention at m=128, 68% of the decode step
+and 1.31x roofline; prefill MoE permute/unpermute and gate_up in the mixed steps, which are ~1/3
+of the time).
+
 ## Dirty L2: read this before trusting an isolated kernel number
 
 The SKU1 L2 is 32 MB. A kernel that runs right after a large writer has to write back that

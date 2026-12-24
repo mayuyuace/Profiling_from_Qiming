@@ -1,0 +1,60 @@
+================== Median prefill step ==================
+To process tokens:  [8192, 1, 1, 1, 1, 1, 1, 1]
+Context:  [0, 8320, 8448, 8576, 8704, 8832, 8960, 9088]
+Go for special efficiency adjustment
+Before adjustment: 0.11477118318987574
+Provided efficiency: 0.8
+total weights in GB:  29.896484375
+KV cache size in GB:  3.1643829345703125
+total time:  0.14346397898734467
+------------------
+Embedding time: 21.86us
+QKV projection time: 190.68us x 48
+Output projection time: 149.13us x 48
+RoPE time: 49.19us x 48
+QK normalization time: 49.19us x 48
+Save cache time: 5.47us x 48
+MHA time: 934.79us x 48
+MoE time: 916.22us x 48
+MoE gate time: 9.11us x 48
+MoE shuffle time: 90.19us x 48
+MoE unshuffle time: 21.86us x 48
+MoE up projection time: 457.65us x 48
+MoE down projection time: 337.41us x 48
+Normalization & residual time: 87.46us x 48
+Communication time: 0.00us x 48
+LM head time: 406.75us
+LM head communication time: 0.00us
+================== Median decoding step ==================
+To process tokens:  [1, 1, 1, 1, 1, 1, 1, 1]
+Context:  [8256, 8384, 8512, 8640, 8768, 8896, 9024, 9152]
+Go for special efficiency adjustment
+Before adjustment: 0.011052449753853102
+Adjusted efficiency: 0.7
+total weights in GB:  29.896484375
+KV cache size in GB:  3.1878662109375
+total time:  0.01578921393407586
+------------------
+Embedding time: 0.02us
+QKV projection time: 7.10us x 48
+Output projection time: 5.66us x 48
+RoPE time: 0.05us x 48
+QK normalization time: 0.05us x 48
+Save cache time: 0.01us x 48
+MHA time: 46.47us x 48
+MoE time: 162.37us x 48
+MoE gate time: 0.34us x 48
+MoE shuffle time: 0.09us x 48
+MoE unshuffle time: 0.02us x 48
+MoE up projection time: 107.86us x 48
+MoE down projection time: 54.06us x 48
+Normalization & residual time: 0.09us x 48
+Communication time: 0.00us x 48
+LM head time: 406.75us
+LM head communication time: 0.00us
+------------------
+Stationary requests: 8
+TPOT: 16.66ms
+TTFT (1 iterations): 0.14s
+Output tokens per second: 476.57
+Output tokens per second per accelerator: 476.57

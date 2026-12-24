@@ -1,0 +1,60 @@
+================== Median prefill step ==================
+To process tokens:  [8192, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Context:  [0, 8224, 8256, 8288, 8320, 8352, 8384, 8416, 8448, 8480, 8512, 8544, 8576, 8608, 8640, 8672, 8704, 8736, 8768, 8800, 8832, 8864, 8896, 8928, 8960, 8992, 9024, 9056, 9088, 9120, 9152, 9184]
+Go for special efficiency adjustment
+Before adjustment: 0.12165194422851978
+Provided efficiency: 0.8
+total weights in GB:  29.896484375
+KV cache size in GB:  12.727981567382812
+total time:  0.1520649302856497
+------------------
+Embedding time: 21.93us
+QKV projection time: 191.24us x 48
+Output projection time: 149.57us x 48
+RoPE time: 49.34us x 48
+QK normalization time: 49.34us x 48
+Save cache time: 5.48us x 48
+MHA time: 1074.20us x 48
+MoE time: 918.50us x 48
+MoE gate time: 9.13us x 48
+MoE shuffle time: 90.45us x 48
+MoE unshuffle time: 21.93us x 48
+MoE up projection time: 458.99us x 48
+MoE down projection time: 338.00us x 48
+Normalization & residual time: 87.71us x 48
+Communication time: 0.00us x 48
+LM head time: 411.49us
+LM head communication time: 0.00us
+================== Median decoding step ==================
+To process tokens:  [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Context:  [8208, 8240, 8272, 8304, 8336, 8368, 8400, 8432, 8464, 8496, 8528, 8560, 8592, 8624, 8656, 8688, 8720, 8752, 8784, 8816, 8848, 8880, 8912, 8944, 8976, 9008, 9040, 9072, 9104, 9136, 9168, 9200]
+Go for special efficiency adjustment
+Before adjustment: 0.027130028157107355
+Provided efficiency: 0.8
+total weights in GB:  29.896484375
+KV cache size in GB:  12.75146484375
+total time:  0.033912535196384194
+------------------
+Embedding time: 0.09us
+QKV projection time: 7.29us x 48
+Output projection time: 5.73us x 48
+RoPE time: 0.19us x 48
+QK normalization time: 0.19us x 48
+Save cache time: 0.02us x 48
+MHA time: 185.88us x 48
+MoE time: 356.99us x 48
+MoE gate time: 0.35us x 48
+MoE shuffle time: 0.35us x 48
+MoE unshuffle time: 0.09us x 48
+MoE up projection time: 237.14us x 48
+MoE down projection time: 119.07us x 48
+Normalization & residual time: 0.34us x 48
+Communication time: 0.00us x 48
+LM head time: 411.49us
+LM head communication time: 0.00us
+------------------
+Stationary requests: 32
+TPOT: 37.49ms
+TTFT (1 iterations): 0.15s
+Output tokens per second: 850.96
+Output tokens per second per accelerator: 850.96

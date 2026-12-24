@@ -1,0 +1,1 @@
+0828b3a49eaf5c2b6cc163940138f8d189b7f1f4 [XPU][Qwen3-MoE] Dispatch fused_qk_norm_rope_quant_cache from Qwen3MoeAttention (#642)
